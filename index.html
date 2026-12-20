@@ -257,6 +257,7 @@ body.en .upr{grid-template-columns:9.5em minmax(0,1fr) auto}
 .sets{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 8px;flex:1 0 100%;margin-bottom:4px}
 .sets>div{padding:4px 10px;background:#fff;border:1.5px solid var(--fc)}
 .sets .ic{color:var(--fc)}
+.twN{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;width:max-content;max-width:100%;margin:0 auto 8px;border:2px solid var(--ink);background:#fff}.twN>i{display:flex;align-items:center;padding:0 12px;background:var(--red);color:#fff;font-style:normal;font-weight:700;font-size:15px}.twN>span{display:flex;align-items:center;gap:7px;padding:7px 14px;border-left:1px solid var(--line)}.twN em{font-style:normal;font-size:12px;color:var(--mid)}.twN b{font-size:16px}.twC{margin:0 auto 10px;font-size:14px;color:var(--mid);text-align:center}.twC b{color:var(--red)}.twI{flex:1 0 100%;margin:4px 0 0;font-size:13px;color:var(--mid);text-align:center}.own .idl{opacity:.45}#tiLo button:disabled{cursor:default;color:var(--ink);opacity:1}
 .sets.full{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .sets.full p{margin:3px 0 0;font-size:13px;line-height:1.45;color:var(--mid)}.sets.full p.on{color:var(--ink);font-weight:700}
 @media (max-width:720px){#cards{grid-template-columns:minmax(0,1fr);gap:10px}.up{min-height:0;padding-bottom:12px;gap:5px}.up .top{padding:9px 14px}.up .top .ic{width:30px;height:30px}.up .top b{font-size:18px}.up p,.up .lv{padding:0 14px}.up p{font-size:14px}.up dl{margin:3px 14px 0;padding-top:6px}.pk h2{font-size:26px;margin-bottom:4px}.own{margin-top:10px}}
@@ -297,6 +298,7 @@ body.en .upr{grid-template-columns:9.5em minmax(0,1fr) auto}
 .bb{position:relative;height:18px;background:rgba(20,22,26,.82);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
 .bb i{position:absolute;left:3px;top:3px;bottom:3px;width:100%;max-width:calc(100% - 6px);background:linear-gradient(180deg,#ff5a4c,var(--red) 55%,#a8170f)}
 .bb b{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;line-height:1;letter-spacing:.08em;color:#fff;text-shadow:0 0 3px #000,0 1px 2px #000;white-space:nowrap}
+.bb em{position:absolute;right:14px;top:0;bottom:0;display:grid;place-items:center;font:700 12px/1 "Chakra Petch",sans-serif;color:#fff;text-shadow:0 0 3px #000,0 1px 2px #000}
 .bb.t1{height:15px;margin:0 12%}
 .bb.t1 i{background:linear-gradient(180deg,#ffb35c,#e0761b 55%,#9c4a0a)}
 .bb.t3::after{content:"";position:absolute;left:30%;top:0;bottom:0;width:2px;background:#fff}
@@ -379,6 +381,14 @@ body.en #wave{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ntP span{font-size:15px;font-weight:700}
 .ntP small{font-size:13px;color:var(--soft)}
 @media (max-width:560px){.ntJ{grid-template-columns:minmax(0,1fr) auto}.ntJ>button:first-child{grid-column:1/-1}.ntJ>span{display:none}.ntC{font-size:38px}.ntV{grid-template-columns:1fr 1fr}.ntH{grid-template-columns:minmax(0,1fr) auto}.ntH p{grid-column:1/-1;grid-row:2}}
+#ntIv{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 10px;font-size:14px}#ntIv>span{color:var(--soft)}#ntIv button{min-height:36px;padding:0 12px;border:2px solid var(--ink);background:#fff;font-size:14px;font-weight:700;color:var(--ink)}#ntIv button:hover{color:var(--red);border-color:var(--red)}#ntIv button:disabled{border-color:var(--line);color:var(--soft)}#ntIv small{margin-left:6px;font-size:12px;color:var(--mid)}#ntIv em{flex:1 0 100%;font-style:normal;font-weight:700;color:#12704a}#ntIv em.bad{color:var(--red)}
+#ntK{display:flex;flex-direction:column;min-width:0;margin:8px 0 12px;border:2px solid var(--ink);background:#fff}#ntK.hide{display:none}#ntK>b{padding:7px 12px;background:var(--ink);color:#fff;font-size:14px}
+#ntL{height:132px;overflow-y:auto;touch-action:pan-y;padding:8px 12px;user-select:text;-webkit-user-select:text}#ntL p{margin:0 0 5px;font-size:15px;line-height:1.45;overflow-wrap:anywhere}#ntL p b{margin-right:8px;color:var(--pc)}#ntL p b::after{content:":"}#ntL .sy{font-size:13px;color:var(--soft)}
+#ntQ{display:flex;flex-wrap:wrap;gap:5px;padding:6px 8px;border-top:1px solid var(--line)}#ntQ button{min-height:32px;padding:0 10px;border:1.5px solid var(--line);background:#fff;font-size:13px;color:var(--mid)}#ntQ button:hover{border-color:var(--red);color:var(--red)}
+.ntF.ntM{flex-direction:row;gap:0;border-top:2px solid var(--ink)}.ntF.ntM input{flex:1;min-width:0;border:0;height:44px;font-size:16px;font-weight:500}.ntF.ntM input:focus{outline-offset:-3px}.ntM button{min-height:44px;min-width:72px;--c:0px;border-width:0 0 0 2px}
+@media (min-width:940px){#net .card.rm{width:min(980px,100%);display:grid;grid-template-columns:minmax(0,1fr) 310px;column-gap:18px}#net .card.rm>.eyebrow,#net .card.rm>h2,#net .card.rm>#ntR{grid-column:1/-1}#net .rm #ntK{margin:0;align-self:start;position:sticky;top:0;height:min(600px,calc(100vh - 150px));min-height:300px}#net .rm #ntL{flex:1 1 0;height:auto;min-height:0}}
+#inv{position:fixed;left:50%;top:18px;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:10px;max-width:94vw;padding:10px 12px 10px 18px;background:#fff;border:2px solid var(--ink);border-left:7px solid var(--red);box-shadow:0 8px 30px rgba(20,22,26,.25)}#inv.hide{display:none}#inv p{margin:0 8px 0 0;font-size:16px}#inv button{min-height:44px;padding:0 18px;flex:none}
+#tst{position:fixed;left:50%;top:92px;transform:translateX(-50%);z-index:9;max-width:min(520px,92vw);padding:8px 16px;background:rgba(255,255,255,.96);border:2px solid var(--ink);font-size:15px;pointer-events:none;overflow-wrap:anywhere}#tst b{margin-right:6px}
 #pause dl{margin-top:18px}
 .ovr{z-index:7;background:#eef0f0}
 .ovr .card{width:min(680px,100%)}
@@ -478,6 +488,7 @@ body.touch #title dl,body.touch #pause dl{display:none}
 @media (max-width:360px){#mov{left:14px;width:84px;height:84px}#atk{right:20px}body.touch #br{right:72px}}
 @media (max-width:420px){.hmL b{display:none}.hmL{min-height:26px;flex:none;padding-left:16px}.hmC .chip,.hmC .sec{padding:0 9px}body.en #hgTabs button{font-size:11px;letter-spacing:-.03em}}
 @media (max-height:420px){#atk u{bottom:0;right:calc(100% + 130px)}#mov{bottom:24px}}
+@media (max-width:560px){#pkS .twN{display:grid;grid-template-columns:repeat(3,1fr);width:100%}#pkS .twN i{grid-column:1/-1;justify-content:center;padding:4px 0}#pkS .twN span{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;text-align:center;min-width:0}#pkS .twN span:first-of-type{border-left:0}}
 </style>
 </head>
 <body>
@@ -570,10 +581,11 @@ body.touch #title dl,body.touch #pause dl{display:none}
 <p class="eyebrow" data-en="Online">联机</p>
 <h2 id="ntT"></h2>
 <div id="ntB"></div>
+<section id="ntK" class="hide"><b data-en="Chat">聊天</b><div id="ntL" role="log" aria-live="polite"></div><div id="ntQ"></div><div class="ntM ntF"><input id="ntI" maxlength="80" autocomplete="off" enterkeyhint="send"><button data-n="say" class="sec" data-en="Send">发送</button></div></section>
 <div class="row" id="ntR"></div>
 </div></div>
 <div id="pick" class="screen dim hide">
-  <div class="pk"><h2 id="pkT">第 1 波清除</h2><p class="lead" id="pkL" style="margin:0 auto 14px">选一项改装，也可以按数字键。</p><div id="cards"></div><button id="bRr" class="sec hide"></button><div id="pkO" class="own"></div></div>
+  <div class="pk"><h2 id="pkT">第 1 波清除</h2><p class="lead" id="pkL" style="margin:0 auto 14px">选一项改装，也可以按数字键。</p><div id="pkS"></div><div id="cards"></div><button id="bRr" class="sec hide"></button><div id="pkO" class="own"></div></div>
 </div>
 
 <div id="pause" class="screen dim hide">
@@ -602,6 +614,8 @@ body.touch #title dl,body.touch #pause dl{display:none}
 <div id="rank" class="screen dim ovr hide" role="dialog" aria-modal="true" aria-labelledby="rkT"><div class="card wideN"><h2 id="rkT" data-en="Leaderboard">排行榜</h2><div id="rkB"></div><div class="row" id="rkR"></div></div></div>
 <div id="friends" class="screen dim ovr hide" role="dialog" aria-modal="true" aria-labelledby="frT"><div class="card wideN"><h2 id="frT" data-en="Friends">好友</h2><div id="frB"></div><div class="row" id="frRw"></div></div></div>
 
+<div id="inv" class="hide" role="alertdialog" aria-live="assertive"></div>
+<div id="tst" class="hide" role="status"></div>
 <div id="err" class="hide"></div>
 
 <script>
@@ -659,12 +673,13 @@ function perf(real) {
 }
 
 /* ---------- state ---------- */
-const S = { mode: 'title', t: 0, time: 0, wave: 0, score: 0, kills: 0, ups: {}, st: null, q: [], gap: 1, spT: 0, clearT: 0, bossT: 0, shake: 0, hurt: 0, slow: 1, lineT: -9, deadT: 0, wonT: 0, resume: null, choices: [], lastStep: 0, boss: null, combo: 0, comboT: 0, maxCombo: 0, hs: 0, hsT: 0, hsB: 20, hsM: 0, stop: 0, hitT: 0, killT: 0, stage: null, waves: [], subs: [], fires: [], novas: [], webs: [], strikes: [], beams: [], walls: [], decoys: [], fields: [], frosts: [], inks: [], quakes: [], vort: [], champN: 0, champs: 0, uf: null, tk: 0, waveN: 1, tower: false, surv: false, fN: 0, fT: 0, xp: 0, lvl: 1, lvP: 0, pkN: 0, evN: 0, rr: 0, crewN: 1, crew: [], bty: 0, mines: [], sents: [] };
+const S = { mode: 'title', t: 0, time: 0, wave: 0, score: 0, kills: 0, ups: {}, st: null, q: [], gap: 1, spT: 0, clearT: 0, bossT: 0, shake: 0, hurt: 0, slow: 1, lineT: -9, deadT: 0, wonT: 0, resume: null, choices: [], lastStep: 0, boss: null, combo: 0, comboT: 0, maxCombo: 0, hs: 0, hsT: 0, hsB: 20, hsM: 0, stop: 0, hitT: 0, killT: 0, stage: null, waves: [], subs: [], fires: [], novas: [], webs: [], strikes: [], beams: [], walls: [], decoys: [], fields: [], frosts: [], inks: [], quakes: [], vort: [], coils: [], toxs: [], champN: 0, champs: 0, uf: null, tk: 0, waveN: 1, tower: false, surv: false, fN: 0, fT: 0, xp: 0, lvl: 1, lvP: 0, pkN: 0, evN: 0, rr: 0, crewN: 1, crew: [], bty: 0, mines: [], sents: [] };
 let P = null, EN = [], BL = [], EB = [], PT = [], MK = [], PK = [], OB = [], HZ = [];
 const cam = { x: WORLD / 2, y: WORLD / 2 };
 let eid = 1;
 // online play (see p7b_net.js). Q: the friend's mech. Everything is off until a room starts a run
 let Q = null, QS = []; // QS: the other players in this run. Q: the one being looked at right now
+const TW = { own: null, rl: null, used: [], ch: [], sw: 0, sh: 0, t: 0, lv: null, wl: null }; // the mech and weapons the tower deals
 const NET = { link: 0, on: false, co: false, vs: false, h: false, g: false, host: false, rx: 0, mu: 0, wait: 0, rb: [], out: [], lag: [], ice: [], hits: new Map(), snd: new Map(), pv: new Map(), early: new Map(), id: 0, ls: [], ps: [], ok: 0, psBy: null, psT: 0, hb: 0, ld: 0, mk: '', left: 0, cfg: null, swap: null, v: null, set: null, sig: null, ui: 'idle', note: '', code: '', name: '', ofs: null, snT: 0 };
 
 /* ---------- ground: one big canvas of footprints, scorches and wrecks. `clean` is the same ground before any of it:
@@ -940,7 +955,7 @@ const MQ = {
 const WPN = {
   gatling: { n: '加特林', use: '持续压制 · 破甲', d: '越转越快，射程远。持续命中会磨穿甲壳：1.4 秒内，你对这只虫子的所有伤害逐渐升到 +25%。先破甲，再放重武器。连续开火会过热。', mx: '每第 8 发是爆破弹：半径 62，伤害 4 倍。', cost: 0, ml: 82, bar: [3, 4, 1] },
   shotgun: { n: '霰弹炮', use: '贴脸爆发 · 回甲', d: '一发喷出 8 颗弹丸，每颗能穿过 1 只虫子。170 距离内伤害 +40%；一发里有一半弹丸打中同一只，它会被震晕 0.4 秒。贴脸打死一只，修复 1.5 点装甲（每秒最多 6 点）。', mx: '每第 3 发是龙息弹：伤害 +60%，并点燃打中的虫子。', cost: 600, ml: 64, bar: [5, 2, 2] },
-  flamer: { n: '火焰喷射器', use: '近距离清场 · 烧掉虫弹', d: '短距离持续喷火，烧穿面前的所有敌人，连飞来的虫弹也烧掉。烧得越久火越旺：1.5 秒内燃烧伤害升到 2.5 倍，Boss 也会着火。', mx: '被烧死的虫子在地上留下一团火，烧 2.2 秒。', cost: 900, ml: 56, bar: [3, 2, 4] },
+  flamer: { n: '火焰喷射器', use: '近距离清场 · 烧掉虫弹', d: '短距离持续喷火，烧穿面前的所有敌人，连飞来的虫弹也烧掉。烧得越久火越旺：1.5 秒内燃烧伤害升到 2.5 倍。烧透的虫子每秒爆燃一次：半径 88、伤害 70，把旁边的也点着。', mx: '被烧死的虫子在地上留下一团火，烧 2.2 秒。', cost: 900, ml: 56, bar: [3, 2, 4] },
   blade: { n: '等离子斩刃', use: '近战 · 劈弹 · 回甲', d: '左右横斩，第三刀是一圈旋斩，并飞出一道剑气。能劈碎虫弹、无视甲虫的正面装甲，永不过热。每命中一只虫子修复 0.5 点装甲（每秒最多 4 点），装着它时受到的伤害 -25%。', mx: '旋斩会再转一圈：范围大 25%，还把虫子拉到身边。', cost: 1200, ml: 60, bar: [4, 1, 4] },
   laser: { n: '激光束', use: '远程点杀', d: '瞬间命中的长光束，能贯穿 4 个敌人。咬住同一个目标约 1 秒，伤害升到 +40%，远距离打大虫子和 Boss 最快。', mx: '光束打中第一只虫子时会折射，分出 2 道打附近的虫子，伤害 45%。', cost: 1300, ml: 66, bar: [4, 5, 2] },
   arc: { n: '电弧枪', use: '清虫群 · 麻痹', d: '自动锁定准星方向的敌人放电，电弧再接连跳到附近 5 个敌人。同一只虫子被电 0.45 秒就会麻痹 0.4 秒，冲不过来。', mx: '每 2 秒过载一次：链上的虫子同时再挨一下，相当于 0.8 秒的火力。', cost: 1600, ml: 47, bar: [2, 3, 5] },
@@ -955,6 +970,11 @@ const HVY = {
   rail: { n: '电磁炮', use: '一条线 · 单发最痛', d: '瞬间射出贯穿全屏的电磁束，一条线上的敌人全部重创。每打死一只，冷却减 0.5 秒（最多 2.5 秒）。冷却 5 秒。', mx: '光束走过的地方留下 2 秒等离子带，持续灼烧。', cost: 1500, cd: 5, ml: 80, bar: [5, 5, 2] },
   frost: { n: '冷冻弹', use: '保命 · 控场', d: '把弹头抛到准星处，冻住半径 185 内的虫子 2.6 秒，冻住时多受 30% 伤害；Boss 会变慢。还会清掉那里的虫弹。冷却 5 秒。', mx: '留下 4 秒霜冻地面：走进来的虫子减速 70%，Boss 也会变慢。', cost: 1300, cd: 5, ml: 34, bar: [1, 3, 5] },
   orbit: { n: '天基激光', use: '追着大目标烧', d: '呼叫一道从天而降的光柱，跟着准星烧 3 秒，走过的地面会着火。要一直用准星牵着它。冷却 8 秒。', mx: '光柱熄灭时引爆：半径 190，伤害 600。', cost: 2000, cd: 8, ml: 22, bar: [5, 5, 3] },
+  sonic: { n: '音爆炮', use: '贴身解围 · 震晕', d: '朝前方轰出一片宽 63 度、远 390 的音波：伤害 230，把虫子震退、震晕 0.8 秒，还会扫掉路上的虫弹。能穿过障碍和甲壳。冷却 3.5 秒。', mx: '0.35 秒后自动回响一次，伤害 50%。', cost: 900, cd: 3.5, ml: 34, bar: [3, 2, 4] },
+  brood: { n: '爬行雷群', use: '自动追击 · 攒一波', d: '放出 6 只小雷蛛，自己跑去找最近的虫子，跳上去爆炸：半径 72、伤害 110。没有虫子时跟在机甲身边，最多待 14 秒，可以先攒着。冷却 5 秒。', mx: '炸死虫子后，有一半几率再爬出一只新的。', cost: 1200, cd: 5, ml: 12, bar: [4, 4, 3] },
+  toxin: { n: '毒雾弹', use: '大片持续伤害', d: '把毒罐抛到准星处，放出半径 165 的毒雾，弥漫 6 秒：里面的虫子每秒中毒 90、减速 70%。毒会一直累积，离开毒雾后继续发作。冷却 6 秒。', mx: '毒雾散开前会被点燃，炸遍整片范围，伤害 290。', cost: 1400, cd: 6, ml: 30, bar: [3, 4, 5] },
+  tesla: { n: '雷暴线圈', use: '守点 · 自动放电', d: '在准星处架起一座线圈，工作 8 秒：每 0.34 秒电击 240 范围内的 4 只虫子，每次伤害 44，先打 Boss 和精英。最多同时架 2 座。冷却 8 秒。', mx: '线圈熄灭时放出一圈电爆：半径 200、伤害 260，震晕 1 秒。', cost: 1700, cd: 8, ml: 34, bar: [4, 4, 4] },
+  hole: { n: '黑洞发生器', use: '聚怪 · 一锅端', d: '在准星处打开一个黑洞，2.2 秒里把半径 215 内的虫子拖到中间，然后坍缩爆炸，伤害 420。Boss 拖不动，但一样受伤。冷却 8 秒。', mx: '坍缩伤害 +60%，并击碎甲壳：5 秒内多受 25% 伤害。', cost: 2400, cd: 8, ml: 22, bar: [4, 4, 5] },
 };
 const SKL = {
   anchor: { n: '锚定', use: '站桩输出', d: '腿插进地里：主武器射速 +50%、不过热，受到伤害 -50%，准星方向还会展开一面弧形挡板，把虫弹弹回去。不能移动，再按一次收起。', mx: '锚定时每秒修复 1.5% 装甲。', lv: '射速加成 +4%', cost: 0, cd: 0 },
@@ -972,7 +992,7 @@ const SKL = {
 };
 // parts also upgrade every weapon and skill: five levels, and the fifth adds something new. Duels ignore them
 const LVW = [120, 240, 400, 650, 1000], WL_T = { w: '伤害 +6%', h: '伤害 +7%，冷却 -2%', s: '冷却 -4%，伤害 +6%' }, WL_E = { w: 'damage +6%', h: 'damage +7%, cooldown −2%', s: 'cooldown −4%, damage +6%' };
-const wlv = (c, id) => NET.vs ? 0 : SV.wl[c + ':' + id] || 0;
+const wlv = (c, id) => NET.vs ? 0 : TW.own && c in TW.wl ? TW.wl[c] : SV.wl[c + ':' + id] || 0;
 const lvT = (c, id) => CATS[c][id].lv || L(WL_T[c], WL_E[c]);
 const TRT = {
   crit: { n: '暴击芯片', d: '所有伤害有 12% 几率变成 2.5 倍暴击。', cost: 500 },
@@ -1065,7 +1085,7 @@ function fixSave(s) {
   return o;
 }
 function stageOpen(sv, st) { const i = STAGES.indexOf(st); return i <= 0 || !!sv.clr[STAGES[i - 1].id]; }
-function saveNow() { SV.t = Date.now(); try { localStorage.setItem(SAVE_KEY, JSON.stringify(NET.swap ? Object.assign({}, SV, NET.swap) : SV)); } catch (e) { /* storage blocked: progress lives until the page closes */ } }
+function saveNow() { SV.t = Date.now(); try { localStorage.setItem(SAVE_KEY, JSON.stringify(TW.own || NET.swap ? Object.assign({}, SV, TW.own || NET.swap) : SV)); } catch (e) { /* storage blocked: progress lives until the page closes */ } }
 function loadSave(snap) {
   let s = null;
   try { s = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null'); } catch (e) { s = null; }
@@ -1074,7 +1094,7 @@ function loadSave(snap) {
   if (!s) { try { const b = +localStorage.getItem('baizhu-best') || 0; if (b) SV.best.snow = b; } catch (e) { /* none */ } } // earlier versions kept one best score
 }
 const owns = (c, id) => !!SV.own[c + ':' + id];
-const mechLv = (id = SV.mech) => NET.vs ? [0, 0, 0, 0] : SV.mechs[id] || [0, 0, 0, 0]; // a duel treats every mech alike
+const mechLv = (id = SV.mech) => NET.vs ? [0, 0, 0, 0] : TW.own ? TW.lv : SV.mechs[id] || [0, 0, 0, 0]; // a duel treats every mech alike
 const nightOpen = () => Object.values(SV.dc).some(v => v >= 2); // 噩梦 opens once any stage is cleared on 困难
 
 /* ---------- achievements: each pays out parts once ---------- */
@@ -1205,19 +1225,25 @@ const IC = {
   link: '<path d="M9 15l6-6M10.500 6.500l2-2a4.600 4.600 0 0 1 7 7l-2 2M13.500 17.500l-2 2a4.600 4.600 0 0 1-7-7l2-2"/>',
   users: '<circle cx="9" cy="8.500" r="3.800"/><path d="M2 20.500c.6-4.300 3.200-6.200 7-6.200s6.400 1.900 7 6.200zM15 4.900a3.800 3.800 0 0 1 0 7.200M17.500 14.800c2.500.6 4 2.500 4.500 5.700"/>',
   cup: '<path d="M3 20.500V13h5.500v7.500M8.500 20.500V6h7v14.500M15.500 20.500V10H21v10.500M2 20.500h20"/>',
+  hole: '<circle cx="12" cy="12" r="3.600" fill="currentColor"/><path d="M12 2.500c6 0 9.800 4 9 9.500M12 21.500c-6 0-9.800-4-9-9.500M6 7.500c1.600-2 4-3 6.500-2.800M18 16.500c-1.600 2-4 3-6.500 2.800"/>',
+  tesla: '<path d="M12 11.500V21M7 21h10M8.500 18h7M9.500 15h5"/><circle cx="12" cy="8" r="3.500"/><path d="M3.500 3l3.500 2.500L4.500 8l3 1.500M20.500 3L17 5.500 19.500 8l-3 1.500"/>',
+  brood: '<circle cx="12" cy="13.500" r="4.500"/><path d="M8.500 10.500L5 7 2.500 10.500M15.500 10.500L19 7l2.500 3.500M7.500 14.500H4.500L2 19M16.500 14.500h3L22 19M10 9.500L9 5M14 9.500L15 5M12 12v3"/>',
+  toxin: '<path d="M8.500 3h7M10 3v6L4.500 18.500c-.7 1.300 0 2.500 1.500 2.500h12c1.500 0 2.200-1.200 1.500-2.500L14 9V3M7 15h10"/><circle cx="10" cy="18" r=".9"/><circle cx="14" cy="17.600" r=".9"/>',
+  sonic: '<path d="M2.500 9.500v5H6l4.500 3.500V6L6 9.500zM13.500 9c1.500 1.800 1.500 4.200 0 6M16.500 6.500c3 3.300 3 7.700 0 11M19.500 4c4.200 4.600 4.200 11.400 0 16"/>',
   back: '<path d="M16 4l-8 8 8 8"/>',
+  dice: '<path d="M4 4h16v16H4z"/><circle cx="8.500" cy="8.500" r="1"/><circle cx="15.500" cy="8.500" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8.500" cy="15.500" r="1"/><circle cx="15.500" cy="15.500" r="1"/>',
   map: '<path d="M3 6l6-2.500 6 2.500 6-2.500v15L15 21l-6-2.500L3 21zM9 3.500v15M15 6v15"/>',
 };
 // which drawing stands for which item, skill, part and card
 const ICN = {
   w: { gatling: 'gatling', shotgun: 'shotgun', flamer: 'flame', blade: 'blade', laser: 'laser', arc: 'bolt', saw: 'saw', sticky: 'blob', bow: 'bow' },
-  h: { cannon: 'cannon', missile: 'missile', mortar: 'mortar', rail: 'rail', frost: 'frost', orbit: 'sat' },
+  h: { cannon: 'cannon', missile: 'missile', mortar: 'mortar', rail: 'rail', frost: 'frost', orbit: 'sat', hole: 'hole', tesla: 'tesla', brood: 'brood', toxin: 'toxin', sonic: 'sonic' },
   s: { anchor: 'anchor', leap: 'leap', dash: 'dash', repair: 'wrench', shield: 'shield', wave: 'wave', drone: 'drone', blink: 'blink', decoy: 'decoy', wall: 'wall', over: 'bolt', time: 'clock' },
   t: { crit: 'crit', burn: 'flame', combo: 'combo', leech: 'drop', plan: 'cards', last: 'heart', salvage: 'nut', vet: 'star', hunter: 'skull', coil: 'coil' },
   m: { plate: 'plate', thrust: 'thrust', sink: 'fins', magnet: 'magnet', fcs: 'radar', loader: 'reload', turret: 'turret', cell: 'battery', spikes: 'spikes', trail: 'trail', capac: 'cap', siphon: 'siphon', barrier: 'barrier' },
   k: {},
   ult: { spider: 'web', centi: 'dash', titan: 'crit', scorp: 'cloud', mammoth: 'foot', crab: 'shield', mantis: 'slash', pango: 'quake', falcon: 'bomb', mole: 'drill', octo: 'spiral' },
-  up: { rico: 'trail', stand: 'anchor', orbs: 'blade', emf: 'coil', mines: 'bomb', grav: 'spiral', feed: 'reload', exec: 'slash', first: 'crit', desp: 'heart', kinetic: 'dash', ward: 'plate', supply: 'wrench', luck: 'cards', glass: 'star', halt: 'clock', phoenix: 'flame', sxp: 'up', sdrop: 'nut', sbomb: 'mortar', ssent: 'turret', sreap: 'skull', slvl: 'wave', schoice: 'cards', sbounty: 'trophy', svet: 'cup', flak: 'spikes', frostb: 'frost', toxic: 'cloud', combo: 'combo', absorb: 'siphon', after: 'blink', ampl: 'star', batt: 'battery', second: 'twin', fusion: 'nut', pow: 'radar', rate: 'gatling', spin: 'reload', pellet: 'shotgun', napalm: 'flame', edge: 'blade', focus: 'laser', chain: 'bolt', cool: 'fins', pierce: 'go', vent: 'vent', ember: 'flame', crit: 'crit', hunter: 'skull', shard: 'boom', swarm: 'missile', cluster: 'mortar', volt: 'bolt', payload: 'boom', reload: 'reload', overload: 'coil', quake: 'ring', bunker: 'anchor', leap: 'leap', fury: 'combo', ram: 'dash', aegis: 'shield', nano: 'wrench', surge: 'wave', wing: 'drone', skill: 'chip', stomp: 'foot', turret: 'turret', thrust: 'thrust', armor: 'plate', leech: 'drop', magnet: 'magnet', nova: 'boom', storm: 'bolt', frenzy: 'combo', cold: 'frost', twin: 'twin', heart: 'heart', inf1: 'up', inf2: 'plate', inf3: 'reload', disc: 'saw', glue: 'blob', draw: 'bow', shatter: 'frost', lens: 'sat', blk: 'blink', dec: 'decoy', wal: 'wall', ovr: 'bolt', tim: 'clock' },
+  up: { rico: 'trail', stand: 'anchor', orbs: 'blade', emf: 'coil', mines: 'bomb', grav: 'spiral', feed: 'reload', exec: 'slash', first: 'crit', desp: 'heart', kinetic: 'dash', ward: 'plate', supply: 'wrench', luck: 'cards', glass: 'star', release: 'coil', horizon: 'hole', array: 'tesla', hatch: 'brood', venom: 'toxin', reson: 'sonic', phoenix: 'flame', sxp: 'up', sdrop: 'nut', sbomb: 'mortar', ssent: 'turret', sreap: 'skull', slvl: 'wave', schoice: 'cards', sbounty: 'trophy', svet: 'cup', flak: 'spikes', frostb: 'frost', toxic: 'cloud', combo: 'combo', absorb: 'siphon', after: 'blink', ampl: 'star', batt: 'battery', second: 'twin', fusion: 'nut', pow: 'radar', rate: 'gatling', spin: 'reload', pellet: 'shotgun', napalm: 'flame', edge: 'blade', focus: 'laser', chain: 'bolt', cool: 'fins', pierce: 'go', vent: 'vent', ember: 'flame', crit: 'crit', hunter: 'skull', shard: 'boom', swarm: 'missile', cluster: 'mortar', volt: 'bolt', payload: 'boom', reload: 'reload', overload: 'coil', quake: 'ring', bunker: 'anchor', leap: 'leap', fury: 'combo', ram: 'dash', aegis: 'shield', nano: 'wrench', surge: 'wave', wing: 'drone', skill: 'chip', stomp: 'foot', turret: 'turret', thrust: 'thrust', armor: 'plate', leech: 'drop', magnet: 'magnet', nova: 'boom', storm: 'bolt', frenzy: 'combo', cold: 'frost', twin: 'twin', heart: 'heart', inf1: 'up', inf2: 'plate', inf3: 'reload', disc: 'saw', glue: 'blob', draw: 'bow', shatter: 'frost', lens: 'sat', blk: 'blink', dec: 'decoy', wal: 'wall', ovr: 'bolt', tim: 'clock' },
 };
 const ico = (k, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k] || ''}</svg>`;
 // a small painted view of each battlefield, for the stage cards and the title
@@ -1665,6 +1691,7 @@ const sfx = {
   can: () => { ps('cannon', 0.95, { semi: gunP() * 0.5 }); duck(0.42, 0.35); },
   missile: () => { ps('miss', 0.6, { gap: 0.04 }); duck(0.7, 0.2); },
   mortar: () => { ps('mort', 0.8, { gap: 0.05 }); duck(0.6, 0.2); },
+  sonic: () => { ps('boomL', 0.8, { semi: 4, gap: 0.08, id: 'sonic' }); tn(820, 90, 0.34, 'sawtooth', 0.16); tn(410, 60, 0.4, 'square', 0.08); duck(0.5, 0.3); },
   rail: () => { ps('rail', 0.95); duck(0.38, 0.45); },
   saw: () => { ps('saw', 0.6, { gap: 0.06 }); duck(0.74, 0.15); },
   bow: f => { ps('bow', 0.5 + 0.4 * f, { semi: f < 1 ? 4 : 0 }); duck(f < 1 ? 0.7 : 0.5, 0.25); },
@@ -1856,7 +1883,7 @@ const UPS = [
   { id: 'rate', t: '主武器', n: '高速机构', d: ['主武器射速（或喷射强度）+15%，但发热也更快；斩刃 +10%', '再加一级', '再加一级'], max: 3 },
   { id: 'spin', t: '加特林', n: '高速齿轮', d: ['加特林预热时间 -40%，最高射速 +20%', '预热再 -30%，最高射速再 +20%'], max: 2, own: 1, ok: s => s.w === 'gatling' },
   { id: 'pellet', t: '霰弹炮', n: '扩容弹壳', d: ['每发弹丸 +3 颗', '每发弹丸再 +3 颗，散布收窄'], max: 2, own: 1, ok: s => s.w === 'shotgun' },
-  { id: 'napalm', t: '火焰', n: '凝固汽油', d: ['火焰射程 +30%，点燃伤害翻倍', '喷口变宽 50%'], max: 2, own: 1, ok: s => s.w === 'flamer' },
+  { id: 'napalm', t: '火焰', n: '凝固汽油', d: ['火焰射程 +25%，点燃伤害翻倍', '喷口变宽 40%，爆燃伤害 +50%'], max: 2, own: 1, ok: s => s.w === 'flamer' },
   { id: 'edge', t: '斩刃', n: '过载刃口', d: ['斩击范围 +25%，伤害 +20%', '每一刀都飞出剑气'], max: 2, own: 1, ok: s => s.w === 'blade' },
   { id: 'focus', t: '激光', n: '聚焦晶体', d: ['持续照射同一目标，1.2 秒内伤害升到 2 倍', '被激光击毁的敌人会爆炸：半径 90、伤害 60'], max: 2, own: 1, ok: s => s.w === 'laser' },
   { id: 'chain', t: '电弧', n: '高压线圈', d: ['电弧多跳 2 个敌人，跳跃距离 +40%', '电弧伤害 +35%'], max: 2, own: 1, ok: s => s.w === 'arc' },
@@ -1875,6 +1902,11 @@ const UPS = [
   { id: 'volt', t: '电磁炮', n: '高压电容', d: ['被电磁束击中的敌人向附近 3 个敌人放电，伤害 120', '光束加宽 60%，伤害 +30%'], max: 2, own: 1, ok: s => s.h === 'rail' },
   { id: 'shatter', t: '冷冻弹', n: '碎冰', d: ['冻住的虫子被打死时会碎裂：半径 90、伤害 70', '冰冻范围 +35%，多冻 1 秒'], max: 2, own: 1, ok: s => s.h === 'frost' },
   { id: 'lens', t: '天基激光', n: '聚焦镜组', d: ['光柱变宽 40%，跟随更快', '光柱多烧 1.5 秒，伤害 +25%'], max: 2, own: 1, ok: s => s.h === 'orbit' },
+  { id: 'horizon', t: '黑洞', n: '事件视界', d: ['黑洞范围 +30%，吸力更强', '黑洞多持续 1 秒，坍缩伤害 +50%'], max: 2, own: 1, ok: s => s.h === 'hole' },
+  { id: 'array', t: '雷暴线圈', n: '特斯拉阵列', d: ['每次多电 3 只虫子，范围 +20%', '可以多架 1 座线圈，每座多工作 3 秒'], max: 2, own: 1, ok: s => s.h === 'tesla' },
+  { id: 'hatch', t: '爬行雷群', n: '蜂拥而出', d: ['每次多放 3 只，跑得快 25%', '爆炸范围 +30%，炸过的地面会着火'], max: 2, own: 1, ok: s => s.h === 'brood' },
+  { id: 'venom', t: '毒雾弹', n: '剧毒配方', d: ['毒雾范围 +25%，毒性 +40%', '毒雾多留 3 秒，里面的虫子多受 25% 伤害'], max: 2, own: 1, ok: s => s.h === 'toxin' },
+  { id: 'reson', t: '音爆炮', n: '共振腔', d: ['音波更宽 30%、更远 20%', '多震晕 0.6 秒，被震中的虫子多受 25% 伤害'], max: 2, own: 1, ok: s => s.h === 'sonic' },
   { id: 'payload', t: '重武器', n: '高爆装药', d: ['重武器伤害 +25%，爆炸范围（或光束宽度）+30%', '再 +25% / +30%'], max: 2, ok: s => s.h !== 'cannon' },
   { id: 'reload', t: '重武器', n: '快速装填', d: ['重武器冷却 -22%', '冷却再 -22%，伤害 +25%'], max: 2, syn: ['m', 'loader'], ok: s => s.hcd > s.hcd0 * 0.41 },
   { id: 'overload', t: '大招', n: '超载核心', d: ['大招充能速度 +35%', '大招充能速度再 +35%'], max: 2, syn: ['t', 'coil'] },
@@ -1930,8 +1962,8 @@ const UPS = [
   { id: 'supply', t: '机体', n: '战地补给', d: ['每过一波（生存模式每分钟），空投 2 个修复包和 1 个零件箱'], max: 1 },
   { id: 'luck', t: '机体', n: '备用方案', d: ['立刻多得 3 次重抽'], max: 1 },
   { id: 'glass', t: '质变', n: '玻璃大炮', d: ['所有伤害 +60%，但最大装甲减少 35%'], max: 1, g: 1 },
-  { id: 'halt', t: '质变', n: '时间停止', d: ['放大招时，全场的虫子和虫弹都定住 3 秒'], max: 1, g: 1 },
-  { id: 'phoenix', t: '质变', n: '涅槃', d: ['被击毁时原地复活一次：恢复 60% 装甲，并把周围 320 内的虫子炸飞'], max: 1, g: 1 },
+  { id: 'release', t: '质变', n: '超核释放', d: ['放大招时，重武器和技能立刻就绪，之后 6 秒所有伤害 +40%'], max: 1, g: 1 },
+  { id: 'phoenix', t: '质变', n: '涅槃', d: ['被击毁时原地复活：恢复 80% 装甲、无敌 3 秒，并把周围 320 内的虫子炸飞。过 5 波（层）或 4 分钟后再次就绪'], max: 1, g: 1 },
   { id: 'sxp', t: '生存', n: '战斗分析', d: ['经验 +20%', '经验再 +20%', '经验再 +20%'], max: 3, surv: 1 },
   { id: 'sdrop', t: '生存', n: '补给空投', d: ['每 40 秒空投 1 个修复包和 1 个零件箱', '缩短到每 24 秒'], max: 2, surv: 1 },
   { id: 'sbomb', t: '生存', n: '轰炸支援', d: ['每 10 秒，3 发炮弹砸向虫子最密的地方', '每 8 秒，4 发', '每 6 秒，5 发'], max: 3, surv: 1 },
@@ -1951,13 +1983,13 @@ const upLv = u => u.eff ? u.eff() : u.rep ? 0 : U(u.id); // which of its texts a
 const upOk = u => !(NET.vs && VSNO.has(u.id)) && !(NET.on && NO_NET.has(u.id)) && (!u.surv || S.surv) && (u.eff ? u.eff() < u.d.length : U(u.id) < u.max) && (!u.ok || u.ok(S.st));
 const synOn = u => !!u.syn && SV.eq[u.syn[0] === 't' ? 'tr' : 'mod'].includes(u.syn[1]); // the matching part is mounted
 const TUR = [null, [0.45, 16, 0], [0.25, 16, 1], [0.18, 20, 1], [0.12, 26, 2]]; // auto turret: gap, damage, pierce
-const HVD = { cannon: 170, missile: 60, mortar: 240, rail: 760, frost: 130, orbit: 440 }; // heavy weapon base damage (per missile for the pod)
+const HVD = { cannon: 170, missile: 60, mortar: 240, rail: 760, frost: 130, orbit: 440, hole: 420, tesla: 44, brood: 110, toxin: 90, sonic: 230 }; // heavy weapon base damage (per missile for the pod)
 function stats() {
   const s3 = {}, s5 = {}; for (const f of FAMS) { const n = famN(f); s3[f] = n >= SET_A; s5[f] = n >= SET_B; }
   const d = MECHS[SV.mech], lv = mechLv(), e = SV.eq, tr = id => e.tr.includes(id), md = id => e.mod.includes(id);
   const mam = SV.mech === 'mammoth', pr = U('pierce') + (mam || SV.mech === 'mole' ? 1 : 0); // a mammoth's gun is slow and heavy
   const lw = wlv('w', e.main), lh = wlv('h', e.heavy), sl = id => e.sk.includes(id) ? wlv('s', id) : 0, sk_ = id => 1 + 0.06 * sl(id), x = {}; for (const id of e.sk) if (wlv('s', id) > 4) x[id] = 1;
-  const fp = (1 + 0.08 * lv[1]) * (1 + 0.06 * U('inf1')), dm = fp * (1 + 0.06 * lw) * (1 + 0.2 * U('pow')) * (md('fcs') ? 1.15 : 1) * (mam ? 1.45 : 1) * (s3.gun ? 1.15 : 1), rm = (1 + 0.15 * U('rate')) * (U('cold') ? 1.12 : 1) * (mam ? 0.8 : 1), rb = (1 + 0.1 * U('rate')) * (mam ? 0.8 : 1);
+  const fp = (1 + 0.08 * lv[1]) * (1 + 0.06 * U('inf1')), dm = fp * (1 + 0.06 * lw) * (1 + 0.2 * U('pow')) * (1 + 0.1 * idleN()) * (md('fcs') ? 1.15 : 1) * (mam ? 1.45 : 1) * (s3.gun ? 1.15 : 1), rm = (1 + 0.15 * U('rate')) * (U('cold') ? 1.12 : 1) * (mam ? 0.8 : 1), rb = (1 + 0.1 * U('rate')) * (mam ? 0.8 : 1);
   const hm = Math.pow(0.7, U('cool')) * (md('sink') ? 0.7 : 1), hr = hm * (1 + 0.12 * U('rate')), hcd0 = HVY[e.heavy].cd * (d.hv.twin ? 1.15 : 1), sc = Math.pow(0.8, U('skill')) * (1 - 0.05 * lv[2]) * (SV.mech === 'spider' ? 0.85 : 1) * (s3.gale ? 0.88 : 1);
   const pc = 1 + 0.1 * U('pierce'), bn = (tr('burn') ? 1 : 0) + U('ember'), hd = fp * (1 + 0.07 * lh) * (U('reload') > 1 ? 1.25 : 1) * (1 + 0.25 * U('payload')) * (U('volt') > 1 ? 1.3 : 1) * (s3.hvy ? 1.2 : 1);
   const s = {
@@ -1968,7 +2000,7 @@ function stats() {
     spinUp: 0.75 * (U('spin') > 0 ? 0.6 : 1) * (U('spin') > 1 ? 0.7 : 1), maxRate: 24 * (1 + 0.2 * U('spin')) * rm,
     gdmg: 10 * dm * pc, pierce: pr, heatPer: 0.0125 * hm, cool: 0.55 * (U('cool') > 0 ? 1.4 : 1) * (U('cold') ? 1.6 : 1),
     pel: 8 + 3 * U('pellet'), spread: U('pellet') > 1 ? 0.3 : 0.4, sgRate: 2.5 * rm, sgDmg: 15.5 * dm * pc, sgHeat: 0.07 * hm,
-    flR: 245 * (U('napalm') ? 1.3 : 1), flW: (U('napalm') > 1 ? 0.6 : 0.42) * (mam ? 1.2 : 1), flD: 168 * dm * rm, flBurn: ((U('napalm') ? 52 : 26) + 15 * bn) * fp, flHeat: 0.2 * hr,
+    flR: 290 * (U('napalm') ? 1.25 : 1), flW: (U('napalm') > 1 ? 0.64 : 0.45) * (mam ? 1.2 : 1), flD: 190 * dm * rm, flX: 70 * dm * rm * (U('napalm') > 1 ? 1.5 : 1), flBurn: ((U('napalm') ? 68 : 34) + 18 * bn) * fp, flHeat: 0.2 * hr,
     lsR: 700, lsD: 195 * dm * rm * pc, lsP: 3 + pr, lsHeat: 0.2 * hr, lsF: U('focus') > 0 ? 1 : 0, lsX: U('focus') > 1,
     arR: 400, arD: 168 * dm * rm * pc * (U('chain') > 1 ? 1.35 : 1), arJ: 5 + pr + (U('chain') ? 2 : 0), arJR: 190 * (U('chain') ? 1.4 : 1), arHeat: 0.18 * hr,
     blR: 165 * (U('edge') ? 1.25 : 1), blW: 1.25, blD: 71 * dm * (U('edge') ? 1.2 : 1), blRate: 2.5 * rb, blAll: U('edge') > 1,
@@ -1980,6 +2012,11 @@ function stats() {
     cell: md('cell'), spikes: md('spikes'), trail: md('trail'), capac: md('capac'), siphon: md('siphon'), barrier: md('barrier'),
     bkD: 110 * fp * sk_('blink') * (U('blk') ? 2 : 1), dcT: 7 + 3 * U('dec'), dcR: 180 * (U('dec') ? 1.3 : 1), dcD: 260 * fp * sk_('decoy') * (U('dec') ? 1.6 : 1), waW: 300 * (U('wal') ? 1.4 : 1), waR: U('wal') > 0, ovT: 5 + 0.2 * sl('over') + 2 * U('ovr'), ovC: U('ovr') > 0, tmR: 330 * (U('tim') ? 1.3 : 1), tmV: U('tim') > 0,
     frR: 185 * (U('shatter') > 1 ? 1.35 : 1) * (1 + 0.3 * U('payload')), frT: 2.6 + (U('shatter') > 1 ? 1 : 0), shat: U('shatter') > 0, obR: 62 * (U('lens') ? 1.4 : 1) * (1 + 0.3 * U('payload')), obT: 3 + (U('lens') > 1 ? 1.5 : 0), obV: U('lens') ? 420 : 290, obM: U('lens') > 1 ? 1.25 : 1,
+    hoR: 215 * (U('horizon') ? 1.3 : 1) * (1 + 0.3 * U('payload')), hoT: 2.2 + (U('horizon') > 1 ? 1 : 0), hoB: (U('horizon') > 1 ? 1.5 : 1) * (lh > 4 ? 1.6 : 1), hoP: U('horizon') ? 1.35 : 1,
+    teN: 4 + (U('array') ? 3 : 0), teR: 240 * (U('array') ? 1.2 : 1) * (1 + 0.15 * U('payload')), teT: 8 + (U('array') > 1 ? 3 : 0), teM: 2 + (U('array') > 1 ? 1 : 0),
+    brN: 6 + (U('hatch') ? 3 : 0), brR: 72 * (U('hatch') > 1 ? 1.3 : 1) * (1 + 0.3 * U('payload')), brV: 330 * (U('hatch') ? 1.25 : 1), brF: U('hatch') > 1,
+    toR: 165 * (U('venom') ? 1.25 : 1) * (1 + 0.3 * U('payload')), toT: 6 + (U('venom') > 1 ? 3 : 0), toV: U('venom') > 1,
+    soR: 390 * (U('reson') ? 1.2 : 1) * (1 + 0.15 * U('payload')), soW: 0.55 * (U('reson') ? 1.3 : 1), soS: 0.8 + (U('reson') > 1 ? 0.6 : 0), soV: U('reson') > 1,
     ultM: (1 + 0.15 * (lv[3] || 0)) * (tr('coil') ? 1.3 : 1) * (1 + 0.35 * U('overload')) * (s3.core ? 1.25 : 1),
     ventR: U('vent') ? (U('vent') > 1 ? 230 : 170) : 0, ventD: (U('vent') > 1 ? 100 : 60) * fp,
     hcd: hcd0 * (1 - 0.02 * lh) * Math.max(0.4, Math.pow(0.78, U('reload')) * Math.pow(0.94, U('inf3')) * (md('loader') ? 0.75 : 1) * (s3.hvy ? 0.9 : 1)),
@@ -1994,10 +2031,10 @@ function stats() {
     turret: Math.min(4, U('turret') + (md('turret') ? 1 : 0)), magnet: Math.min(2, (md('magnet') ? 1 : 0) + U('magnet')),
     leech: (tr('leech') ? 1 : 0) + U('leech'), last: tr('last'), plan: tr('plan'), vet: tr('vet'), salvage: tr('salvage'),
     nova: U('nova') > 0, storm: U('storm') > 0, frenzy: U('frenzy') > 0, heart: U('heart') > 0,
-    hAim: { mortar: [680, 120], frost: [620, 90], orbit: [760, 0] }[e.heavy] || null,
+    hAim: { mortar: [680, 120], frost: [620, 90], orbit: [760, 0], hole: [700, 0], tesla: [560, 60], toxin: [680, 90] }[e.heavy] || null,
     comboT: tr('combo') ? 4 : 2.5, comboCap: tr('combo') ? 75 : 50,
   };
-  s.hD *= e.heavy === 'orbit' ? s.obM : 1; s.hAimR = e.heavy === 'frost' ? s.frR : e.heavy === 'orbit' ? s.obR : 150 * s.hR;
+  s.hD *= e.heavy === 'orbit' ? s.obM : e.heavy === 'toxin' && U('venom') ? 1.4 : 1; s.hAimR = { frost: s.frR, orbit: s.obR, hole: s.hoR, tesla: s.teR, toxin: s.toR }[e.heavy] || 150 * s.hR;
   s.dps = mainDps(s); return s;
 }
 // the main weapon's damage per second on one target (a whole volley or combo hitting)
@@ -2007,13 +2044,15 @@ const PCT = v => Math.round(v * 100) + '%', SEC = v => (Math.round(v * 10) / 10)
 // what a card really changes, read from stats() before and after: [label zh, en, value, format]
 const R_DPS = ['主武器每秒伤害', 'Main weapon DPS', mainDps, INT], R_HD = ['重武器伤害', 'Heavy damage', s => s.hD, INT], R_HCD = ['重武器冷却', 'Heavy cooldown', s => s.hcd, SEC], R_ARM = ['最大装甲', 'Max armor', s => s.maxHp + s.arm, INT];
 const UPV = {
-  pow: [R_DPS], rate: [R_DPS], spin: [R_DPS, ['预热', 'Spin-up', s => s.spinUp, SEC]], pellet: [['弹丸', 'Pellets', s => s.pel, INT], R_DPS], napalm: [['射程', 'Range', s => s.flR, INT], ['喷口宽度', 'Nozzle width', s => s.flW / 0.42, PCT], ['每秒燃烧', 'Burn per second', s => s.flBurn, INT]],
+  pow: [R_DPS], rate: [R_DPS], spin: [R_DPS, ['预热', 'Spin-up', s => s.spinUp, SEC]], pellet: [['弹丸', 'Pellets', s => s.pel, INT], R_DPS], napalm: [['射程', 'Range', s => s.flR, INT], ['喷口宽度', 'Nozzle width', s => s.flW / 0.45, PCT], ['爆燃伤害', 'Fireball damage', s => s.flX, INT], ['每秒燃烧', 'Burn per second', s => s.flBurn, INT]],
   edge: [['斩击半径', 'Reach', s => s.blR, INT], R_DPS], focus: [R_DPS], chain: [['跳跃次数', 'Jumps', s => s.arJ, INT], R_DPS],
   cool: [['可连续开火', 'Fire before overheating', heatT, SEC]], pierce: [['穿透', 'Pierce', s => s.w === 'laser' ? s.lsP : s.w === 'arc' ? s.arJ : s.pierce + (s.w === 'shotgun' ? 1 : 0), INT], R_DPS], vent: [['热浪伤害', 'Heat wave damage', s => s.ventR ? s.ventD : 0, INT]],
   ember: [['点燃几率', 'Ignite chance', s => s.w === 'flamer' ? 1 : s.burnP, PCT], ['每秒燃烧', 'Burn per second', s => s.w === 'flamer' ? s.flBurn : s.burnD, INT]], crit: [['暴击几率', 'Crit chance', s => s.critP, PCT], ['暴击倍率', 'Crit damage', s => s.critM, v => '×' + v]],
   hunter: [['对精英和 Boss', 'Vs elites and bosses', s => s.hunter, v => '×' + v.toFixed(2)]], shard: [['破片', 'Shards', s => s.shards, INT]], swarm: [['导弹', 'Missiles', s => s.miN, INT]], cluster: [['小炸弹', 'Bomblets', s => s.moN, INT]],
   disc: [['同时飞行', 'In the air', s => s.swN, INT], ['锯盘半径', 'Disc radius', s => s.swR, INT]], glue: [['每次黏弹', 'Bombs per shot', s => s.skN, INT], ['爆炸半径', 'Blast radius', s => s.skR, INT], R_DPS], draw: [['蓄力时间', 'Charge time', s => s.bwT, v => v.toFixed(2) + L(' 秒', ' s')], R_DPS],
-  shatter: [['冰冻半径', 'Freeze radius', s => s.frR, INT], ['冰冻时间', 'Freeze time', s => s.frT, SEC]], lens: [['光柱半径', 'Beam radius', s => s.obR, INT], ['持续', 'Lasts', s => s.obT, SEC], R_HD], blk: [['冲击伤害', 'Blast damage', s => s.bkD, INT]], dec: [['诱饵时间', 'Decoy time', s => s.dcT, SEC], ['爆炸伤害', 'Blast damage', s => s.dcD, INT]],
+  shatter: [['冰冻半径', 'Freeze radius', s => s.frR, INT], ['冰冻时间', 'Freeze time', s => s.frT, SEC]], horizon: [['黑洞半径', 'Hole radius', s => s.hoR, INT], ['持续', 'Lasts', s => s.hoT, SEC], ['坍缩伤害', 'Collapse damage', s => s.hD * s.hoB, INT]], array: [['每次电击', 'Bugs per zap', s => s.teN, INT], ['范围', 'Reach', s => s.teR, INT], ['线圈', 'Coils', s => s.teM, INT], ['工作时间', 'Lasts', s => s.teT, SEC]],
+  hatch: [['雷蛛', 'Mines', s => s.brN, INT], ['爆炸半径', 'Blast radius', s => s.brR, INT]], venom: [['毒雾半径', 'Cloud radius', s => s.toR, INT], ['每秒中毒', 'Poison per second', s => s.hD, INT], ['持续', 'Lasts', s => s.toT, SEC]], reson: [['音波距离', 'Reach', s => s.soR, INT], ['震晕', 'Stun', s => s.soS, SEC]],
+  lens: [['光柱半径', 'Beam radius', s => s.obR, INT], ['持续', 'Lasts', s => s.obT, SEC], R_HD], blk: [['冲击伤害', 'Blast damage', s => s.bkD, INT]], dec: [['诱饵时间', 'Decoy time', s => s.dcT, SEC], ['爆炸伤害', 'Blast damage', s => s.dcD, INT]],
   wal: [['墙宽', 'Wall width', s => s.waW, INT]], ovr: [['超频时间', 'Overdrive time', s => s.ovT, SEC]], tim: [['力场半径', 'Field radius', s => s.tmR, INT]],
   volt: [R_HD, ['光束宽度', 'Beam width', s => s.rlW * 2, INT]], payload: [R_HD], reload: [R_HCD, R_HD], overload: [['大招充能速度', 'Ultimate charge', s => s.ultM, PCT]],
   quake: [['震地伤害', 'Quake damage', s => s.quakeR ? s.quakeD : 0, INT]], leap: [['跃进冷却', 'Leap cooldown', s => s.lcd, SEC], ['落地伤害', 'Landing damage', s => s.lD, INT]], ram: [['冲刺伤害', 'Dash damage', s => s.dashD, INT]], aegis: [['护盾时间', 'Shield time', s => s.shT, SEC]],
@@ -2217,10 +2256,14 @@ function killE0(e) {
 }
 // the damage an enemy just took, as a number over it (hits close together are added up)
 function dmgNum(e) {
-  const v = Math.round(e.dn); e.dn = 0; const cr = e.dnC; e.dnC = 0;
-  if (v < 1) return; let n = 0; for (const q of PT) if (q.k === 'num') n++; if (n > 45) return;
-  PT.push({ k: 'num', x: e.x + R(-8, 8), y: e.y, z: Math.max(0, e.z) + e.r * 1.6 + 14, s: String(v), v, cr, life: 0.7, max: 0.7 });
+  const v = Math.round(e.dn), cr = e.dnC, big = e.type === 'boss' || e.elite ? 1 : 0; e.dn = 0; e.dnC = 0; if (v < 1) return;
+  const [sx, sy] = toScreen(e.x, e.y, Math.max(0, e.z)); if (sx < -60 || sy < -60 || sx > W + 60 || sy > H + 80) return; // nobody would see it
+  let n = 0, old = null; for (const q of PT) if (q.k === 'num') { n++; if (!old && !q.big) old = q; }
+  if (n > 55) { if (!big) return; if (old) old.life = 0; } // a crowded screen: bosses and elites push out the small ones
+  PT.push({ k: 'num', big, x: e.x + R(-8, 8), y: e.y, z: Math.max(0, e.z) + e.r * 1.6 + 14, s: String(v), v, cr, life: 0.7, max: 0.7 });
 }
+// runs on the real clock: a slowed or frozen bug still shows every hit as it lands
+function numTick(e, dt) { if (e.dnT > 0) e.dnT -= dt; if (e.dn >= 8 && !(e.dnT > 0)) { dmgNum(e); e.dnT = e.type === 'boss' ? 0.2 : 0.28; } }
 // an explosion, a quake or a shockwave shakes burrowers out of the ground and stuns them
 const crack = (e, t, v) => { if (!(S.t < e.brkT) || v > e.brkV) e.brkV = v; e.brkT = Math.max(e.brkT || 0, S.t + t); }; // a cracked shell: everything I do to it hurts more
 function unearth(e, x, y, r, d) {
@@ -2270,6 +2313,8 @@ function cutDmg(d, shot) {
   if (p.ultT > 0 && p.id === 'crab') d *= NET.vs ? 0.4 : 0.2;
   return d;
 }
+// one hit never ends a run by itself: whatever goes over 18% of the armor counts less and less, 34% is the most a hit can take
+const softHit = d => { if (NET.vs) return d; const m = P.maxHp, a = m * 0.18; return d <= a ? d : a + m * 0.16 * (1 - Math.exp((a - d) / (m * 0.3))); };
 function hurt(d, shot) {
   const p = P;
   if (S.mode !== 'play' || p.dead || p.leap > 0 || p.dash > 0 || p.inv > 0) return;
@@ -2277,9 +2322,9 @@ function hurt(d, shot) {
   if (S.st.barrier && p.bar >= 1) { // the deflector takes the whole hit
     p.bar = 0; p.inv = 0.35; sfx.shield(); PT.push({ k: 'ring', x: p.x, y: p.y, s: p.def.r + 70, life: 0.35, max: 0.35, rgb: '40,150,240' }); sparks(p.x, p.y, 30, 12, '#9fd4ff'); popText(p.x, p.y - 20, L('偏转', 'Deflected')); return;
   }
-  p.calm = 0; d = cutDmg(d, shot); streakHit(d);
+  p.calm = 0; d = softHit(cutDmg(d, shot)); streakHit(d);
   if (p.os > 0) { const a = Math.min(p.os, d); p.os -= a; d -= a; }
-  p.hp -= d; p.inv = Math.max(p.inv, 0.12); p.flash = 0.15; S.hurt = 0.4; shake(4 + d * 0.25); sfx.hurt();
+  p.hp -= d; p.inv = Math.max(p.inv, 0.12 + (NET.vs ? 0 : 1.4 * Math.min(0.34, d / p.maxHp))); p.flash = 0.15; S.hurt = 0.4; shake(4 + d * 0.25); sfx.hurt();
   if (d >= 14) hitStop(0.05);
   hurtPerks();
   const tl = $('tl'); tl.classList.add('hit'); clearTimeout(hurt.to); hurt.to = setTimeout(() => tl.classList.remove('hit'), 220);
@@ -2343,6 +2388,7 @@ function fireHeavy(again) {
       BL.push({ k: 'mo', fr, x: ox, y: oy, z: oz, sx: ox, sy: oy, sz: oz, tx, ty, t: 0, dur: fr ? 0.35 + dd / 1500 : 0.6 + dd / 1300, d: hD, br: fr ? st.frR : 150 * st.hR, life: 9, p: 0, hit: [], r: 0, vx: 0, vy: 0 });
       PT.push({ k: 'flash', x: mx, y: my, z: oz, a, life: 0.08, max: 0.08, s: 1.6 });
     } else if (st.h === 'rail') railShot(mx, my, oz, hD);
+    else if (NEWH.has(st.h) && lo >= 0) newHeavy(st.h, ox, oy, oz, a, hD * (m.twin && st.h !== 'brood' ? 1.6 : 1), again === true); // twin mounts: one shot, stronger
   }
   dust(p.x, p.y, 4);
   if (again !== true) {
@@ -2351,13 +2397,13 @@ function fireHeavy(again) {
   }
   if (p.rk) { if (!NET.vs) p.hCd = Math.max(0.4, p.hCd - Math.min(2.5, 0.5 * p.rk)); p.rk = 0; } // the railgun reloads faster for every kill
   p.cRec = 1;
-  if (p.anc !== 2 && !p.def.heavyBody && st.h !== 'missile' && st.h !== 'orbit') { const kb = st.h === 'rail' ? 240 : 160; p.kx -= ca * kb; p.ky -= sa * kb; }
+  if (p.anc !== 2 && !p.def.heavyBody && !['missile', 'orbit', 'brood', 'tesla', 'hole'].includes(st.h)) { const kb = st.h === 'rail' ? 240 : 160; p.kx -= ca * kb; p.ky -= sa * kb; }
   shake(st.h === 'rail' ? 12 : 7);
-  ({ cannon: sfx.can, missile: sfx.missile, mortar: sfx.mortar, rail: sfx.rail, frost: sfx.mortar, orbit: sfx.warn })[st.h]();
+  ({ cannon: sfx.can, missile: sfx.missile, mortar: sfx.mortar, rail: sfx.rail, frost: sfx.mortar, orbit: sfx.warn, hole: sfx.mortar, tesla: sfx.mortar, brood: sfx.missile, toxin: sfx.mortar, sonic: () => {} })[st.h]();
 }
 // the mortar shell lands: blast, a patch of fire, and (with the card) bomblets that hop out of it
 function mortarLand(b) {
-  if (b.fr) return frostLand(b);
+  if (b.hk) return heavyLand(b); if (b.fr) return frostLand(b);
   const st = S.st; blast(b.tx, b.ty, b.br, b.d, false, b.mini ? 160 : 320, b.mini ? 0.5 : 1);
   if (b.mini) return;
   S.fires.push(st.hx ? { x: b.tx, y: b.ty, r: b.br * 0.8, t: st.moT + 2, d: 70 * st.hdm, lava: 1, sl: 1 } : { x: b.tx, y: b.ty, r: b.br * 0.75, t: st.moT, d: 55 * st.hdm });
@@ -2590,10 +2636,17 @@ function fireShotgun() {
   g.rec = 1; shake(4); sfx.shot();
   if (p.anc === 0 && !p.def.heavyBody) { p.kx -= ca * 70; p.ky -= sa * 70; }
 }
+// the stream of fire from a flamer. The flames ride along with the mech (o), so walking never leaves them behind
+function flameJet(o, x, y, z, a, R0, W0, dt) {
+  o.flA = Math.min(9, (o.flA || 0) + dt * 190);
+  while (o.flA >= 1) { o.flA--; const b = a + (R(-1, 1) + R(-1, 1)) * 0.5 * W0 * 1.05, v = R(500, 680), l = R0 / v * R(0.82, 1.04), u = R(dt); PT.push({ k: 'flame', jet: 1, ow: o, lx: o.x, ly: o.y, x: x + Math.cos(b) * v * u, y: y + Math.sin(b) * v * u, z, vx: Math.cos(b) * v, vy: Math.sin(b) * v, s: R(4, 7), gs: 18 + 46 * W0, life: l, max: l }); }
+  if (Math.random() < dt * 26) { const b = a + R(-W0, W0), v = R(420, 760); PT.push({ k: 'spark', x, y, z: z + 6, vx: Math.cos(b) * v + o.vx, vy: Math.sin(b) * v + o.vy, c: '#ffd45e', life: R(0.25, 0.5), max: 0.5 }); }
+}
 function flameTick(dt, mul) {
   const p = P, st = S.st, [mx, my, gz, gx, gy] = muzzle(), a = p.aim, R0 = st.flR * (p.anc === 2 ? 1.15 : 1), ml = hyp(mx - gx, my - gy);
-  for (let i = 0; i < 3; i++) { const b = a + R(-st.flW, st.flW) * 0.8, v = R(420, 560); PT.push({ k: 'flame', x: mx, y: my, z: gz, vx: Math.cos(b) * v + p.vx * 0.5, vy: Math.sin(b) * v + p.vy * 0.5, s: R(4, 7), life: R0 / v * R(0.85, 1.05), max: R0 / v }); }
+  flameJet(p, mx, my, gz, a, R0, st.flW, dt);
   if (barrelBlocked(mx, my)) { sfx.flame(); return; } // the flame splashes on the rock (the particles stop there)
+  const full = [];
   for (const e of EN) {
     if (e.dead || e.hid) continue;
     for (const c of circles(e)) {
@@ -2602,10 +2655,13 @@ function flameTick(dt, mul) {
       if (OB.length && obHit(gx, gy, c[0] - dx / (d || 1) * c[2] * 0.7, c[1] - dy / (d || 1) * c[2] * 0.7, 0) >= 0) continue; // behind a rock
       hitMain(e, st.flD * mul * dt, Math.cos(a) * 30 * dt, Math.sin(a) * 30 * dt, 1);
       if (NET.vs) { e.burn = 2.5; e.burnD = Math.max(e.burnD, st.flBurn); }
-      else { e.brn = Math.min(1, (S.t < e.brnT ? e.brn : 0) + dt / 1.5); e.brnT = S.t + 1; e.burn = 2.5; e.burnD = Math.max(e.burnD, st.flBurn * (1 + 1.5 * e.brn)); } // the longer it burns, the hotter
+      else { e.brn = Math.min(1, (S.t < e.brnT ? e.brn : 0) + dt / 1.5); e.brnT = S.t + 1; e.burn = 2.5; e.burnD = Math.max(e.burnD, st.flBurn * (1 + 1.5 * e.brn)); if (e.brn >= 1 && !(S.t < e.brX)) { e.brX = S.t + 1; full.push(e); } } // the longer it burns, the hotter
       break;
     }
   }
+  // a bug that is fully alight goes up in a fireball every second and sets fire to whatever stands around it
+  for (const e of full) { const x = e.x, y = e.y, r = 88; mainBlast(x, y, r, st.flX); for (const o of EN) if (!o.dead && !o.hid && gapE(o, x, y) < r) { o.burn = 2.5; o.burnD = Math.max(o.burnD, st.flBurn); } PT.push({ k: 'ring', x, y, s: r * 1.15, life: 0.3, max: 0.3, rgb: '250,110,20' }); for (let i = 0; i < 9; i++) { const b = R(TAU), v = R(60, 210); PT.push({ k: 'flame', jet: 1, x, y, z: 14, vx: Math.cos(b) * v, vy: Math.sin(b) * v, s: R(9, 16), life: R(0.25, 0.45), max: 0.45, up: 1 }); } }
+  if (Math.random() < dt * 7) { const q = R(0.45, 0.95) * R0, b = a + R(-0.7, 0.7) * st.flW; scorch(gx + Math.cos(b) * q, gy + Math.sin(b) * q, R(14, 26)); }
   // the fire also burns bug shots out of the air
   for (const b of EB) if (b.k !== 'm' && b.life > 0) { const dx = b.x - gx, dy = b.y - gy, d = hyp(dx, dy); if (d < R0 * 0.8 + ml && Math.abs(adiff(a, Math.atan2(dy, dx))) < st.flW + 0.06) { b.life = 0; gotShots(1); sparks(b.x, b.y, 14, 4, '#ffb347'); } }
   S.hitT = 0.05; sfx.flame();
@@ -2726,8 +2782,12 @@ function gainUlt(v) {
 }
 function useUlt() {
   const p = P; if (!canAct() || p.ult < 1 || p.ultT > 0 || p.leap > 0 || p.dash > 0) return;
-  p.ult = U('fusion') ? 0.3 : 0; S.ults++; shake(12); if (S.st.s5.core) { p.hCd = 0; p.cd[0] = p.cd[1] = 0; p.cor = 6; PT.push({ k: 'ring', x: p.x, y: p.y, s: 220, life: 0.5, max: 0.5, rgb: '226,165,38' }); } banner(ULT[p.id].n, ''); sfx.boom(1.1); p.ultMax = 0;
-  const a = p.aim; ultFlash(); if (U('halt')) timeStop();
+  p.ult = U('fusion') ? 0.3 : 0; S.ults++; shake(12); if (U('release')) { p.hCd = 0; p.cd[0] = p.cd[1] = 0; p.cor = 6; PT.push({ k: 'ring', x: p.x, y: p.y, s: 220, life: 0.5, max: 0.5, rgb: '226,165,38' }); } banner(ULT[p.id].n, S.st.s5.core ? L('双重释放', 'Double Release') : ''); p.u2 = S.st.s5.core ? 1 : 0; p.u2T = 0;
+  castUlt();
+}
+// what the ultimate does. With the core set it runs a second time as soon as the first one is over, at whatever the crosshair is on then
+function castUlt() {
+  const p = P, a = p.aim; p.ultMax = 0; sfx.boom(1.1); ultFlash();
   switch (p.id) {
     case 'spider': { const [tx, ty] = aimPoint(560); S.webs.push({ sx: p.x, sy: p.y, x: tx, y: ty, f: 0, t: 8, max: 8, r: 230 }); p.ultT = 0.4; sfx.shot(); say(L('蛛网，发射！', 'Web away!'), 1); break; }
     case 'centi': p.ultT = 5; p.inv = Math.max(p.inv, 5); sfx.dash(); sfx.anc(); say(L('全速碾过去！', 'Full speed. Run them over!'), 1); break;
@@ -2779,7 +2839,8 @@ function updAfter(dt) {
 }
 function updUlt(dt) {
   const p = P, st = S.st;
-  if (p.ultT > 0) { p.ultT -= dt; if (p.ultT <= 0) { p.ultT = 0; endUlt(); } }
+  if (p.ultT > 0) { p.ultT -= dt; if (p.ultT <= 0) { p.ultT = 0; endUlt(); if (p.u2) { p.u2 = 0; p.u2T = 0.2; } } }
+  if (p.u2T > 0 && !p.dead && S.mode === 'play' && p.leap <= 0 && p.dash <= 0 && (p.u2T -= dt) <= 0) { p.u2T = 0; readAim(true); popText(p.x, p.y - 34, L('第二次！', 'Again!')); shake(8); castUlt(); }
   for (const w of S.webs) { // the web flies out, lands, then holds whatever walks on it
     if (w.f < 1) { w.f = Math.min(1, w.f + dt / 0.35); if (w.f >= 1 && !w.rm) { dust(w.x, w.y, 14); PT.push({ k: 'ring', x: w.x, y: w.y, s: w.r, life: 0.4, max: 0.4 }); sfx.anc(); } continue; }
     w.t -= dt;
@@ -3025,7 +3086,7 @@ function newSkill(id) {
   return true;
 }
 // how fast time runs for something at (x, y)
-function timeAt(x, y, boss) { for (const f of S.fields) if ((x - f.x) ** 2 + (y - f.y) ** 2 < f.r * f.r) return f.r > 1000 ? boss ? 0.12 : 0.02 : boss ? 0.6 : 0.3; return 1; }
+function timeAt(x, y, boss) { for (const f of S.fields) if ((x - f.x) ** 2 + (y - f.y) ** 2 < f.r * f.r) return boss ? 0.6 : 0.3; return 1; }
 function timeK(e, dt) {
   let k = 1;
   if (S.fields.length) { k = timeAt(e.x, e.y, e.type === 'boss'); if (e.tmv > 0) e.tmv -= dt; if (k < 1) for (const f of S.fields) if (f.v) e.tmv = 0.1; }
@@ -3122,7 +3183,7 @@ const bladeTwo = bySrcW(() => {
 });
 function updMore(dt) {
   if (P.bl2 > 0 && (P.bl2 -= dt) <= 0 && !P.dead) bladeTwo();
-  updPerks(dt); updBeams(dt); updCards(dt);
+  updPerks(dt); updBeams(dt); updCards(dt); updHeavy(dt);
   for (const f of S.fields) f.t -= dt; S.fields = S.fields.filter(f => f.t > 0);
   for (const f of S.frosts) { f.t -= dt; if (f.sl && !f.rm) for (const e of EN) if (!e.dead && !e.hid && !e.fly && gapE(e, f.x, f.y) < f.r) { if (e.type === 'boss') e.chill = Math.max(e.chill || 0, 0.2); else e.slow = Math.max(e.slow || 0, 0.15); } } S.frosts = S.frosts.filter(f => f.t > 0);
   for (const w of S.walls) { w.t -= dt; if (w.v) { w.x += Math.cos(w.a) * w.v * dt; w.y += Math.sin(w.a) * w.v * dt; } if (w.rm) continue; const c = Math.cos(w.a), s = Math.sin(w.a); // the wall shocks whatever leans on it
@@ -3139,11 +3200,12 @@ function updMore(dt) {
     v.t -= dt; const f = 1 - v.t / v.max;
     for (const e of EN) {
       if (e.dead || e.hid || e.type === 'nest') continue; const dx = v.x - e.x, dy = v.y - e.y, d = hyp(dx, dy) || 1; if (d > v.r + e.r) continue;
-      if (!v.rm) dmgE(e, (v.mini ? 20 * kd() : 34 * S.st.fp * uk()) * dt, 0, 0, true); if (e.dead || e.type === 'boss') continue;
-      const p = Math.min(d, (150 + 190 * f) * dt), sw = Math.min(90, d) * 1.5 * dt; e.x += dx / d * p - dy / d * sw; e.y += dy / d * p + dx / d * sw; e.slow = 0.15;
+      if (!v.rm) { if (v.hv) asHv(() => dmgE(e, v.d * 0.3 * dt, 0, 0, true)); else dmgE(e, (v.mini ? 20 * kd() : 34 * S.st.fp * uk()) * dt, 0, 0, true); } if (e.dead || e.type === 'boss') continue;
+      const p = Math.min(d, (150 + 190 * f) * (v.hv && !v.rm ? S.st.hoP * 1.2 : 1) * dt), sw = Math.min(90, d) * 1.5 * dt; e.x += dx / d * p - dy / d * sw; e.y += dy / d * p + dx / d * sw; e.slow = 0.15;
     }
     if (Math.random() < dt * 50) { const a = R(TAU), r = v.r * R(0.6, 1); PT.push({ k: 'spark', x: v.x + Math.cos(a) * r, y: v.y + Math.sin(a) * r, z: 6, vx: -Math.cos(a + 0.7) * 420, vy: -Math.sin(a + 0.7) * 420, c: '#8f7bff', life: 0.35, max: 0.35 }); }
-    if (v.t <= 0 && v.mini) { if (!v.rm) blast(v.x, v.y, 110, 60 * kd(), false, 120, 0.4); } else if (v.t <= 0 && !v.rm) { blast(v.x, v.y, 230, 320 * S.st.fp * uk(), false, 460, 1.2); for (const s of [280, 190]) PT.push({ k: 'ring', x: v.x, y: v.y, s, life: 0.5, max: 0.5, rgb: '90,60,220' }); PT.push({ k: 'pillar', x: v.x, y: v.y, life: 0.4, max: 0.4, w: 2, rgb: '150,120,255' }); sfx.wave(); }
+    if (v.t <= 0 && v.hv) { if (S.st.hx) for (const e of EN) if (!e.dead && !e.hid && gapE(e, v.x, v.y) < v.r) e.vul = Math.max(e.vul || 0, 5); asHv(() => blast(v.x, v.y, Math.max(170, v.r * 0.85), v.d * S.st.hoB, false, 420, 1.1)); for (const s of [v.r, v.r * 0.6]) PT.push({ k: 'ring', x: v.x, y: v.y, s, life: 0.45, max: 0.45, rgb: '90,60,220' }); PT.push({ k: 'pillar', x: v.x, y: v.y, life: 0.35, max: 0.35, w: 1.5, rgb: '150,120,255' }); sfx.wave(); }
+    else if (v.t <= 0 && v.mini) { if (!v.rm) blast(v.x, v.y, 110, 60 * kd(), false, 120, 0.4); } else if (v.t <= 0 && !v.rm) { blast(v.x, v.y, 230, 320 * S.st.fp * uk(), false, 460, 1.2); for (const s of [280, 190]) PT.push({ k: 'ring', x: v.x, y: v.y, s, life: 0.5, max: 0.5, rgb: '90,60,220' }); PT.push({ k: 'pillar', x: v.x, y: v.y, life: 0.4, max: 0.4, w: 2, rgb: '150,120,255' }); sfx.wave(); }
   }
   S.vort = S.vort.filter(v => v.t > 0);
 }
@@ -3215,12 +3277,12 @@ const FAM = {
   hunt: { n: ['猎杀', 'Hunter'], ic: 'crit', c: '#7a3fc0', a: ['暴击几率 +10%', 'Crit chance +10%'], b: ['弹射暴击：暴击会弹到附近另外 2 只虫子身上，伤害 60%', 'Ricochet Crit: crits jump to 2 more bugs nearby for 60% damage'] },
   guard: { n: ['壁垒', 'Bulwark'], ic: 'shield', c: '#1769c4', a: ['最大装甲 +40', 'Max armor +40'], b: ['绝境护盾：装甲低于 40% 时自动张开 4 秒护盾，弹回所有虫弹（每 20 秒一次）', 'Last Wall: below 40% armor a shield opens for 4 s and bounces every bug shot back (every 20 s)'] },
   gale: { n: ['疾风', 'Gale'], ic: 'dash', c: '#12804e', a: ['移动速度 +8%，技能冷却 -12%', 'Move speed +8%, skill cooldowns −12%'], b: ['连环技：放技能时放出一圈冲击（半径 190、伤害 110）并清掉虫弹，另一个技能的冷却减 2 秒', 'Chain Skill: using a skill sends out a shock (radius 190, 110 damage) that wipes out bug shots, and takes 2 s off the other skill'] },
-  core: { n: ['核心', 'Core'], ic: 'coil', c: '#a86a06', a: ['大招充能速度 +25%', 'Ultimate charge speed +25%'], b: ['超核释放：放大招时，重武器和技能立刻就绪，之后 6 秒所有伤害 +40%', 'Core Release: using the ultimate readies the heavy weapon and both skills, and all damage is +40% for 6 s'] },
+  core: { n: ['核心', 'Core'], ic: 'coil', c: '#a86a06', a: ['大招充能速度 +25%', 'Ultimate charge speed +25%'], b: ['双重释放：大招放一次等于放两次，第二次自动接上、不耗充能', 'Double Release: every ultimate goes off twice; the second one follows by itself and costs nothing'] },
 };
 const FAMS = Object.keys(FAM), SET_A = 3, SET_B = 5;
 { // which card is in which series
-  const m = { gun: 'pow rate spin pellet edge disc draw glue pierce cold rico stand', hvy: 'shard swarm cluster volt shatter lens payload reload twin flak mines grav feed', elem: 'ember vent napalm focus chain nova storm frostb toxic emf',
-    hunt: 'crit hunter frenzy turret wing combo exec first desp glass', guard: 'armor heart leech magnet bunker aegis nano wal absorb orbs ward supply phoenix', gale: 'thrust skill leap fury ram blk dec surge ovr tim quake stomp after second kinetic luck', core: 'overload cool ampl batt fusion halt' };
+  const m = { gun: 'pow rate spin pellet edge disc draw glue pierce cold rico stand', hvy: 'shard swarm cluster volt shatter lens horizon array hatch venom reson payload reload twin flak mines grav feed', elem: 'ember vent napalm focus chain nova storm frostb toxic emf',
+    hunt: 'crit hunter frenzy turret wing combo exec first desp glass', guard: 'armor heart leech magnet bunker aegis nano wal absorb orbs ward supply phoenix', gale: 'thrust skill leap fury ram blk dec surge ovr tim quake stomp after second kinetic luck', core: 'overload cool ampl batt fusion release' };
   for (const f in m) for (const id of m[f].split(' ')) UPS.find(u => u.id === id).f = f;
 }
 const famN = f => { let n = 0; for (const u of UPS) if (u.f === f) n += S.ups[u.id] || 0; return n; };
@@ -3308,6 +3370,7 @@ function updCards(dt) {
   S.mines = S.mines.filter(m => m.t > 0 && !(m.hot <= 0 && mineHit(m)) && (m.hot -= dt, 1)); S.sents = S.sents.filter(s => s.t > 0);
   if (p.dead || S.mode !== 'play') return;
   const sp = hyp(p.vx, p.vy), k = kd();
+  if (p.phx && U('phoenix') && (S.surv ? S.time - p.phT >= 240 : S.wave - p.phW >= 5)) { p.phx = 0; popText(p.x, p.y - 34, L('涅槃就绪', 'Phoenix ready')); sfx.heal(); }
   p.stT = sp < 30 && p.leap <= 0 && p.dash <= 0 ? Math.min(2, (p.stT || 0) + dt) : 0;
   if (U('orbs')) { // blades that circle the mech: cut bugs, and at level 2 bug shots too
     const n = U('orbs') > 1 ? 4 : 2, r = orbR(); p.obA = (p.obA || 0) + dt * 3.4;
@@ -3356,10 +3419,8 @@ function lvlWave() { // survival: the card that makes a level-up hit
 }
 // the heavy weapon pulls the bugs around the crosshair together
 function gravShot() { const [x, y] = aimPoint(600); S.vort.push({ x, y, r: 190, t: 1.3, max: 1.3, mini: 1 }); }
-// the ultimate stops time: bugs and their shots stand still
-function timeStop() { const p = P; S.fields.unshift({ x: p.x, y: p.y, r: 1500, t: 3, max: 3, v: 0 }); sfx.wave(); PT.push({ k: 'ring', x: p.x, y: p.y, s: 900, life: 0.7, max: 0.7, rgb: '110,80,220' }); popText(p.x, p.y - 34, L('时间停止', 'Time stops')); }
 function phoenix() {
-  const p = P; if (!U('phoenix') || p.phx) return false; p.phx = 1; p.hp = p.maxHp * 0.6; p.inv = 2.5;
+  const p = P; if (!U('phoenix') || p.phx) return false; p.phx = 1; p.phW = S.wave; p.phT = S.time; p.hp = p.maxHp * 0.8; p.inv = 3;
   blast(p.x, p.y, 320, 420 * kd(), false, 600, 1.2); clearShots(p.x, p.y, 420, '#ffb347'); for (const s of [330, 230, 130]) PT.push({ k: 'ring', x: p.x, y: p.y, s, life: 0.6, max: 0.6, rgb: '255,130,30' }); PT.push({ k: 'pillar', x: p.x, y: p.y, life: 0.6, max: 0.6, w: 2.4, rgb: '255,150,50' });
   banner(L('涅槃', 'Phoenix'), L('机甲在火里重新站了起来', 'The mech rises from the fire')); sfx.heal(); return true;
 }
@@ -3380,6 +3441,103 @@ function drawCardsTop(c, kz) {
   if (!P || P.dead || P.under || S.mode === 'over' || !U('orbs')) return;
   const n = U('orbs') > 1 ? 4 : 2, r = orbR();
   for (let i = 0; i < n; i++) { const a = (P.obA || 0) + i / n * TAU, x = P.x + Math.cos(a) * r, y = P.y + Math.sin(a) * r - 22 * kz; c.strokeStyle = 'rgba(120,180,230,.5)'; c.lineWidth = 5; c.beginPath(); c.arc(P.x, P.y - 22 * kz, r, a - 0.5, a - 0.12); c.stroke(); c.save(); c.translate(x, y); c.rotate(a + S.t * 9); c.beginPath(); c.moveTo(19, 0); c.quadraticCurveTo(4, 4, 0, 19); c.quadraticCurveTo(-3, 5, -19, 0); c.quadraticCurveTo(-4, -4, 0, -19); c.quadraticCurveTo(4, -4, 19, 0); c.closePath(); c.fillStyle = '#f4f8fb'; c.fill(); c.strokeStyle = C.ink; c.lineWidth = 2; c.stroke(); c.restore(); }
+}
+/* ---------- round 12 heavy weapons: black hole, tesla coil, mine brood, toxin shell, sonic cannon ---------- */
+const HK = { hole: 1, toxin: 2, tesla: 3 }, HK_C = ['30,110,200', '120,90,240', '104,172,26', '40,140,240']; // what a lobbed shell opens into, and its colour
+const NEWH = new Set(['hole', 'tesla', 'brood', 'toxin', 'sonic']);
+function newHeavy(id, ox, oy, oz, a, d, again) {
+  const p = P, st = S.st;
+  if (id === 'sonic') { sonicShot(d, a); if (st.hx && !again) { p.soT = 0.35; p.soD = d * 0.5; } return; }
+  if (id === 'brood') {
+    const n = st.brN + (p.def.hv.twin ? 4 : 0); // the mines spill out sideways and find their own way
+    for (let i = 0; i < n; i++) { const b = a + PI * 0.9 * ((i + 0.5) / n * 2 - 1) + R(-0.15, 0.15), v = R(170, 260); BL.push({ k: 'cr', x: ox, y: oy, z: oz, vx: Math.cos(b) * v, vy: Math.sin(b) * v, a: b, d, br: st.brR, r: 7, life: 14 + R(2), go: 0.32 + i * 0.03, fu: st.brV, p: 0, hit: [], sd: R(TAU), tc: 0 }); }
+    sfx.plop(); return;
+  }
+  const [tx, ty] = aimPoint(...st.hAim), dd = hyp(tx - ox, ty - oy);
+  BL.push({ k: 'mo', hk: HK[id], x: ox, y: oy, z: oz, sx: ox, sy: oy, sz: oz, tx, ty, t: 0, dur: 0.26 + dd / 1700, d, br: st.hAimR, life: 9, p: 0, hit: [], r: 0, vx: 0, vy: 0 });
+  PT.push({ k: 'flash', x: ox + Math.cos(a) * 26, y: oy + Math.sin(a) * 26, z: oz, a, life: 0.08, max: 0.08, s: 1.5 });
+}
+function heavyLand(b) {
+  const st = S.st, x = b.tx, y = b.ty;
+  if (b.hk === 1) { S.vort.push({ x, y, r: st.hoR, t: st.hoT, max: st.hoT, hv: 1, d: b.d }); sfx.wave(); PT.push({ k: 'ring', x, y, s: st.hoR, life: 0.4, max: 0.4, rgb: HK_C[1] }); shake(5); }
+  else if (b.hk === 2) { S.toxs.push({ x, y, r: st.toR, t: st.toT, max: st.toT, d: b.d, tk: 0 }); sfx.spit(); PT.push({ k: 'ring', x, y, s: st.toR, life: 0.4, max: 0.4, rgb: HK_C[2] }); for (let i = 0; i < 18; i++) gasPuff(x, y, st.toR); }
+  else {
+    const own = S.coils.filter(c => !c.rm); if (own.length >= st.teM) own[0].t = 0.01; // one too many: the oldest goes out
+    S.coils.push({ x, y, r: st.teR, t: st.teT, max: st.teT, d: b.d, cd: 0.25 }); sfx.anc(); shake(4); dust(x, y, 10); PT.push({ k: 'ring', x, y, s: st.teR, life: 0.4, max: 0.4, rgb: HK_C[3] });
+  }
+}
+const gasPuff = (x, y, r) => { const a = R(TAU), q = Math.sqrt(Math.random()) * r * 0.9, l = R(0.9, 1.5); PT.push({ k: 'gas', nt: 1, x: x + Math.cos(a) * q, y: y + Math.sin(a) * q, z: R(4, 22), vx: R(-12, 12), vy: R(-12, 12), vz: R(4, 14), s: R(16, 30), gs: 10, life: l, max: l }); };
+function sonicShot(d, a) {
+  const p = P, st = S.st, R0 = st.soR, W0 = st.soW;
+  for (const e of EN) {
+    if (e.dead) continue; let near = 1e9; for (const c of circles(e)) { const dx = c[0] - p.x, dy = c[1] - p.y, q = hyp(dx, dy); if (q < R0 + c[2] && Math.abs(adiff(a, Math.atan2(dy, dx))) < W0 + Math.atan2(c[2], Math.max(q, 1))) near = Math.min(near, q); }
+    if (near > 1e8) continue; if (e.hid) { unearth(e, e.x, e.y, 60, d); if (e.dead || e.hid) continue; }
+    const b = Math.atan2(e.y - p.y, e.x - p.x), bs = e.type === 'boss'; if (!bs) e.stn = Math.max(e.stn || 0, st.soS); if (st.soV) e.vul = Math.max(e.vul || 0, st.soS + 0.6);
+    dmgE(e, d * (1 - 0.35 * clamp(near / R0, 0, 1)), Math.cos(b) * 620, Math.sin(b) * 620);
+  }
+  for (const [f, r] of [[0.3, 0.3], [0.66, 0.4]]) clearShots(p.x + Math.cos(a) * R0 * f, p.y + Math.sin(a) * R0 * f, R0 * r, '#ffe9b0');
+  PT.push({ k: 'sonic', x: p.x, y: p.y, z: 24, a, half: W0, R: R0, life: 0.5, max: 0.5 }); for (let i = 0; i < 12; i++) { const b = a + R(-W0, W0), q = R(60, R0 * 0.8); dust(p.x + Math.cos(b) * q, p.y + Math.sin(b) * q, 1); }
+  sfx.sonic(); shake(9);
+}
+// a spider mine: hops out, runs for the nearest bug, jumps and bursts. With nothing to hunt it keeps close to the mech. o: whose it is
+function crawl(b, dt, o) {
+  if (b.go > 0) { b.go -= dt; b.x += b.vx * dt; b.y += b.vy * dt; b.z = Math.max(0, b.z - 190 * dt); return false; }
+  if ((b.tc -= dt) <= 0 || (b.tgt && (b.tgt.dead || b.tgt.hid))) { b.tc = 0.25; b.tgt = null; let bd = 620; for (const e of EN) { if (e.dead || e.hid) continue; const q = gapE(e, b.x, b.y) + (b.pk === e.id ? -80 : 0); if (q < bd) { bd = q; b.tgt = e; } } if (b.tgt) b.pk = b.tgt.id; }
+  const t = b.tgt; let gx, gy; if (t) { gx = t.x; gy = t.y; } else { const a = b.sd + S.t * 1.3; gx = o.x + Math.cos(a) * (o.def.r + 60); gy = o.y + Math.sin(a) * (o.def.r + 60); }
+  const v = t ? b.fu || 330 : Math.min(330, hyp(gx - b.x, gy - b.y) * 4); b.a = turn(b.a, Math.atan2(gy - b.y, gx - b.x), dt * 9); b.x = clamp(b.x + Math.cos(b.a) * v * dt, 20, WORLD - 20); b.y = clamp(b.y + Math.sin(b.a) * v * dt, 20, WORLD - 20); b.sp = v;
+  const top = OB.length ? obTop(b.x, b.y, 6) : 0; b.z = lerp(b.z, t && t.z > 24 && hyp(gx - b.x, gy - b.y) < 70 ? t.z : top, 1 - Math.exp(-12 * dt));
+  return (t && gapE(t, b.x, b.y) < 12) || b.life <= 0;
+}
+function updCrawl(b, dt) {
+  if (!crawl(b, dt, P)) return; b.life = 0; const n0 = S.kills, st = S.st; blast(b.x, b.y, b.br, b.d, false, 190, 0.5); PT.push({ k: 'ring', x: b.x, y: b.y, s: b.br, life: 0.25, max: 0.25, rgb: '230,120,30' });
+  if (st.brF) S.fires.push({ x: b.x, y: b.y, r: 48, t: 1.8, d: 34 * st.hdm, tr: 1 });
+  if (st.hx && !b.sub && S.kills > n0 && Math.random() < 0.5) BL.push({ k: 'cr', sub: 1, x: b.x, y: b.y, z: 0, vx: R(-120, 120), vy: R(-120, 120), a: R(TAU), d: b.d, br: b.br, r: 7, life: 10, go: 0.25, fu: st.brV, p: 0, hit: [], sd: R(TAU), tc: 0 });
+}
+function updHeavy(dt) {
+  const p = P, st = S.st; if (!p) return;
+  if (p.soT > 0 && (p.soT -= dt) <= 0 && !p.dead && S.mode === 'play') asHv(() => sonicShot(p.soD, p.aim));
+  for (const c of S.coils) {
+    c.t -= dt; if (c.rm) continue;
+    if (c.t <= 0) { if (st.hx) asHv(() => { blast(c.x, c.y, 200, c.d * 6, false, 260, 0.8); for (const e of EN) if (!e.dead && !e.hid && e.type !== 'boss' && gapE(e, c.x, c.y) < 200) e.stn = Math.max(e.stn || 0, 1); PT.push({ k: 'ring', x: c.x, y: c.y, s: 210, life: 0.4, max: 0.4, rgb: HK_C[3] }); sfx.bolt(c.x); }); continue; }
+    if ((c.cd -= dt) > 0) continue; const l = [];
+    for (const e of EN) { if (e.dead || e.hid) continue; const q = gapE(e, c.x, c.y); if (q < c.r) l.push([q - (e.type === 'boss' ? 400 : e.elite ? 150 : 0), e]); }
+    if (!l.length) { c.cd = 0.1; continue; } c.cd = 0.34; c.fl = S.t + 0.1; l.sort((u, v) => u[0] - v[0]);
+    asHv(() => { for (const [, e] of l.slice(0, st.teN)) { zap([[c.x, c.y, 62], [e.x, e.y, Math.max(0, e.z) + 10]]); if (e.type !== 'boss') e.slow = Math.max(e.slow || 0, 0.12); dmgE(e, c.d); } }); if (loopOk(0.18)) sfx.zap();
+  }
+  S.coils = S.coils.filter(c => c.t > 0);
+  for (const c of S.toxs) {
+    c.t -= dt; if (Math.random() < dt * 20) gasPuff(c.x, c.y, c.r); if (c.rm) { if (NET.h) for (const e of EN) if (!e.dead && !e.hid && e.type !== 'boss' && gapE(e, c.x, c.y) < c.r) e.slow = Math.max(e.slow || 0, 0.12); continue; }
+    if (c.t <= 0) { if (st.hx) asHv(() => { blast(c.x, c.y, c.r, c.d * 3.2, false, 260, 1); PT.push({ k: 'ring', x: c.x, y: c.y, s: c.r * 1.1, life: 0.4, max: 0.4, rgb: '230,150,20' }); for (let i = 0; i < 14; i++) { const a = R(TAU), q = R(c.r); PT.push({ k: 'flame', jet: 1, x: c.x + Math.cos(a) * q, y: c.y + Math.sin(a) * q, z: 8, vx: R(-30, 30), vy: R(-30, 30), s: R(12, 22), life: R(0.3, 0.55), max: 0.55, up: 1 }); } }); continue; }
+    if ((c.tk -= dt) > 0) continue; c.tk = 0.5;
+    for (const e of EN) { if (e.dead || e.hid || gapE(e, c.x, c.y) >= c.r) continue; if (NET.vs) { asHv(() => dmgE(e, c.d * 0.5, 0, 0, true)); continue; } e.psn = (e.psn || 0) + c.d * 0.5 * cardMul(e); if (e.type !== 'boss') e.slow = Math.max(e.slow || 0, 0.3); if (st.toV) e.vul = Math.max(e.vul || 0, 0.8); }
+  }
+  S.toxs = S.toxs.filter(c => c.t > 0);
+}
+
+/* drawing: on the ground, then above it */
+function drawHvLow(c) {
+  for (const t of S.toxs) { const a = Math.min(1, t.t * 1.6, (t.max - t.t) * 5 + 0.2); zone(c, t.x, t.y, t.r, HK_C[2], { a, f: t.t / t.max, fill: 0.3 + 0.05 * Math.sin(S.t * 4), wash: 0.2, spin: 24 }); c.fillStyle = `rgba(150,205,40,${0.28 * a})`; for (let i = 0; i < 7; i++) { const b = i / 7 * TAU + S.t * 0.3 + t.x, q = t.r * (0.3 + 0.42 * ((i * 37 % 10) / 10)), s = t.r * (0.2 + 0.05 * Math.sin(S.t * 2 + i)); circ(c, t.x + Math.cos(b) * q, t.y + Math.sin(b) * q, s); } }
+  for (const t of S.coils) { const a = t.t < 1.5 ? 0.5 + 0.4 * Math.sin(S.t * 18) : 1; zone(c, t.x, t.y, t.r, HK_C[3], { a: 0.75 * a, f: t.t / t.max, fill: 0.07, wash: 0.06, rim: 0.5, spin: 40 }); c.fillStyle = 'rgba(30,39,51,.28)'; c.beginPath(); c.ellipse(t.x + 6, t.y + 4, 24, 17, 0, 0, TAU); c.fill(); }
+}
+function drawHvTop(c, kz) {
+  for (const t of S.coils) { // a tripod mast with three rings and a ball of light on top
+    const f = Math.min(1, (t.max - t.t) * 5), h = 62 * kz * f, x = t.x, y = t.y, on = t.fl > S.t; c.strokeStyle = C.ink; c.lineWidth = 6; for (let i = 0; i < 3; i++) { const b = i / 3 * TAU + 0.5; line(c, x, y - 16 * kz * f, x + Math.cos(b) * 22, y + Math.sin(b) * 22); }
+    c.lineWidth = 10; line(c, x, y, x, y - h); c.strokeStyle = C.wh; c.lineWidth = 5; line(c, x, y - 4, x, y - h * 0.8);
+    for (let i = 0; i < 3; i++) { const yy = y - h * (0.4 + i * 0.2), r = 13 - i * 2.4; c.beginPath(); c.ellipse(x, yy, r, r * 0.5, 0, 0, TAU); c.strokeStyle = C.ink; c.lineWidth = 6; c.stroke(); c.strokeStyle = '#4aa8ff'; c.lineWidth = 3; c.stroke(); }
+    c.fillStyle = `rgba(110,190,255,${on ? 0.6 : 0.3})`; circ(c, x, y - h, on ? 21 : 15); c.fillStyle = C.ink; circ(c, x, y - h, 10); c.fillStyle = on ? '#fff' : '#9fdcff'; circ(c, x, y - h, 7.4);
+  }
+  for (const b of BL) if (b.k === 'cr') { // a small black spider with a glowing belly
+    const y = b.y - (b.z + 7) * kz, s = b.rm ? 0.9 : 1, w = S.t * (b.sp > 60 ? 26 : 8) + (b.sd || 0); c.save(); c.translate(b.x, y); c.rotate(b.a || 0); c.strokeStyle = C.ink; c.lineWidth = 2.6; c.lineJoin = 'round'; c.beginPath();
+    for (let i = 0; i < 6; i++) { const sd = i < 3 ? 1 : -1, k = i % 3 - 1, q = Math.sin(w + i * 2.1) * 2.4; c.moveTo(k * 4 * s, sd * 4 * s); c.lineTo((k * 8 + q) * s, sd * 12 * s); c.lineTo((k * 12 + q) * s, sd * 16 * s); } c.stroke();
+    c.fillStyle = C.ink; c.beginPath(); c.ellipse(0, 0, 10 * s, 7.4 * s, 0, 0, TAU); c.fill(); c.fillStyle = C.wh; c.beginPath(); c.ellipse(-1, 0, 7 * s, 4.8 * s, 0, 0, TAU); c.fill(); c.fillStyle = Math.sin(S.t * 14 + (b.sd || 0)) > -0.2 ? '#ff5a1e' : '#7a2410'; circ(c, -1, 0, 3.4 * s); c.fillStyle = C.red; circ(c, 8 * s, 0, 2); c.restore();
+  }
+}
+// the sonic cannon's fan: bows of pressure racing outwards
+function drawSonic(c, q, y) {
+  const f = 1 - q.life / q.max; c.save(); c.translate(q.x, y); c.lineCap = 'round';
+  const g = c.createRadialGradient(0, 0, 20, 0, 0, q.R); g.addColorStop(0, `rgba(255,196,70,${0.05 * (1 - f)})`); g.addColorStop(1, `rgba(255,170,40,${0.42 * (1 - f)})`); c.fillStyle = g; c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, q.R * Math.min(1, 0.3 + f * 1.8), q.a - q.half, q.a + q.half); c.closePath(); c.fill();
+  for (let i = 0; i < 5; i++) { const u = f * 1.7 - i * 0.15; if (u <= 0 || u > 1.06) continue; const r = q.R * Math.min(1, u), al = (1 - u * 0.75) * Math.min(1, q.life * 8), w = (9 - i) * (0.6 + u * 0.7); for (const [lw, k] of [[w + 5, `rgba(60,36,6,${0.75 * al})`], [w, `rgba(255,176,40,${al})`], [w * 0.4, `rgba(255,252,232,${al})`]]) { c.strokeStyle = k; c.lineWidth = lw; c.beginPath(); c.arc(0, 0, r, q.a - q.half * 0.96, q.a + q.half * 0.96); c.stroke(); } }
+  c.restore();
 }
 /* ---------- input ---------- */
 // Every control and the keys it comes with. A code names the place on the keyboard (KeyW, Space) or a mouse button (Mouse0);
@@ -3439,7 +3597,7 @@ function act(a) { // a control was pressed
 addEventListener('keydown', e => {
   const k = (e.key || '').toLowerCase(), c = codeOf(e);
   if (SU.cap) return capKey(e, c); // the settings screen is waiting for a new key
-  if (e.target && e.target.tagName === 'INPUT' && e.target.type !== 'range') { if (k === 'enter') (e.target.closest('#net') ? netEnter : formEnter)(e.target.id); else if (k === 'escape') e.target.blur(); return; } // typing a room code, a name or an account
+  if (e.target && e.target.tagName === 'INPUT' && e.target.type !== 'range') { if (k === 'enter' && !e.isComposing && e.keyCode !== 229) (e.target.closest('#net') ? netEnter : formEnter)(e.target.id); else if (k === 'escape') e.target.blur(); return; } // typing a room code, a name or an account
   if (e.target && e.target.tagName === 'TEXTAREA') return;
   if (SU.on) { if (k === 'escape' && !e.repeat) closeOver(); return; }
   if (e.target && e.target.type === 'range' && k !== 'escape') return; // a slider keeps its own keys
@@ -3609,14 +3767,14 @@ function keysHtml() {
 }
 const pauseKeys = () => { $('psKeys').innerHTML = keysHtml(); hudNames(); $('psH').textContent = kOf('pause').length ? L(`按 ${kTxt('pause')} 或 Esc 继续。`, `Press ${kTxt('pause')} or Esc to resume.`) : L('按 Esc 继续。', 'Press Esc to resume.'); };
 function fillTitle() {
-  const d = MECHS[SV.mech], st = STAGE(SV.stage), e = SV.eq, md = modeOn(), can = hgCan(), clr = modeOpen();
+  const d = MECHS[SV.mech], st = STAGE(SV.stage), e = SV.eq, md = modeOn(), can = hgCan(), clr = modeOpen(), rnd_ = md === 'tower';
   $('bHangar').classList.toggle('can', Object.values(can).some(Boolean)); $('hgBtnT').textContent = Object.values(can).some(Boolean) ? L('有买得起的新东西', 'Something new in reach') : L('改造机甲，换装备', 'Upgrade and refit');
-  $('tiName').textContent = d.n;
-  $('tiCls').innerHTML = `<i>AR-${String(MECH_IDS.indexOf(SV.mech) + 4).padStart(2, '0')}</i>${esc(d.cls)}`;
-  $('tiLead').textContent = d.lead;
-  $('tiX').innerHTML = [[L('装甲', 'Armor'), P.maxHp], [L('速度', 'Speed'), Math.round(d.spd * (1 + 0.05 * mechLv()[2]))], [L('大招', 'Ultimate'), ULT[SV.mech].n]].map(([a, b]) => `<span>${a}<b>${b}</b></span>`).join('');
-  $('tiLo').innerHTML = [['weapon', ICN.w[e.main], WPN[e.main].n, L('主武器', 'Main')], ['weapon', ICN.h[e.heavy], HVY[e.heavy].n, L('重武器', 'Heavy')], ['skill', ICN.s[e.sk[0]], SKL[e.sk[0]].n, L('技能 1', 'Skill 1')], ['skill', ICN.s[e.sk[1]], SKL[e.sk[1]].n, L('技能 2', 'Skill 2')]].map(([t, i, n, k]) => `<button data-t="${t}" title="${L('去机库更换', 'Change in the hangar')}">${ico(i)}<span><small>${k}</small><b>${n}</b></span></button>`).join('');
-  for (const id of ['bPrev', 'bNext']) $(id).classList.toggle('hide', Object.keys(SV.mechs).length < 2);
+  $('tiName').textContent = rnd_ ? L('随机机甲', 'Random Mech') : d.n;
+  $('tiCls').innerHTML = rnd_ ? `<i>AR-??</i>${L('每 10 层换一套', 'A new set every ten floors')}` : `<i>AR-${String(MECH_IDS.indexOf(SV.mech) + 4).padStart(2, '0')}</i>${esc(d.cls)}`;
+  $('tiLead').textContent = rnd_ ? L('机甲、主武器和重武器随机发，打完每 10 层的 Boss 换一套。词条全部保留，武器专属的会变成新武器的。等级按你改造得最高的算。', 'You are dealt a random mech and weapons, and a new set after the boss of every tenth floor. Your cards stay, and weapon cards turn into those of the new weapon. Levels follow your best mech and weapons.') : d.lead;
+  $('tiX').innerHTML = (rnd_ ? [[L('机甲', 'Mechs'), MECH_IDS.length], [L('主武器', 'Main weapons'), Object.keys(WPN).length], [L('重武器', 'Heavy weapons'), Object.keys(HVY).length]] : [[L('装甲', 'Armor'), P.maxHp], [L('速度', 'Speed'), Math.round(d.spd * (1 + 0.05 * mechLv()[2]))], [L('大招', 'Ultimate'), ULT[SV.mech].n]]).map(([a, b]) => `<span>${a}<b>${b}</b></span>`).join('');
+  $('tiLo').innerHTML = [['weapon', ICN.w[e.main], WPN[e.main].n, L('主武器', 'Main')], ['weapon', ICN.h[e.heavy], HVY[e.heavy].n, L('重武器', 'Heavy')], ['skill', ICN.s[e.sk[0]], SKL[e.sk[0]].n, L('技能 1', 'Skill 1')], ['skill', ICN.s[e.sk[1]], SKL[e.sk[1]].n, L('技能 2', 'Skill 2')]].map(([t, i, n, k]) => rnd_ && t === 'weapon' ? `<button disabled title="${L('通天塔随机发', 'Dealt by the tower')}">${ico('dice')}<span><small>${k}</small><b>${L('随机', 'Random')}</b></span></button>` : `<button data-t="${t}" title="${L('去机库更换', 'Change in the hangar')}">${ico(i)}<span><small>${k}</small><b>${n}</b></span></button>`).join('');
+  for (const id of ['bPrev', 'bNext']) $(id).classList.toggle('hide', rnd_ || Object.keys(SV.mechs).length < 2);
   for (const b of $('tiMode').children) { const m = b.dataset.m; b.setAttribute('aria-selected', String(m === md)); b.disabled = m !== 'camp' && !clr; b.title = b.disabled ? L('先通关白原', 'Clear Snowfield first') : ''; }
   if (md === 'camp') {
     const sc = SV.best[st.id]; $('tiStage').textContent = `${st.code} · ${st.n}  ${'★'.repeat(st.star)}  · ${DIFF[SV.diff].n}`; $('tiScn').innerHTML = scene(st.id); $('tiStageS').textContent = st.sub;
@@ -3624,10 +3782,10 @@ function fillTitle() {
   } else {
     const tw = md === 'tower', r = SV.bt[tw ? 'tower1' : 'surv1']; $('tiScn').innerHTML = scene(tw ? 'swamp' : 'snow');
     $('tiStage').textContent = tw ? L(`${TW_N} 层 · ${DIFF[3].n}`, `${TW_N} floors · ${DIFF[3].n}`) : L(`${STAGES[0].n} · ${DIFF[3].n}`, `${STAGES[0].n} · ${DIFF[3].n}`);
-    $('tiStageS').textContent = tw ? L('六张地图各 10 层，从白原一路打上去', 'Six maps, ten floors each, from the snow up') : L('虫潮不停，打虫升级，看你能撑多久', 'An endless swarm. Level up and hold on');
+    $('tiStageS').textContent = tw ? L('六张地图各 10 层，机甲和武器每 10 层随机换', 'Six maps, ten floors each, with a random mech and weapons for each map') : L('虫潮不停，打虫升级，看你能撑多久', 'An endless swarm. Level up and hold on');
     $('tiStageK').textContent = r ? L(`我的最好：${brdTxt(tw ? 'tower1' : 'surv1', r)}`, `My best: ${brdTxt(tw ? 'tower1' : 'surv1', r)}`) : L('还没有成绩（点击看排行榜）', 'No result yet (click for the ranks)');
   }
-  $('tiKeys').innerHTML = keysHtml(); $('tiKeys').classList.toggle('hide', SV.lt.runs > 1); $('tiLead').classList.toggle('hide', SV.lt.runs < 2 && !touchMode); // the key list is for the first two runs; after that it lives in the settings
+  $('tiKeys').innerHTML = keysHtml(); $('tiKeys').classList.toggle('hide', SV.lt.runs > 1); $('tiLead').classList.toggle('hide', SV.lt.runs < 2 && !touchMode && !rnd_); // the key list is for the first two runs; after that it lives in the settings
   $('tiParts').textContent = String(SV.parts); $('tiAch').textContent = L(`完成 ${achCount()} / ${ACH.length}`, `${achCount()} of ${ACH.length} done`);
   const b1 = SV.bt.tower1; $('rkBtnT').textContent = b1 ? L(`通天塔 ${b1.f} 层`, `Tower: floor ${b1.f}`) : L('通天塔和生存模式', 'Tower and Survival');
   for (const id of ['bNet', 'bFr', 'bAcct']) $(id).classList.toggle('hide', NET_NO); $('bWeb').classList.toggle('hide', !NET_NO); if (NET_NO) $('bWeb').href = webUrl();
@@ -3635,7 +3793,7 @@ function fillTitle() {
 }
 function stepMech(d) { const l = MECH_IDS.filter(id => SV.mechs[id]); SV.mech = l[(l.indexOf(SV.mech) + d + l.length) % l.length]; saveNow(); sfx.ui(); titlePose(); fillTitle(); }
 // what is installed this run, as a row of small tags
-const ownedHtml = () => UPS.filter(u => U(u.id)).map(u => `<span class="${u.g ? 'g' : ''}">${ico(ICN.up[u.id])}${u.n}${U(u.id) > 1 ? ' ×' + U(u.id) : ''}</span>`).join('');
+const ownedHtml = () => UPS.filter(u => U(u.id)).map(u => `<span class="${u.g ? 'g' : ''}${S.tower && isIdle(u) ? ' idl' : ''}">${ico(ICN.up[u.id])}${u.n}${U(u.id) > 1 ? ' ×' + U(u.id) : ''}</span>`).join('') + idleHtml();
 // gold cards: after every third wave and a boss; in the tower every fifth floor; in survival every fifth level
 const goldDue = () => S.surv ? S.pkN % 5 === 0 : S.tower ? S.wave % 5 === 0 : S.wave % 3 === 0 || S.wave % 10 === 0;
 // draw n cards: cards for the equipped weapons and for parts already mounted come up more often; after every third wave
@@ -3658,6 +3816,7 @@ function cardHtml(u, i) {
 }
 function openPick() {
   S.mode = 'pick'; if (!S.surv) { S.combo = 0; S.comboT = 0; } if (NET.on) netPick();
+  if (S.tower && S.wave % 10 === 0 && S.wave < TW_N) twSwap(); else TW.sw = 0;
   dealCards(); show('pick'); $('hud').classList.add('hide'); resetTouch();
 }
 function dealCards() {
@@ -3665,7 +3824,7 @@ function dealCards() {
   const gold = S.choices.some(u => u.g), tch = document.body.classList.contains('touch'), rr = $('bRr'); rr.classList.toggle('hide', NET.vs || !(S.rr > 0)); rr.textContent = tch ? L(`重抽 · 剩 ${S.rr} 次`, `Draw again · ${S.rr} left`) : L(`重抽（R）· 剩 ${S.rr} 次`, `Draw again (R) · ${S.rr} left`);
   $('pkT').textContent = NET.vs ? vsScore() : S.surv ? L(`升到 ${S.lvl - S.lvP} 级`, `Level ${S.lvl - S.lvP}`) : L(`${waveT(S.wave)}清除`, `${waveT(S.wave)} cleared`);
   $('pkL').textContent = tch ? gold ? L('金色质变卡出现了！选一项改装。', 'Gold cards are here! Pick one upgrade.') : L('选一项改装。', 'Pick one upgrade.') : gold ? L('金色质变卡出现了！选一项改装，也可以按数字键。', 'Gold cards are here! Pick one upgrade, or press its number.') : L('选一项改装，也可以按数字键。', 'Pick one upgrade, or press its number.');
-  $('cards').style.setProperty('--n', S.choices.length);
+  $('pkS').innerHTML = twHtml(); $('cards').style.setProperty('--n', S.choices.length);
   $('cards').innerHTML = S.choices.map(cardHtml).join('');
   $('pkO').innerHTML = setsHtml() + ownedHtml();
   if (gold) sfx.gold();
@@ -3759,6 +3918,7 @@ function overBtns() {
 const again = () => { if (roomy()) netRoom(); else startRun(); };
 const backHome = () => { if (roomy()) netRoom(); else toTitle(); }; // out of the hangar: back to the room you came from
 function toTitle() {
+  twBack();
   S.mode = 'title'; S.tower = S.surv = false; S.boss = null; S.wave = 0; clearAreas();
   EN = []; BL = []; EB = []; PT = []; MK = []; PK = [];
   setStage(STAGE(SV.stage)); titlePose();
@@ -3769,8 +3929,9 @@ function resumeLabel() {
   const rb = $('bResume');
   if (S.resume) { const r = S.resume; rb.textContent = r.kind === 'surv' ? L(`继续生存 ${fmtTime(+r.time || 0)}`, `Resume survival ${fmtTime(+r.time || 0)}`) : r.kind === 'tower' ? L(`继续第 ${r.wave} 层`, `Resume floor ${r.wave}`) : L(`继续第 ${r.wave} 波`, `Resume wave ${r.wave}`); rb.classList.remove('hide'); } else rb.classList.add('hide');
 }
-const clearAreas = () => { for (const k of ['fires', 'novas', 'webs', 'strikes', 'beams', 'walls', 'decoys', 'fields', 'frosts', 'inks', 'quakes', 'vort', 'mines', 'sents']) S[k] = []; S.uf = null; };
+const clearAreas = () => { for (const k of ['fires', 'novas', 'webs', 'strikes', 'beams', 'walls', 'decoys', 'fields', 'frosts', 'inks', 'quakes', 'vort', 'coils', 'toxs', 'mines', 'sents']) S[k] = []; S.uf = null; };
 function newRun(res) {
+  twBack();
   const kind = NET.cfg ? NET.cfg.mode === 'coop' ? NET.cfg.kind : 'camp' : res ? modeOpen() && (res.kind === 'tower' || res.kind === 'surv') ? res.kind : 'camp' : modeOn(); S.tower = kind === 'tower'; S.surv = kind === 'surv'; S.waves = [];
   const st = S.tower ? twStage(res ? res.wave | 0 || 1 : 1) : S.surv ? STAGES[0] : NET.cfg ? STAGE(NET.cfg.stage) : res && res.stage ? STAGE(res.stage) : STAGE(SV.stage);
   EN = []; BL = []; EB = []; PT = []; MK = []; PK = [];
@@ -3779,6 +3940,7 @@ function newRun(res) {
   S.elites = 0; S.ults = 0; S.gear = 0; S.champs = 0; S.champN = 0; clearAreas(); S.saidElite = 0; S.saidUlt = 0; S.saidWorm = 0;
   S.wave = 0; S.score = 0; S.kills = 0; S.time = 0; S.ups = {}; S.boss = null; S.lastB = ''; S.bossN = 0; S.q = []; S.clearT = 0; S.bossT = 0; S.deadT = 0; S.wonT = 0; S.slow = 1; S.saidAnc = 0; S.saidHeat = 0; S.saidHaz = 0;
   S.combo = 0; S.comboT = 0; S.maxCombo = 0; S.hs = 0; S.hsT = 0; S.hsB = 20; S.hsM = 0; S.setsN = 0; S.rcT = 0; S.stop = 0; S.hitT = 0; S.killT = 0;
+  if (S.tower) twStart(res);
   P = makePlayer(); if (NET.on) netPlace(); layBody(P); cam.x = P.x; cam.y = P.y;
   if (res) {
     S.wave = Math.max(0, (res.wave | 0) - 1); S.score = res.score | 0; S.kills = res.kills | 0; S.time = +res.time || 0;
@@ -3793,7 +3955,7 @@ function newRun(res) {
   hudNames();
   show(null); $('hud').classList.remove('hide'); $('bossbar').classList.add('hide');
   if (document.activeElement) document.activeElement.blur();
-  say(L(`${P.def.n}，系统上线。出发。`, `${P.def.n}, systems online. Move out.`), 1);
+  say(S.tower ? L(`抽到了${twLine()}。出发。`, `You drew the ${twLine()}. Move out.`) : L(`${P.def.n}，系统上线。出发。`, `${P.def.n}, systems online. Move out.`), 1);
   if (NET.vs) vsRound(1); else if (S.surv) survStart(); else nextWave();
 }
 function nextWave() {
@@ -3815,7 +3977,7 @@ function nextWave() {
   if (NET.h && S.wave > 1) netEv(['w', S.wave, r2(S.time)]);
   S.gap = Math.min(40, 14 + lw * 2.2) * (S.tower ? 0.75 : 1) / S.q.length; // a wave never takes longer than about 40 s to arrive: later ones are denser instead
   if (NET.g) { NET.left = S.waveN; S.q = []; S.champN = 0; } // the host sends the bugs
-  banner(waveT(S.wave) + (S.tower && lw === 1 ? ' · ' + S.stage.n : ''), S.subs[S.wave - 1]);
+  banner(waveT(S.wave) + (S.tower && lw === 1 ? ' · ' + S.stage.n : ''), S.tower && lw === 1 ? twLine() : S.subs[S.wave - 1]);
   const s0 = SKL[S.st.sk[0]].n, s1 = SKL[S.st.sk[1]].n;
   resetTouch(); CUR.big = 1; for (const id of ['atk', 'mov']) $(id).classList.toggle('go', !S[id === 'atk' ? 'usedA' : 'usedM']); // the knobs pulse until they have been used once
   const k0 = touchMode ? L(`「${s0}」`, s0) : kTxt('s0'), k1 = touchMode ? L(`「${s1}」`, s1) : kTxt('s1');
@@ -4180,7 +4342,7 @@ function updPlayer(dt) {
     if (!p.roll && p.rollT > 0.5) { p.roll = true; sfx.anc(); dust(p.x, p.y, 8); }
     else if (p.roll && !mv) { p.roll = false; p.mom = 2.5; plant(p, 1); sfx.clank(); PT.push({ k: 'ring', x: p.x, y: p.y, s: 70, life: 0.25, max: 0.25, rgb: '230,140,20' }); }
   }
-  if (pool) hazDmg(ED(pool.k === 'lava' ? 22 : 7) * dt, pool);
+  if (pool) hazDmg(Math.min(ED(pool.k === 'lava' ? 22 : 7), p.maxHp * (pool.k === 'lava' ? 0.2 : 0.1)) * dt, pool);
   if (p.sl) stepSlash(dt);
   else if (p.leap > 0) {
     p.leap -= dt; const t = 1 - Math.max(0, p.leap) / p.leapDur;
@@ -4354,11 +4516,11 @@ function updEnemies(dt0) {
   for (const e of EN) {
     if (e.dead) continue;
     const dt = dt0 * timeK(e, dt0);
-    if (e.dn > 0 && (e.dnT = (e.dnT || 0) - dt) <= 0) { if (e.dn >= 8) { dmgNum(e); e.dnT = 0.28; } }
+    numTick(e, dt0);
     e.t += dt; if (e.fl > 0) e.fl -= dt; if (e.atk > 0) e.atk -= dt; if (e.shd > 0) e.shd -= dt;
     if (e.burn > 0) {
       e.burn -= dt; cutHp(e, e.burnD * dt); e.dn = (e.dn || 0) + e.burnD * dt;
-      if (Math.random() < dt * 9) PT.push({ k: 'flame', x: e.x + R(-6, 6), y: e.y + R(-6, 6), z: e.z + 10, vx: R(-10, 10), vy: R(-10, 10), s: R(3, 5), life: 0.35, max: 0.35, up: 1 });
+      if (Math.random() < dt * (S.t < e.brnT ? 12 + 14 * e.brn : 9)) { const w = e.r * 0.5; PT.push({ k: 'flame', jet: 1, x: e.x + R(-w, w), y: e.y + R(-w, w), z: e.z + 10, vx: R(-10, 10), vy: R(-10, 10), s: R(3, 5) + e.r * 0.12, life: 0.4, max: 0.4, up: 1 }); }
       if (e.hp <= 0) { killE(e); continue; }
     }
     if (e.psn > 0.5) { // the scorpion's venom: most of it bites in the first two seconds
@@ -4619,7 +4781,6 @@ function bossFoot(w, L) {
    on the surface for a few seconds (the time to hit it) before it digs in again */
 function updWorm(e, dt) {
   const p = foeOf(e), rage = rageOf(e), edge = (x, y) => x < 220 || y < 220 || x > WORLD - 220 || y > WORLD - 220;
-  if (e.dn > 0 && (e.dnT = (e.dnT || 0) - dt) <= 0 && e.dn >= 8) { dmgNum(e); e.dnT = 0.28; }
   if (e.st === 'under') {
     e.hid = 1; e.z = lerp(e.z, -80, 1 - Math.exp(-3 * dt));
     e.h = turn(e.h, Math.atan2(p.y - e.y, p.x - e.x), dt * 2);
@@ -4759,6 +4920,7 @@ function updBullets(dt) {
     if (b.k === 'mi') { updMissile(b, dt); continue; }
     if (b.k === 'sw') { updSaw(b, dt); continue; }
     if (b.k === 'st') { updSticky(b, dt); continue; }
+    if (b.k === 'cr') { updCrawl(b, dt); continue; }
     if (b.k === 'mo') {
       b.t += dt; const f = Math.min(1, b.t / b.dur);
       b.x = lerp(b.sx, b.tx, f); b.y = lerp(b.sy, b.ty, f); b.z = lerp(b.sz, 0, f) + Math.sin(f * PI) * (90 + b.dur * 110);
@@ -4936,7 +5098,8 @@ function updParts(dt) {
       case 'smoke': case 'steam': case 'd': case 'gas':
         q.x += q.vx * dt; q.y += q.vy * dt; q.z += q.vz * dt; q.s += q.gs * dt; q.vx *= 0.96; q.vy *= 0.96; break;
       case 'flame':
-        q.x += q.vx * dt; q.y += q.vy * dt; q.s += 26 * dt; q.vx *= 0.97; q.vy *= 0.97; if (q.up) q.z += 30 * dt; else q.z = Math.max(4, q.z - 18 * dt);
+        if (q.ow) { const o = q.ow, dx = o.x - q.lx, dy = o.y - q.ly; q.lx = o.x; q.ly = o.y; if (dx * dx + dy * dy < 3600) { q.x += dx; q.y += dy; } } // carried along by the mech that breathes it
+        q.x += q.vx * dt; q.y += q.vy * dt; q.s += (q.gs || 26) * dt; if (!q.ow) { q.vx *= 0.97; q.vy *= 0.97; } if (q.up) q.z += 30 * dt; else q.z = Math.max(4, q.z - 18 * dt);
         if (!q.up && (q.vx || q.vy)) for (const o of OB) if ((q.x - o.x) ** 2 + (q.y - o.y) ** 2 < (o.r * 0.85) ** 2) { q.vx = q.vy = 0; q.life = Math.min(q.life, 0.12); break; } // splashes on rocks
         break;
       case 'spark': q.x += q.vx * dt; q.y += q.vy * dt; q.vx *= 0.88; q.vy *= 0.88; break;
@@ -4946,7 +5109,7 @@ function updParts(dt) {
     }
   }
   PT = PT.filter(q => q.life > 0);
-  if (PT.length > 1400) PT.splice(0, PT.length - 1400);
+  if (PT.length > 1400) { let n = PT.length - 1400; PT = PT.filter(q => q.k === 'num' || n-- <= 0); } // too much going on: the oldest smoke goes, the damage numbers stay
 }
 let CAMQ = null;
 function updCam(dt) {
@@ -4986,24 +5149,25 @@ function update(dt) {
    them about a tenth of a second late, hit those, and tell the host. In a duel there are no bugs: whoever shoots decides
    the hit, whoever is hit works out the damage. Every guest has one direct line (WebRTC) to the host, and the host passes
    on what the others need to see; a public broker only introduces them. Player 0 is always the host. */
-const NETV = 4, NET_MAX = 4;    // everyone must speak the same version
+const NETV = 5, NET_MAX = 4;    // everyone must speak the same version
 const NET_URL = 'https://siong0727.github.io/baizhu-mecha/';             // where the online build lives, shown on pages that may not go online
 const NET_NO = !!window.claude || /(^|\.)claude(usercontent)?\.(ai|com)$/.test(location.hostname);
 const coHp = n => 1 + 0.6 * (n - 1), coBoss = n => n < 2 ? 1 : 1.3 + 0.2 * n, VS_WIN = 3; // bug and boss health by number of players; rounds to win
 const PAUSE_MAX = 180000;       // after three minutes anyone may lift a pause, in case its owner walked off
 // duels: raw damage is made for swarms, so each weapon gets its own rate. Sure hits (arc, laser, bow) count for less than dodgeable or close ones
-const PV_W = { gatling: 0.034, shotgun: 0.028, flamer: 0.03, blade: 0.02, laser: 0.0181, arc: 0.019, saw: 0.03, sticky: 0.026, bow: 0.017 };
-const PV_H = { cannon: 0.0558, missile: 0.022, mortar: 0.023, rail: 0.0155, frost: 0.0355, orbit: 0.0075 };
+const PV_W = { gatling: 0.034, shotgun: 0.028, flamer: 0.0265, blade: 0.02, laser: 0.0181, arc: 0.019, saw: 0.03, sticky: 0.026, bow: 0.017 };
+const PV_H = { cannon: 0.0558, missile: 0.022, mortar: 0.023, rail: 0.0155, frost: 0.0355, orbit: 0.0075, hole: 0.018, tesla: 0.0165, brood: 0.0165, toxin: 0.026, sonic: 0.039 };
 const PV_O = { x: 0.04, d: 0.009, f: 0.03, u: 0.07 }, PV_UM = 30; // skills, drones and turrets, fire on the ground, ultimates (with a limit per use)
 let SRC = 'x'; // what is dealing damage right now: w main weapon, h heavy weapon, u ultimate, d drone, f fire, x the rest
 const bySrc = (s, fn) => (...a) => { const o = SRC; SRC = s; try { return fn(...a); } finally { SRC = o; } };
-hitMain = bySrc('w', hitMain); fireHeavy = bySrc('h', fireHeavy); updBeams = bySrc('h', updBeams); mortarLand = (f => b => bySrc(b.mini ? 'u' : 'h', f)(b))(mortarLand); updMissile = bySrc('h', updMissile);
+hitMain = bySrc('w', hitMain); fireHeavy = bySrc('h', fireHeavy); updBeams = bySrc('h', updBeams); mortarLand = (f => b => bySrc(b.mini ? 'u' : 'h', f)(b))(mortarLand); updMissile = bySrc('h', updMissile); updCrawl = bySrc('h', updCrawl); const asHv = bySrc('h', fn => fn());
 hitE = (f => (e, b) => bySrc(b.k === 'c' ? 'h' : 'd', f)(e, b))(hitE); updAfter = bySrc('f', updAfter); updUlt = bySrc('u', updUlt); useUlt = (f => () => { if (NET.v) NET.v.ul = {}; bySrc('u', f)(); })(useUlt);
 const DL_Q = 85, DL_E = 115;    // how far behind (ms) the friends and the bugs are drawn, so movement stays smooth
-const VSNO = new Set(['nova', 'leech', 'magnet', 'frenzy', 'hunter', 'stomp', 'shatter', 'volt', 'ember', 'chain', 'flak', 'frostb', 'absorb', 'ampl', 'exec', 'first', 'feed', 'ward', 'supply', 'grav', 'rico', 'emf', 'halt', 'phoenix', 'luck']); // cards that do nothing in a duel
+const VSNO = new Set(['nova', 'leech', 'magnet', 'frenzy', 'hunter', 'stomp', 'shatter', 'volt', 'ember', 'chain', 'flak', 'frostb', 'absorb', 'ampl', 'exec', 'first', 'feed', 'ward', 'supply', 'grav', 'rico', 'emf', 'release', 'phoenix', 'luck']); // cards that do nothing in a duel
 const PCOL = ['30,130,230', '18,140,90', '214,120,10', '140,70,210'], PHEX = ['#1769c4', '#12804e', '#b5640a', '#7a3fc0']; // a colour for every player
 const rnd = n => { let s = ''; const b = new Uint8Array(n); crypto.getRandomValues(b); for (const v of b) s += '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'[v & 31]; return s; };
 const num = (v, d = 0, lo = -1e6, hi = 1e6) => { v = +v; return Number.isFinite(v) ? clamp(v, lo, hi) : d; };
+const BIG = 1e12; // the health of late bosses runs into the millions
 const r1 = v => Math.round(v * 10) / 10, r2 = v => Math.round(v * 100) / 100;
 const own_ = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 
@@ -5106,7 +5270,7 @@ function netJoin(code) {
   clearTimeout(NET.to); NET.to = setTimeout(() => { if (NET.ui === 'conn') netFail(NET.ls.length ? NO_WAY() : L('连接超时。检查一下网络再试。', 'Timed out. Check your connection and try again.')); }, 25000);
 }
 function netFail(msg) { netClose(); NET.ui = 'err'; NET.note = msg; renderNet(); }
-function netClose() { clearTimeout(NET.to); clearInterval(NET.hb); NET.hb = 0; if (NET.sig) { const s = NET.sig; NET.sig = null; s.close(); } for (const l of NET.ls.slice()) dropLink(l); NET.link = 0; NET.up = 0; NET.ok = 0; NET.ps = []; NET.early = new Map(); NET.tries = 0; }
+function netClose() { clearTimeout(NET.to); clearInterval(NET.hb); NET.hb = 0; if (NET.sig) { const s = NET.sig; NET.sig = null; s.close(); } for (const l of NET.ls.slice()) dropLink(l); NET.link = 0; NET.up = 0; NET.ok = 0; NET.ps = []; NET.early = new Map(); NET.tries = 0; CHT.l = []; IV.msg = ''; }
 function linkUp(l) {
   l.up = 1; l.seen = performance.now(); NET.link = NET.ls.filter(x => x.up).length;
   if (NET.host) l.pid = [1, 2, 3].find(i => !NET.ls.some(x => x !== l && x.pid === i)) || 3;
@@ -5149,7 +5313,7 @@ function netMsg(l, data) {
 }
 
 /* ----- loadouts and the list of who is in the room ----- */
-const myLoad = () => ({ m: SV.mech, e: JSON.parse(JSON.stringify(SV.eq)) });
+const myLoad = () => { const o = TW.own || { mech: SV.mech, eq: SV.eq }; return { m: o.mech, e: JSON.parse(JSON.stringify(o.eq)) }; };
 function cleanLoad(o) { // never trust what comes over the line: unknown parts are swapped for the basic ones
   o = o && typeof o === 'object' ? o : {}; const e = o.e && typeof o.e === 'object' ? o.e : {}, has = (t, id) => typeof id === 'string' && own_(t, id), two_ = (t, a, d) => [0, 1].map(i => Array.isArray(a) && has(t, a[i]) ? a[i] : d[i]);
   return { m: has(MECHS, o.m) ? o.m : 'spider', e: { main: has(WPN, e.main) ? e.main : 'gatling', heavy: has(HVY, e.heavy) ? e.heavy : 'cannon', sk: two_(SKL, e.sk, ['anchor', 'leap']), tr: two_(TRT, e.tr, [null, null]), mod: two_(MOD, e.mod, [null, null]), skin: has(SKIN, e.skin) ? e.skin : Object.keys(SKIN)[0] } };
@@ -5161,11 +5325,12 @@ function sendRo() { // host only: everyone's name, loadout, whether they are on 
   if (!NET.host) return; netEv(['ro', [[0, NET.name, myLoad(), here(), 1], ...NET.ps.map(p => [p.id, p.name, p.lo, p.rdy, p.ok])]]); netFlush(); renderNet();
 }
 const allSet = () => NET.ps.length > 0 && NET.ps.every(p => p.rdy && p.ok);
-function makeQs(pl) {
-  const m = SV.mech, e = SV.eq; NET.swap = { mech: m, eq: e }; QS = [];
-  try { for (const o of pl) { if (o.id === NET.id) continue; SV.mech = o.lo.m; SV.eq = o.lo.e; const q = makePlayer(); Object.assign(q, { pid: o.id, eq: o.lo.e, name: o.name, buf: [], ofs: null, tur: 0, down: 0, rev: 0, hp: 100, maxHp: 100, fl: null, rd: 0, in: 0, ko: 0 }); QS.push(q); } }
-  finally { SV.mech = m; SV.eq = e; NET.swap = null; } Q = QS[0] || null;
+function mkQ(o) { // a friend's mech, made the way our own is
+  const m = SV.mech, e = SV.eq; NET.swap = { mech: m, eq: e };
+  try { SV.mech = o.lo.m; SV.eq = o.lo.e; return Object.assign(makePlayer(), { pid: o.id, eq: o.lo.e, name: o.name, buf: [], ofs: null, tur: 0, down: 0, rev: 0, hp: 100, maxHp: 100, fl: null, rd: 0, in: 0, ko: 0 }); }
+  finally { SV.mech = m; SV.eq = e; NET.swap = null; }
 }
+function makeQs(pl) { QS = pl.filter(o => o.id !== NET.id).map(mkQ); Q = QS[0] || null; }
 
 /* ----- starting, ending ----- */
 function spotOf(i, n, vs) { if (!vs) return [WORLD / 2 + (i - (n - 1) / 2) * 150, WORLD / 2, -PI / 2]; const a = PI + i / n * TAU; return [WORLD / 2 + Math.cos(a) * 420, WORLD / 2 + Math.sin(a) * 420, na(a + PI)]; }
@@ -5173,7 +5338,8 @@ function netStart() { // the host's button; works once everybody is ready
   if (!NET.host || NET.on || !allSet()) return;
   const c = NET.set, vs = c.mode === 'vs', long = !vs && c.kind !== 'camp' && modeOpen(), st = long ? STAGES[0] : STAGE(c.stage), n = NET.ps.length + 1; layTerrain(st);
   const ok = o => !vs || Array.from({ length: n }, (_, i) => spotOf(i, n, 1)).every(([x, y]) => hyp(o.x - x, o.y - y) > o.r + 130);
-  const cfg = { mode: c.mode, stage: st.id, diff: long ? 3 : c.diff, kind: long ? c.kind : 'camp', rid: rnd(8), pl: [[0, NET.name, myLoad()], ...NET.ps.map(p => [p.id, p.name, p.lo])], ob: obOut(OB.filter(ok)), hz: hzOut(HZ.filter(ok)) };
+  const deal = long && c.kind === 'tower' ? twDeal(n) : null, lo = (o, i) => deal ? { m: deal[i].m, e: twMix(o.e, deal[i]) } : o;
+  const cfg = { mode: c.mode, stage: st.id, diff: long ? 3 : c.diff, kind: long ? c.kind : 'camp', rid: rnd(8), pl: [[0, NET.name, lo(myLoad(), 0)], ...NET.ps.map((p, i) => [p.id, p.name, lo(p.lo, i + 1)])], ob: obOut(OB.filter(ok)), hz: hzOut(HZ.filter(ok)) };
   for (const l of NET.ls) l.run = l.up && peerBy(l.pid) ? 1 : 0; netEv(['go', cfg]); netFlush(); netGo(cleanCfg(cfg));
 }
 function cleanCfg(c) {
@@ -5214,7 +5380,7 @@ function linkLost(l, bye) { // a line broke, or the other end said goodbye
   if (!linked(l)) return; const id = l.pid, p = peerBy(NET.host ? id : 0), nm = p ? p.name : L('好友', 'Your friend'); dropLink(l);
   if (NET.host) { // a guest is gone; the room stays
     if (!p) return; NET.ps = NET.ps.filter(x => x !== p); const msg = bye ? L(`${nm}离开了房间。`, `${nm} left the room.`) : L(`和${nm}的连接断了。`, `Lost the connection to ${nm}.`);
-    NET.note = msg; if (NET.on) peerOut(id, msg); sendRo(); return;
+    NET.note = msg; chAdd(-1, '', msg); if (NET.on) peerOut(id, msg); sendRo(); return;
   }
   const co = NET.co, on = NET.on, msg = bye ? L(`房主${nm}关闭了房间。`, `The host, ${nm}, closed the room.`) : L(`和房主${nm}的连接断了。`, `Lost the connection to the host, ${nm}.`), code = NET.code;
   netClose(); NET.note = msg; NET.pre = code; NET.ui = 'err';
@@ -5343,7 +5509,7 @@ function updFoe1(e, dt) {
 function vsSlow(dt) {
   const p = P; let k = 1; if (p.leap > 0 || p.under) return k; const at = (o, r) => o.rm && (p.x - o.x) ** 2 + (p.y - o.y) ** 2 < r * r;
   for (const w of S.webs) if (w.f >= 1 && at(w, w.r)) k = Math.min(k, 0.45);
-  for (const f of S.frosts) if (at(f, f.r)) k = Math.min(k, 0.5); for (const f of S.fields) if (at(f, f.r)) k = Math.min(k, 0.5); for (const f of S.inks) if (at(f, f.r)) k = Math.min(k, 0.6);
+  for (const f of S.frosts) if (at(f, f.r)) k = Math.min(k, 0.5); for (const f of S.toxs) if (at(f, f.r)) k = Math.min(k, 0.65); for (const f of S.fields) if (at(f, f.r)) k = Math.min(k, 0.5); for (const f of S.inks) if (at(f, f.r)) k = Math.min(k, 0.6);
   for (const v of S.vort) if (at(v, v.r)) { const dx = v.x - p.x, dy = v.y - p.y, d = hyp(dx, dy) || 1, m = Math.min(d, 130 * dt); p.x += dx / d * m; p.y += dy / d * m; k = Math.min(k, 0.7); }
   return k;
 }
@@ -5399,9 +5565,9 @@ function netHit(e, d, kx, ky) {
 }
 
 /* ----- what is sent every tick: new shots, effects, areas, and on the host new bugs ----- */
-const FX_K = new Set(['prism', 'beam', 'zap', 'slash', 'ring', 'pillar', 'cutl', 'whip', 'ghost', 'spike', 'drop']), FX_N = ['x', 'y', 'z', 'x1', 'y1', 'z1', 'x2', 'y2', 'z2', 's', 'life', 'max', 'w', 'a', 'half', 'R', 'dir', 'dur', 'b', 'bow', 'big', 'ice', 'spin'];
-const AR_N = { fires: ['x', 'y', 'r', 't', 'tr', 'lava'], webs: ['mini', 'sx', 'sy', 'x', 'y', 'f', 't', 'max', 'r'], strikes: ['x', 'y', 't', 'n', 'r'], beams: ['x', 'y', 't', 'max', 'r', 'w'], walls: ['x', 'y', 'a', 'w', 't', 'max', 'v'], decoys: ['x', 'y', 'h', 't', 'max', 'r'], fields: ['x', 'y', 'r', 't', 'max', 'v'], frosts: ['x', 'y', 'r', 't', 'max', 's'], inks: ['x', 'y', 'r', 't', 'max'], quakes: ['t', 'r'], vort: ['x', 'y', 'r', 't', 'max'] };
-const BL_N = ['x', 'y', 'z', 'tz', 'vx', 'vy', 'life', 'r', 'p', 'a', 'v', 'back', 'fr', 'mini', 'sx', 'sy', 'sz', 'tx', 'ty', 'dur', 'del', 'go', 'fu', 'down', 'ric', 'br'], BL_K = new Set(['g', 'p', 'c', 's', 'w', 'mi', 'mo', 'sw', 'st']);
+const FX_K = new Set(['prism', 'beam', 'zap', 'slash', 'ring', 'pillar', 'cutl', 'whip', 'ghost', 'spike', 'drop', 'sonic']), FX_N = ['x', 'y', 'z', 'x1', 'y1', 'z1', 'x2', 'y2', 'z2', 's', 'life', 'max', 'w', 'a', 'half', 'R', 'dir', 'dur', 'b', 'bow', 'big', 'ice', 'spin', 'hv'];
+const AR_N = { fires: ['x', 'y', 'r', 't', 'tr', 'lava'], webs: ['mini', 'sx', 'sy', 'x', 'y', 'f', 't', 'max', 'r'], strikes: ['x', 'y', 't', 'n', 'r'], beams: ['x', 'y', 't', 'max', 'r', 'w'], walls: ['x', 'y', 'a', 'w', 't', 'max', 'v'], decoys: ['x', 'y', 'h', 't', 'max', 'r'], fields: ['x', 'y', 'r', 't', 'max', 'v'], frosts: ['x', 'y', 'r', 't', 'max', 's'], inks: ['x', 'y', 'r', 't', 'max'], quakes: ['t', 'r'], vort: ['x', 'y', 'r', 't', 'max'], coils: ['x', 'y', 'r', 't', 'max'], toxs: ['x', 'y', 'r', 't', 'max'] };
+const BL_N = ['x', 'y', 'z', 'tz', 'vx', 'vy', 'life', 'r', 'p', 'a', 'v', 'back', 'fr', 'mini', 'sx', 'sy', 'sz', 'tx', 'ty', 'dur', 'del', 'go', 'fu', 'down', 'ric', 'br', 'hk', 'sd'], BL_K = new Set(['g', 'p', 'c', 's', 'w', 'mi', 'mo', 'sw', 'st', 'cr']);
 const pack = (o, ks) => { const a = []; ks.forEach((k, i) => { const v = o[k]; if (v !== undefined && v !== null && v !== false && v !== 0) a.push(i, v === true ? 1 : r2(v)); }); return a; };
 const unpack = (a, ks, o = {}) => { if (Array.isArray(a)) for (let i = 0; i + 1 < a.length; i += 2) { const k = ks[a[i]]; if (k) o[k] = num(a[i + 1]); } return o; };
 function netScan() {
@@ -5416,7 +5582,7 @@ function netScan() {
   for (const k of PK) if (!k.nt) { k.nt = 1; netEv(['pk', Math.round(k.x), Math.round(k.y), k.k === 'gear' ? 1 : 0]); }
 }
 // sounds that the friend should hear too
-const NSFX = ['gun', 'shot', 'can', 'missile', 'mortar', 'rail', 'saw', 'bow', 'plop', 'ice', 'blade', 'bolt', 'cut', 'anc', 'dash', 'wave', 'warn', 'zap', 'spit', 'boom', 'shield', 'heat'];
+const NSFX = ['gun', 'shot', 'can', 'missile', 'mortar', 'rail', 'sonic', 'saw', 'bow', 'plop', 'ice', 'blade', 'bolt', 'cut', 'anc', 'dash', 'wave', 'warn', 'zap', 'spit', 'boom', 'shield', 'heat'];
 for (const k of NSFX) { const f = sfx[k]; sfx[k] = (...a) => { f(...a); if (NET.on && !NET.mu && !NET.rx) NET.snd.set(k, typeof a[0] === 'number' ? r2(a[0]) : a[0] ? 1 : 0); }; }
 const STC = ['walk', 'aim', 'lock', 'chg', 'rec', 'crouch', 'jump', 'under', 'rise', 'up', 'down', 'ring', 'fan', 'brood', 'fly', 'sting', 'rain', 'swarm', 'warn', 'arc', 'stun', 'dive', 'cast', 'beam0', 'beam', 'roar', 'hop'];
 const na = a => { a = a % TAU; return a > PI ? a - TAU : a < -PI ? a + TAU : a; }, REC = 24, PER = 45;
@@ -5469,7 +5635,7 @@ function updQ(dt) {
   if (q.leap > 0) { const hang = q.def.legs.bi ? q.baseZ - 6 : 30; for (const w of q.ws) { if (w !== q) w.z = q.z; for (const L of w.legs) { [L.fx, L.fy] = lpos(w, L.r[0] * 0.55, L.r[1] * 0.55); L.fz = Math.max(0, w.z - hang); L.st = 0; } } q.air = 1; }
   else { if (q.air) { q.air = 0; for (const w of q.ws) plant(w, 1); } if (!q.dead) stepLegs(q, dt, q.anc ? 1.24 : 1, footQ); }
   updSegs(q, dt, footQ);
-  if (q.flaming && s.fl) { const [mx, my, gz] = qMuzzle(), [R0, W0] = s.fl; for (let k = 0; k < 3; k++) { const c = q.aim + R(-W0, W0) * 0.8, v = R(420, 560); PT.push({ k: 'flame', nt: 1, x: mx, y: my, z: gz, vx: Math.cos(c) * v, vy: Math.sin(c) * v, s: R(4, 7), life: R0 / v * R(0.85, 1.05), max: R0 / v }); } }
+  q.flc = q.flaming && s.fl ? s.fl : null; if (q.flc) { const [mx, my, gz] = qMuzzle(); flameJet(q, mx, my, gz, q.aim, s.fl[0], s.fl[1], dt); }
   SNDK = 0.5; if (q.flaming && !P.flaming) sfx.flame(); if (q.beam && !P.beam) sfx.laser(); if (q.arc && !P.arc) sfx.arc(); if (S.beams.some(o => o.q === q && o.w <= 0) && !S.beams.some(o => !o.rm)) sfx.beam(); SNDK = 1;
 }
 function qMuzzle() { const q = Q, m = q.def.gun, [x, y, z] = mount(q, m), l = (G3 ? 1 : 0.78) * WPN[q.eq.main].ml * m.s; return [x + Math.cos(q.aim) * l, y + Math.sin(q.aim) * l, z]; }
@@ -5478,6 +5644,7 @@ function updRb(dt) {
   const hitAt = (b, r) => { if (NET.vs) { if (!P.dead && !P.under && P.leap <= 0) for (const c of pCircles()) if ((c[0] - b.x) ** 2 + (c[1] - b.y) ** 2 < (c[2] + r) ** 2) return P; for (const o of QS) if (o !== b.q && !qGone(o)) for (const c of qCircles(o)) if ((c[0] - b.x) ** 2 + (c[1] - b.y) ** 2 < (c[2] + r) ** 2) return o; return null; } for (const e of EN) { if (e.dead || e.hid || b.hit.includes(e)) continue; for (const c of circles(e)) if ((c[0] - b.x) ** 2 + (c[1] - b.y) ** 2 < (c[2] + r) ** 2) return e; } return null; };
   for (const b of NET.rb) {
     b.life -= dt; const px = b.x, py = b.y;
+    if (b.k === 'cr') { if (crawl(b, dt, b.q)) b.life = 0; continue; }
     if (b.k === 'mo') { b.t += dt; const f = Math.min(1, b.t / b.dur); b.x = lerp(b.sx, b.tx, f); b.y = lerp(b.sy, b.ty, f); b.z = lerp(b.sz, 0, f) + Math.sin(f * PI) * (90 + b.dur * 110); if (f >= 1) b.life = 0; continue; }
     if (b.k === 'sw') {
       b.rot += dt * 30; if (!b.back) { b.v -= 1950 * dt; if (b.v <= 60) { b.back = 1; b.v = 60; } b.x += Math.cos(b.a) * b.v * dt; b.y += Math.sin(b.a) * b.v * dt; b.z = lerp(b.z, 14, 1 - Math.exp(-9 * dt)); if (obHit(px, py, b.x, b.y, 12) >= 0) { b.x = px; b.y = py; b.back = 1; b.v = 120; } }
@@ -5526,17 +5693,17 @@ function updPuppets(dt) {
     if (e.dead) continue; const boss = e.type === 'boss';
     // what my weapons did to it goes to the host
     for (const k of STK) { if (e[k] > (e['s_' + k] || 0) + 0.4) netEv(['sx', e.id, STK.indexOf(k), r2(e[k])]); if (e[k] > 0) e[k] -= dt; e['s_' + k] = Math.max(0, e[k] || 0); }
-    if (e.psn > 0) { netEv(['sx', e.id, 10, r1(e.psn)]); e.psn = 0; e.psF = S.t + 2.5; } if (e.burn > 0 && e.burnD > 0) { if (!(e.brS > S.t)) { e.brS = S.t + 0.7; netEv(['sx', e.id, 11, r1(e.burnD)]); } e.burn = 0; e.brF = S.t + 3; }
+    if (e.psn > 0) { netEv(['sx', e.id, 10, r1(e.psn)]); e.psL = (e.psL || 0) + e.psn; e.psn = 0; e.psF = S.t + 2.5; } if (e.burn > 0 && e.burnD > 0) { if (!(e.brS > S.t)) { e.brS = S.t + 0.7; netEv(['sx', e.id, 11, r1(e.burnD)]); } e.myB = e.burnD; e.myT = S.t + 3; e.burn = 0; e.brF = S.t + 3; }
     for (const k of ['wbC', 'tmv', 'shd', 'fl', 'atk']) if (e[k] > 0) e[k] -= dt; if (e.drT > 0 && (e.drT -= dt) <= 0) e.drl = 0; if (S.fields.length && timeAt(e.x, e.y) < 1 && S.fields.some(f => f.v)) e.tmv = 0.1;
-    e.t += dt; e.pend = (e.pend || 0) * Math.exp(-dt / 0.2); if (e.dn >= 8 && (e.dnT = (e.dnT || 0) - dt) <= 0) { dmgNum(e); e.dnT = 0.28; }
+    e.t += dt; e.pend = (e.pend || 0) * Math.exp(-dt / 0.2); if (e.myT > S.t) e.dn = (e.dn || 0) + e.myB * dt; if (e.psL > 0.5) { const v = Math.min(e.psL, Math.max(8, e.psL * 0.75) * dt); e.psL -= v; e.dn = (e.dn || 0) + v; } numTick(e, dt); // my fire and venom burn on the host's side; here they only show as numbers
     const B = e.b; if (!B || !B.length) continue; if (NET.snT - B[B.length - 1].t > 2500) { e.dead = 1; continue; } // the host no longer has it
     while (B.length > 2 && B[1].t <= rt) B.shift();
     const a = B[0], b = B[1] || a, f = b === a ? 0 : clamp((rt - a.t) / Math.max(1, b.t - a.t), 0, 1.15), s = f < 1 ? a : b, ox = e.x, oy = e.y, age = clamp((rt - s.t) / 1000, 0, 0.2), F = s.f, st0 = e.st;
-    e.x = lerp(a.x, b.x, f); e.y = lerp(a.y, b.y, f); e.z = lerp(a.z, b.z, f); const h = a.a + adiff(a.a, b.a) * f; e.st = s.st; e.hid = F & 1; e.air = F & 2 ? 1 : 0; e.tx = s.tx; e.ty = s.ty; e.hp = Math.max(boss ? 1 : 0.1, s.hp * e.max - e.pend);
+    e.x = lerp(a.x, b.x, f); e.y = lerp(a.y, b.y, f); e.z = lerp(a.z, b.z, f); const h = a.a + adiff(a.a, b.a) * f; e.st = s.st; e.hid = F & 1; e.air = F & 2 ? 1 : 0; e.tx = s.tx; e.ty = s.ty; e.hp = Math.max(boss ? s.hp * e.max * 0.5 : 0.1, s.hp * e.max - e.pend);
     const tm = s.st === 'jump' || s.st === 'arc' ? s.tm + age : s.tm - age, T_ = e.type; if (T_ === 'bomber') e.fuse = Math.max(0, tm); else if (T_ === 'spitter') e.ch = Math.max(0, tm); else if (T_ === 'mortar') e.rec = Math.max(0, tm); else e.stT = tm;
     const ab = a.b + adiff(a.b, b.b) * f; e.ta = e.ca = ab;
     for (const [bit, k] of [[4, 'ice'], [8, 'hold'], [16, 'stn'], [512, 'vul']]) if (F & bit && !(e[k] > 0.2)) e[k] = e['s_' + k] = 0.2; if (F & 128) e.shd = 0.15; e.stun = F & 256 ? 0.2 : 0;
-    if (F & 32) e.brF = Math.max(e.brF || 0, S.t + 0.3); if (F & 32 && Math.random() < dt * 9) PT.push({ k: 'flame', nt: 1, x: e.x + R(-6, 6), y: e.y + R(-6, 6), z: e.z + 10, vx: R(-10, 10), vy: R(-10, 10), s: R(3, 5), life: 0.35, max: 0.35, up: 1 });
+    if (F & 32) e.brF = Math.max(e.brF || 0, S.t + 0.3); if (F & 32 && Math.random() < dt * 9) PT.push({ k: 'flame', jet: 1, nt: 1, x: e.x + R(-6, 6), y: e.y + R(-6, 6), z: e.z + 10, vx: R(-10, 10), vy: R(-10, 10), s: R(3, 5) + e.r * 0.12, life: 0.4, max: 0.4, up: 1 });
     if (F & 64) { e.psF = S.t + 0.3; if (Math.random() < dt * 5) PT.push({ k: 'gas', nt: 1, x: e.x + R(-8, 8), y: e.y + R(-8, 8), z: e.z + 14, vx: 0, vy: 0, vz: 14, s: 6, gs: 8, life: 0.5, max: 0.8 }); }
     const vx = (e.x - ox) / Math.max(dt, 1e-3), vy = (e.y - oy) / Math.max(dt, 1e-3), sp = Math.min(700, hyp(vx, vy)); e.wp += sp * dt * 0.28;
     if (!boss) { e.a = h; if (e.hid && Math.random() < dt * 14) dust(e.x, e.y, 1); touchE(e, pc, dt); continue; }
@@ -5550,15 +5717,15 @@ function updPuppets(dt) {
 
 /* ----- everything the other side can say ----- */
 const LOBBY = new Set(['hi', 'ro', 'lo', 'st', 'ok', 'cfg', 'go', 'kk', 'pg', 'po', 'by']);
-const RELAY = new Set(['b', 'q', 'a', 'e', 'n', 'cs', 'rk', 'rd', 'in', 'ko']); // what the host passes on from one guest to the others
+const RELAY = new Set(['rl', 'b', 'q', 'a', 'e', 'n', 'cs', 'rk', 'rd', 'in', 'ko']); // what the host passes on from one guest to the others
 const RX = { // (the message, who it comes from, the line it came in on)
   hi(a, from, l) {
     if (a[1] !== NETV) { raw(l, [['by']]); if (NET.host) dropLink(l); else netFail(L('两边的游戏版本不一样。请所有人都刷新页面再试。', 'The games are different versions. Everyone, please reload the page.')); return; }
     if (!NET.host) { NET.id = num(a[5], 1, 1, 3) | 0; NET.ui = 'room'; NET.note = ''; NET.ok = 0; sfx.buy(); renderNet(); return; }
-    if (peerBy(l.pid)) return; const p = { id: l.pid, name: cleanName(a[2]), lo: cleanLoad(a[3]), rdy: a[4] ? 1 : 0, ok: 0 }; NET.ps.push(p); NET.ps.sort((x, y) => x.id - y.id); NET.note = ''; sfx.buy(); put(l, ['cfg', NET.set]); sendRo();
+    if (peerBy(l.pid)) return; const p = { id: l.pid, name: cleanName(a[2]), lo: cleanLoad(a[3]), rdy: a[4] ? 1 : 0, ok: 0 }; NET.ps.push(p); NET.ps.sort((x, y) => x.id - y.id); NET.note = ''; sfx.buy(); put(l, ['cfg', NET.set]); chAdd(-1, '', L(`${p.name}进了房间`, `${p.name} joined`)); sendRo();
     if (S.mode === 'play') say(L(`${p.name}进了房间，打完这一局就能一起玩。`, `${p.name} joined the room. Finish this run to play together.`), 1);
   },
-  ro(a) { if (NET.host || !Array.isArray(a[1])) return; const l = a[1].slice(0, NET_MAX).filter(Array.isArray), me = l.find(o => o[0] === NET.id); if (me) NET.ok = me[4] ? 1 : 0; NET.ps = l.filter(o => o !== me).map(o => ({ id: num(o[0], 0, 0, 3) | 0, name: cleanName(o[1]), lo: cleanLoad(o[2]), rdy: o[3] ? 1 : 0, ok: o[4] ? 1 : 0 })); renderNet(); },
+  ro(a) { if (NET.host || !Array.isArray(a[1])) return; const l = a[1].slice(0, NET_MAX).filter(Array.isArray), me = l.find(o => o[0] === NET.id); if (me) NET.ok = me[4] ? 1 : 0; const was = NET.ps; NET.ps = l.filter(o => o !== me).map(o => ({ id: num(o[0], 0, 0, 3) | 0, name: cleanName(o[1]), lo: cleanLoad(o[2]), rdy: o[3] ? 1 : 0, ok: o[4] ? 1 : 0 })); if (was.length) { for (const p of NET.ps) if (!was.some(x => x.id === p.id)) chAdd(-1, '', L(`${p.name}进了房间`, `${p.name} joined`)); for (const p of was) if (!NET.ps.some(x => x.id === p.id)) chAdd(-1, '', L(`${p.name}离开了`, `${p.name} left`)); } renderNet(); },
   lo(a, from) { const p = NET.host && peerBy(from); if (p) { p.lo = cleanLoad(a[1]); sendRo(); } },
   st(a, from) { const p = NET.host && peerBy(from); if (p) { p.rdy = a[1] ? 1 : 0; p.ok = 0; sendRo(); } },
   ok(a, from) { const p = NET.host && peerBy(from); if (p) { p.ok = a[1] && p.rdy ? 1 : 0; if (p.ok) sfx.ui(); sendRo(); } },
@@ -5568,11 +5735,12 @@ const RX = { // (the message, who it comes from, the line it came in on)
   pg(a, from, l) { raw(l, [['po', num(a[1])]]); }, po(a, from, l) { l.ping = Math.round(performance.now() - num(a[1])); const el = $('ntPing'); if (el) el.textContent = pingT(); },
   by(a, from, l) { linkLost(l, 1); },
   in() { Q.in = 1; netInChk(); },
+  rl(a) { if (S.tower) qMorph(Q, { m: a[1], w: a[2], h: a[3] }); }, // the tower dealt them a new mech
   al() { if (!NET.host) netAll(); },
   lv(a) { if (!NET.host) { const q = qBy(a[1]); if (q) peerOut(a[1], L(`${q.name}离开了这一局。`, `${q.name} left this run.`)); } },
   qr(a, from) { const p = NET.host && peerBy(from); if (p) peerOut(from, L(`${p.name}离开了这一局。`, `${p.name} left this run.`)); },
   // the friend's shots, effects, areas and sounds
-  b(a) { if (!BL_K.has(a[1]) || NET.rb.length > 300) return; const b = unpack(a[2], BL_N, { k: a[1], rm: 1, q: Q, hit: [], rot: 0, t: 0, sp: 0, p: 0, z: 0, x: 0, y: 0, vx: 0, vy: 0, tx: 0, ty: 0, sx: 0, sy: 0, sz: 0, r: 4, br: 60 }); b.dur = Math.max(0.05, b.dur || 0.5); b.life = Math.min(b.life || 0.5, 9); b.tgt = a[3] < 0 ? -1 - a[3] === NET.id ? P : qBy(-1 - a[3]) : a[3] ? enBy(a[3]) : null; NET.rb.push(b); if (b.k === 'g' || b.k === 'sw' || b.k === 'st') { Q.gun.rec = 1; const m = qMuzzle(); if (b.k === 'g') PT.push({ k: 'flash', x: m[0], y: m[1], z: m[2], a: Q.aim, life: 0.05, max: 0.05, s: R(0.8, 1.2) }); } },
+  b(a) { if (!BL_K.has(a[1]) || NET.rb.length > 300) return; const b = unpack(a[2], BL_N, { k: a[1], rm: 1, q: Q, hit: [], rot: 0, t: 0, sp: 0, p: 0, z: 0, x: 0, y: 0, vx: 0, vy: 0, tx: 0, ty: 0, sx: 0, sy: 0, sz: 0, r: 4, br: 60 }); b.dur = Math.max(0.05, b.dur || 0.5); b.life = Math.min(b.life || 0.5, b.k === 'cr' ? 16 : 9); if (b.k === 'cr') b.tc = 0; b.tgt = a[3] < 0 ? -1 - a[3] === NET.id ? P : qBy(-1 - a[3]) : a[3] ? enBy(a[3]) : null; NET.rb.push(b); if (b.k === 'g' || b.k === 'sw' || b.k === 'st') { Q.gun.rec = 1; const m = qMuzzle(); if (b.k === 'g') PT.push({ k: 'flash', x: m[0], y: m[1], z: m[2], a: Q.aim, life: 0.05, max: 0.05, s: R(0.8, 1.2) }); } },
   q(a) { if (!FX_K.has(a[1])) return; const q = unpack(a[2], FX_N, { k: a[1], rm: 1, q: Q, x: 0, y: 0, z: 0 }); q.life = Math.min(q.life || 0.2, 4); q.max = Math.max(q.max || 0.2, 0.01); if (q.k === 'slash') { q.dur = Math.max(0.05, q.dur || 0.2); q.R = q.R || 160; q.half = q.half || 1; q.dir = q.dir || 1; q.a = q.a || 0; } if (q.k === 'ring') q.s = q.s || 60; if (typeof a[3] === 'string' && /^\d{1,3},\d{1,3},\d{1,3}$/.test(a[3])) q.rgb = a[3]; if (q.k === 'zap') { q.pts = cleanPts(a[4], 16).filter(p => Array.isArray(p) && p.length > 2); if (q.pts.length < 2) return; } for (const k of ['x1', 'y1', 'z1', 'x2', 'y2', 'z2']) if (q[k] === undefined) q[k] = 0; PT.push(q); },
   a(a) { const ks = Object.prototype.hasOwnProperty.call(AR_N, a[1]) && AR_N[a[1]]; if (!ks || S[a[1]].length > 120) return; const o = unpack(a[2], ks, { rm: 1, nt: 1, q: Q, vx: 0, vy: 0 }); for (const k of ks) if (o[k] === undefined) o[k] = 0; o.t = Math.min(o.t, 15); if (!o.max) o.max = o.t || 1; if (a[1] === 'beams') { o.nx = o.x; o.ny = o.y; } S[a[1]].push(o); },
   e(a) { const s0 = S.shake, x = num(a[1]), y = num(a[2]); SNDK = 0.6; explosion0(x, y, num(a[3], 60, 5, 400), num(a[4], 1, 0, 2)); SNDK = 1; S.shake = Math.max(s0, S.shake * 0.45); NET.rb = NET.rb.filter(b => !((b.k === 'mi' || b.k === 'st') && hyp(b.x - x, b.y - y) < 34)); },
@@ -5580,13 +5748,13 @@ const RX = { // (the message, who it comes from, the line it came in on)
   cs(a) { clearShots(num(a[1]), num(a[2]), num(a[3], 100, 10, 900)); },
   rk(a) { const o = OB.find(q => hyp(q.x - num(a[1]), q.y - num(a[2])) < 4); if (!o) return; OB = OB.filter(q => q !== o); for (let i = 0; i < 22; i++) { const b = R(TAU), v = R(60, 260); PT.push({ k: 'deb', x: o.x + Math.cos(b) * o.r * 0.5, y: o.y + Math.sin(b) * o.r * 0.5, z: R(6, 30), vx: Math.cos(b) * v, vy: Math.sin(b) * v, vz: R(120, 300), s: R(4, 10), r: b, vr: R(-9, 9), life: 2 }); } dust(o.x, o.y, 18); if (G3) sinkRock(o); },
   // the host's bugs
-  s(a) { if (!NET.g || !Object.prototype.hasOwnProperty.call(ET, a[2]) || EN.length > 220) return; const el = k => Object.prototype.hasOwnProperty.call(AFFIX, k) ? k : undefined, e = spawnE(a[2], num(a[3]), num(a[4])); Object.assign(e, { id: num(a[1]) | 0, hp: num(a[5], 10, 1), max: num(a[5], 10, 1), r: num(a[6], 12, 3, 120), sc: num(a[7], 1, 0.2, 5), elite: el(a[8]), elite2: el(a[9]), score: num(a[10], 10, 0, 5000), dmg: num(a[11], 5, 0, 500), spd: num(a[12], 100, 0, 900) }); if (!e.elite) { delete e.elite; delete e.elite2; } else if (e.elite2) { say(L('霸主虫出现！它有两种词缀，先集火它。', 'A champion! It has two affixes. Focus it first.'), 1); sfx.warn(); } dust(e.x, e.y, 4); },
-  S(a) { if (!NET.g || !Object.prototype.hasOwnProperty.call(BOSSN, a[2]) || bossUp().length > 5) return; const e = spawnBoss(a[2], num(a[7], 3, 1, 3) | 0); e.id = num(a[1]) | 0; e.x = num(a[3]); e.y = num(a[4]); e.hp = e.max = num(a[5], 5000, 1); e.dmg = num(a[6], 10, 0, 500); if (e.w) { e.w.x = e.x; e.w.y = e.y; plant(e.w, 1); } if (e.segs) for (const s of e.segs) { s.x = e.x; s.y = e.y; } },
+  s(a) { if (!NET.g || !Object.prototype.hasOwnProperty.call(ET, a[2]) || EN.length > 220) return; const el = k => Object.prototype.hasOwnProperty.call(AFFIX, k) ? k : undefined, e = spawnE(a[2], num(a[3]), num(a[4])); Object.assign(e, { id: num(a[1]) | 0, hp: num(a[5], 10, 1, BIG), max: num(a[5], 10, 1, BIG), r: num(a[6], 12, 3, 120), sc: num(a[7], 1, 0.2, 5), elite: el(a[8]), elite2: el(a[9]), score: num(a[10], 10, 0, 1e5), dmg: num(a[11], 5, 0, 5000), spd: num(a[12], 100, 0, 900) }); if (!e.elite) { delete e.elite; delete e.elite2; } else if (e.elite2) { say(L('霸主虫出现！它有两种词缀，先集火它。', 'A champion! It has two affixes. Focus it first.'), 1); sfx.warn(); } dust(e.x, e.y, 4); },
+  S(a) { if (!NET.g || !Object.prototype.hasOwnProperty.call(BOSSN, a[2]) || bossUp().length > 5) return; const e = spawnBoss(a[2], num(a[7], 3, 1, 3) | 0); e.id = num(a[1]) | 0; e.x = num(a[3]); e.y = num(a[4]); e.hp = e.max = num(a[5], 5000, 1, BIG); e.dmg = num(a[6], 10, 0, 5000); if (e.w) { e.w.x = e.x; e.w.y = e.y; plant(e.w, 1); } if (e.segs) for (const s of e.segs) { s.x = e.x; s.y = e.y; } },
   k(a) { if (!NET.g) return; const e = enBy(num(a[1])); if (!e) return; e.lh = a[2] === NET.id ? 0 : 1; e.hid = 0; killE(e); },
   m(a) { if (NET.g && Object.prototype.hasOwnProperty.call(ET, a[3])) { const t = num(a[5], 1, 0.05, 3); MK.push({ x: num(a[1]), y: num(a[2]), t, max: t, g: { type: a[3], n: num(a[4], 1, 1, 30) } }); } },
-  eb(a) { if (!NET.g || EB.length > 400) return; const x = num(a[1]), y = num(a[2]), k = a[8] === 'l' || a[8] === 'm' ? a[8] : undefined, b = { x, y, vx: num(a[3]), vy: num(a[4]), r: num(a[5], 7, 1, 200), d: num(a[6], 5, 0, 500), life: num(a[7], 3, 0, 10), z: 0 }; if (k) b.k = k; if (k === 'm') Object.assign(b, { sx: x, sy: y, tx: num(a[9]), ty: num(a[10]), t: 0, dur: num(a[11], 1, 0.1, 5), life: 9 }); if (a[12]) b.st = 1; EB.push(b); },
+  eb(a) { if (!NET.g || EB.length > 400) return; const x = num(a[1]), y = num(a[2]), k = a[8] === 'l' || a[8] === 'm' ? a[8] : undefined, b = { x, y, vx: num(a[3]), vy: num(a[4]), r: num(a[5], 7, 1, 200), d: num(a[6], 5, 0, 5000), life: num(a[7], 3, 0, 10), z: 0 }; if (k) b.k = k; if (k === 'm') Object.assign(b, { sx: x, sy: y, tx: num(a[9]), ty: num(a[10]), t: 0, dur: num(a[11], 1, 0.1, 5), life: 9 }); if (a[12]) b.st = 1; EB.push(b); },
   pk(a) { if (NET.g) { const k = { x: num(a[1]), y: num(a[2]), t: 0 }; if (a[3]) k.k = 'gear'; PK.push(k); } },
-  ah(a) { if (NET.g) NET.lag.push([S.t + DL_E / 1000, [num(a[1]), num(a[2]), num(a[3]), num(a[4], 0, 0, 500), a[5] ? 1 : 0]]); },
+  ah(a) { if (NET.g) NET.lag.push([S.t + DL_E / 1000, [num(a[1]), num(a[2]), num(a[3]), num(a[4], 0, 0, 5000), a[5] ? 1 : 0]]); },
   w(a) { if (!NET.g) return; NET.psBy = null; if (S.mode === 'pause') pause(false, 1); NET.wait = 0; if (a[2]) S.time = num(a[2], 0, 0, 1e5); if (S.wave < num(a[1])) nextWave(); },
   c(a) { if (NET.g && S.mode !== 'over') { if (a[1]) S.time = num(a[1], 0, 0, 1e5); waveClear(); } },
   // the two long modes: the next map of the tower; levels, experience and the clock of survival
@@ -5596,9 +5764,9 @@ const RX = { // (the message, who it comes from, the line it came in on)
   lg(a) { if (!NET.g || !S.surv || S.mode === 'over') return; NET.psBy = null; if (S.mode === 'pause') pause(false, 1); if (num(a[1]) === S.pkN) { NET.wait = 0; survGo(); } },
   ls() { if (NET.g && (S.mode === 'play' || S.mode === 'pause')) { show(null); netLose(); } },
   // what the guest did to them
-  h(a, from) { if (!NET.h || !Array.isArray(a[1])) return; for (const h of a[1].slice(0, 200)) { if (!Array.isArray(h)) continue; const e = enBy(h[0]); if (!e) continue; cutHp(e, num(h[1], 0, 0, 1e5)); e.fl = 0.07; e.rg = 0; e.lh = from; if (e.type !== 'boss' && e.type !== 'nest') { e.kx += num(h[2], 0, -3000, 3000); e.ky += num(h[3], 0, -3000, 3000); } if (h[4] && e.type !== 'boss') e.hp = Math.min(e.hp, 0); if (e.hp <= 0) killE(e); } },
-  sx(a) { if (!NET.h) return; const e = enBy(a[1]), v = num(a[3], 0, 0, 5000); if (!e) return; if (a[2] === 10) e.psn = (e.psn || 0) + v; else if (a[2] === 11) { e.burn = 3; e.burnD = Math.max(e.burnD, Math.min(v, 600)); } else { const k = STK[a[2]]; if (k && (e.type !== 'boss' || k === 'vul' || k === 'chill')) e[k] = Math.max(e[k] || 0, Math.min(v, 6)); } },
-  ue(a) { if (!NET.h) return; const e = enBy(a[1]); if (e) unearth(e, e.x, e.y, 99, num(a[2], 0, 0, 5000)); },
+  h(a, from) { if (!NET.h || !Array.isArray(a[1])) return; for (const h of a[1].slice(0, 200)) { if (!Array.isArray(h)) continue; const e = enBy(h[0]); if (!e) continue; cutHp(e, num(h[1], 0, 0, BIG)); e.fl = 0.07; e.rg = 0; e.lh = from; if (e.type !== 'boss' && e.type !== 'nest') { e.kx += num(h[2], 0, -3000, 3000); e.ky += num(h[3], 0, -3000, 3000); } if (h[4] && e.type !== 'boss') e.hp = Math.min(e.hp, 0); if (e.hp <= 0) killE(e); } },
+  sx(a) { if (!NET.h) return; const e = enBy(a[1]), v = num(a[3], 0, 0, BIG); if (!e) return; if (a[2] === 10) e.psn = (e.psn || 0) + v; else if (a[2] === 11) { e.burn = 3; e.burnD = Math.max(e.burnD, Math.min(v, 1e5)); } else { const k = STK[a[2]]; if (k && (e.type !== 'boss' || k === 'vul' || k === 'chill')) e[k] = Math.max(e[k] || 0, Math.min(v, 6)); } },
+  ue(a) { if (!NET.h) return; const e = enBy(a[1]); if (e) unearth(e, e.x, e.y, 99, num(a[2], 0, 0, BIG)); },
   // the flow of a run
   rd(a) { Q.rd = num(a[1]); netCheck(); },
   ps(a, from, l) {
@@ -5664,28 +5832,29 @@ function renderNet() {
 <div class="ntJ"><button data-n="host" class="pri">${L('创建房间', 'Create a room')}</button><span>${L('或', 'or')}</span><label class="ntF"><span>${L('好友的房间码', 'Your friend\'s code')}</span><input id="ntCode" class="cd" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCDE" value="${esc(NET.pre || '')}"></label><button data-n="join" class="${NET.pre ? 'pri' : 'sec'}">${L('加入', 'Join')}</button></div>${ip}`;
   } else if (u === 'conn') { t = L('正在连接', 'Connecting'); h = `<div class="ntC">${esc(NET.code)}</div><p class="ntS">${L('正在找房间，通常几秒就好……', 'Looking for the room. This usually takes a few seconds...')}</p>`; r = `<button data-n="quit" class="sec">${L('取消', 'Cancel')}</button>`; }
   else if (u === 'room') {
-    const c = NET.set, long = c.mode !== 'vs' && c.kind !== 'camp', host = NET.host, me = cleanLoad(myLoad()), dis = host ? '' : ' disabled', tb = (k, v, n, on, off) => `<button data-n="set" data-k="${k}" data-v="${v}" aria-selected="${on}"${off || dis}>${n}</button>`, all = NET.ps.length + 1;
+    const c = NET.set, long = c.mode !== 'vs' && c.kind !== 'camp', rdm = long && c.kind === 'tower', host = NET.host, me = cleanLoad(myLoad()), dis = host ? '' : ' disabled', tb = (k, v, n, on, off) => `<button data-n="set" data-k="${k}" data-v="${v}" aria-selected="${on}"${off || dis}>${n}</button>`, all = NET.ps.length + 1;
     const slots = [{ id: NET.id, name: NET.name, lo: me, rdy: 1, ok: NET.ok, me: 1 }, ...NET.ps].sort((x, y) => x.id - y.id), wait = NET.ps.filter(p => p.id && !(p.rdy && p.ok));
     const card = p => { const s = !p.id ? p.me || p.rdy ? ['on', L('房主', 'Host')] : ['', L('房主 · 在机库', 'Host · in the hangar')] : !p.rdy ? ['', L('还没回到房间', 'Not back yet')] : p.ok ? ['on', L('已准备', 'Ready')] : ['', L('未准备', 'Not ready')];
-      return `<div class="ntP${s[0] ? ' on' : ''}" style="--pc:${PHEX[p.id]}"><i>${s[1]}${p.me ? L(' · 你', ' · you') : ''}</i><b>${esc(p.name)}</b><span>${MECHS[p.lo.m].n}</span><small>${WPN[p.lo.e.main].n} · ${HVY[p.lo.e.heavy].n}</small>${host && !p.me ? `<button data-n="kick" data-v="${p.id}" aria-label="${L('移出房间', 'Remove from the room')}">✕</button>` : ''}</div>`; };
-    t = L('房间', 'Room'); h = `${note}<div class="ntH"><div><small>${L('房间码', 'Room code')}</small><b>${host && !NET.up ? NET.tries > 6 ? L('暂时关闭', 'Closed for now') : '·····' : esc(NET.code)}</b></div><p>${all < NET_MAX ? L('把房间码或邀请链接发给好友。对方打开同一个游戏网址，点「联机」，输入房间码就能进来。', 'Send the code or the invite link to your friends. They open the same game page, press Online and type the code in.') : L('房间满了。', 'The room is full.')}</p>${inviteUrl() && all < NET_MAX ? `<button data-n="copy" class="sec">${L('复制邀请链接', 'Copy invite link')}</button>` : ''}</div>
+      return `<div class="ntP${s[0] ? ' on' : ''}" style="--pc:${PHEX[p.id]}"><i>${s[1]}${p.me ? L(' · 你', ' · you') : ''}</i><b>${esc(p.name)}</b><span>${rdm ? L('随机机甲', 'Random mech') : MECHS[p.lo.m].n}</span><small>${rdm ? L('武器随机', 'Random weapons') : `${WPN[p.lo.e.main].n} · ${HVY[p.lo.e.heavy].n}`}</small>${host && !p.me ? `<button data-n="kick" data-v="${p.id}" aria-label="${L('移出房间', 'Remove from the room')}">✕</button>` : ''}</div>`; };
+    t = L('房间', 'Room'); h = `${note}<div class="ntH"><div><small>${L('房间码', 'Room code')}</small><b>${host && !NET.up ? NET.tries > 6 ? L('暂时关闭', 'Closed for now') : '·····' : esc(NET.code)}</b></div><p>${all < NET_MAX ? L('把房间码或邀请链接发给好友。对方打开同一个游戏网址，点「联机」，输入房间码就能进来。', 'Send the code or the invite link to your friends. They open the same game page, press Online and type the code in.') : L('房间满了。', 'The room is full.')}</p>${inviteUrl() && all < NET_MAX ? `<button data-n="copy" class="sec">${L('复制邀请链接', 'Copy invite link')}</button>` : ''}</div><div id="ntIv"></div>
 <div class="ntV">${slots.map(card).join('')}${Array.from({ length: NET_MAX - all }, () => `<div class="ntP no">${L('空位', 'Empty')}</div>`).join('')}</div>
-<p class="slot">${L('玩法', 'Mode')}</p><div class="tabs">${tb('mode', 'coop', modeN('coop'), c.mode === 'coop')}${tb('mode', 'vs', modeN('vs'), c.mode === 'vs')}</div>${c.mode === 'vs' ? '' : `<div class="tabs">${['camp', 'tower', 'surv'].map(k => tb('kind', k, kindN(k), c.kind === k, host && k !== 'camp' && !modeOpen() ? ' disabled' : '')).join('')}</div>`}${long ? `<p class="ntS">${c.kind === 'tower' ? L(`${TW_N} 层，六张地图各 10 层，固定噩梦难度。成绩上多人排行榜。`, `${TW_N} floors over six maps, always on Nightmare. The result goes on the team leaderboard.`) : L('虫潮不停，一起攒经验，每升一级各选一张卡。地图白原，固定噩梦难度。成绩上多人排行榜。', 'The swarm never stops. You share experience, and everyone picks a card at each level. Snowfield, always on Nightmare. The result goes on the team leaderboard.')}</p>` : ''}${long ? '' : `<p class="slot">${c.mode === 'vs' ? L('场地', 'Arena') : L('关卡', 'Stage')}</p><div class="tabs">${STAGES.map(s => tb('stage', s.id, s.n, c.stage === s.id, host && !stageOpen(SV, s) && c.mode !== 'vs' ? ' disabled' : '')).join('')}</div>`}`
+<p class="slot">${L('玩法', 'Mode')}</p><div class="tabs">${tb('mode', 'coop', modeN('coop'), c.mode === 'coop')}${tb('mode', 'vs', modeN('vs'), c.mode === 'vs')}</div>${c.mode === 'vs' ? '' : `<div class="tabs">${['camp', 'tower', 'surv'].map(k => tb('kind', k, kindN(k), c.kind === k, host && k !== 'camp' && !modeOpen() ? ' disabled' : '')).join('')}</div>`}${long ? `<p class="ntS">${c.kind === 'tower' ? L(`${TW_N} 层，六张地图各 10 层，固定噩梦难度。每人的机甲和武器随机发，打完每 10 层的 Boss 换一套，词条保留。成绩上多人排行榜。`, `${TW_N} floors over six maps, always on Nightmare. Everyone is dealt a random mech and weapons, and a new set after the boss of every tenth floor; cards stay. The result goes on the team leaderboard.`) : L('虫潮不停，一起攒经验，每升一级各选一张卡。地图白原，固定噩梦难度。成绩上多人排行榜。', 'The swarm never stops. You share experience, and everyone picks a card at each level. Snowfield, always on Nightmare. The result goes on the team leaderboard.')}</p>` : ''}${long ? '' : `<p class="slot">${c.mode === 'vs' ? L('场地', 'Arena') : L('关卡', 'Stage')}</p><div class="tabs">${STAGES.map(s => tb('stage', s.id, s.n, c.stage === s.id, host && !stageOpen(SV, s) && c.mode !== 'vs' ? ' disabled' : '')).join('')}</div>`}`
       + (c.mode === 'vs' ? `<p class="ntS">${L(`每回合最后站着的人得 1 分，先拿 ${VS_WIN} 分获胜；两个人就是单挑，三四个人就是混战。每回合之间各选一张改装卡。对战不计算机甲改造等级，大家起点一样。`, `The last mech standing scores a point, and ${VS_WIN} points win: a duel for two, a brawl for three or four. Everyone picks a card between rounds. Mech upgrade levels don't count, so it starts even.`)}</p>`
         : `${long ? '' : `<p class="slot">${L('难度', 'Difficulty')}</p><div class="tabs">${DIFF.map((d, i) => tb('diff', i, d.n, c.diff === i, host && i === 3 && !nightOpen() ? ' disabled' : '')).join('')}</div>`}<p class="ntS">${L('人越多虫子血越厚：2 人 ×1.6，3 人 ×2.2，4 人 ×2.8。每个人各选各的改装卡；倒下后队友靠近 3 秒就能救起来，全部倒下才算输。零件各拿各的。', 'More players, tougher bugs: ×1.6 health for two, ×2.2 for three, ×2.8 for four. You each pick your own cards. If someone goes down, stand close for 3 seconds to help; you only lose if everyone is down. You each earn your own parts.')}</p>`)
       + `<p class="ntS">${L('延迟 ', 'Ping ')}<span id="ntPing">${pingT()}</span></p>`;
     r = (host ? `<button data-n="go" class="pri"${allSet() ? '' : ' disabled'}>${!NET.ps.length ? L('等好友加入', 'Waiting for friends') : wait.length ? L(`还有 ${wait.length} 人没准备`, `${wait.length} not ready`) : L('开始', 'Start')}</button>` : `<button data-n="ok" class="${NET.ok ? 'sec' : 'pri'}">${NET.ok ? L('取消准备', 'Not ready') : L('准备', 'Ready')}</button>`) + `<button data-n="hangar" class="sec">${L('机库', 'Hangar')}</button><button data-n="quit" class="sec">${L('离开房间', 'Leave the room')}</button>`;
     if (!host && NET.ok) h += `<p class="ntS msg">${L('你准备好了，等房主开始。', 'You are ready. Waiting for the host to start.')}</p>`;
   }
-  $('ntT').textContent = t; $('ntB').innerHTML = h; $('ntR').innerHTML = r;
+  $('ntT').textContent = t; $('ntB').innerHTML = h; $('ntR').innerHTML = r; chRoom(u === 'room');
 }
 function takeName() { const i = $('ntName'); if (!i) return; NET.name = cleanName(i.value || NET.name); try { localStorage.setItem('baizhu-name', NET.name); } catch (e) { /* storage blocked */ } }
-function netEnter(id) { if (id === 'ntCode') { takeName(); netJoin($('ntCode').value); } else { takeName(); document.activeElement.blur(); } }
+function netEnter(id) { if (id === 'ntI') chSend(); else if (id === 'ntCode') { takeName(); netJoin($('ntCode').value); } else { takeName(); document.activeElement.blur(); } }
 $('net').addEventListener('click', e => {
   const b = e.target.closest('[data-n]'); if (!b || b.disabled) return; const k = b.dataset.n; auInit(); sfx.ui();
   if (k === 'host') { takeName(); NET.note = ''; netHost(); } else if (k === 'join') { takeName(); netJoin($('ntCode').value); } else if (k === 'back' || k === 'quit') netQuit(); else if (k === 'go') netStart();
+  else if (k === 'say') { chSend(); $('ntI').focus({ preventScroll: true }); } else if (k === 'qk') chSend(L(...CH_Q[+b.dataset.v])); else if (k === 'inv') invSend(b.dataset.v); else if (k === 'acct') openAcct();
   else if (k === 'ok' && !NET.host) { NET.ok = NET.ok ? 0 : 1; netEv(['ok', NET.ok]); netFlush(); renderNet(); }
-  else if (k === 'kick' && NET.host) { const l = NET.ls.find(x => x.pid === +b.dataset.v), p = peerBy(+b.dataset.v); if (l && p) { raw(l, [['kk']]); dropLink(l); NET.ps = NET.ps.filter(x => x !== p); NET.note = L(`已把${p.name}移出房间。`, `${p.name} was removed.`); sendRo(); } }
+  else if (k === 'kick' && NET.host) { const l = NET.ls.find(x => x.pid === +b.dataset.v), p = peerBy(+b.dataset.v); if (l && p) { raw(l, [['kk']]); dropLink(l); NET.ps = NET.ps.filter(x => x !== p); NET.note = L(`已把${p.name}移出房间。`, `${p.name} was removed.`); chAdd(-1, '', NET.note); sendRo(); } }
   else if (k === 'hangar') { openHangar(); if (NET.host) sendRo(); else { netEv(['st', 0]); netFlush(); } }
   else if (k === 'copy') { const u = inviteUrl(), ok = () => { b.textContent = L('已复制', 'Copied'); setTimeout(() => { if (b.isConnected) b.textContent = L('复制邀请链接', 'Copy invite link'); }, 1800); }, no = () => { NET.note = u; renderNet(); }; if (navigator.clipboard) navigator.clipboard.writeText(u).then(ok, no); else no(); }
   else if (k === 'set' && NET.host) { const c = NET.set, key = b.dataset.k, v = b.dataset.v; c[key] = key === 'diff' ? +v : v; if (c.mode === 'coop' && !stageOpen(SV, STAGE(c.stage))) c.stage = 'snow'; if (!modeOpen()) c.kind = 'camp'; if (key === 'mode' || key === 'kind') for (const p of NET.ps) p.ok = 0; netEv(['cfg', c]); sendRo(); }
@@ -5710,6 +5879,7 @@ function mergeSave(a, b) {
   o.t = Date.now(); return fixSave(o);
 }
 function takeSave(s) { // the game goes on with this save
+  if (TW.own) { TW.own = { mech: s.mech, eq: s.eq }; s = Object.assign({}, s, { mech: TW.rl.m, eq: twMix(s.eq, TW.rl) }); } // in the middle of a tower run
   SV = s; saveNow(); if (S.mode === 'title') { setStage(STAGE(SV.stage)); titlePose(); fillTitle(); }
 }
 const dayOf = t => { const d = new Date(t), p = n => String(n).padStart(2, '0'); return `${d.getMonth() + 1}/${d.getDate()} ${p(d.getHours())}:${p(d.getMinutes())}`; };
@@ -5774,7 +5944,7 @@ async function fsGet(p) { try { return fDoc(await cReq(`${fsUrl()}/${p.split('/'
 async function fsWrite(w, keep) { const j = await cReq(fsUrl() + ':commit', { writes: w }, { tok: keep && AC.exp > Date.now() ? AC.tok : await tokOk(), keep }); return j.writeResults.map(r => r.updateTime || j.commitTime); }
 const fSet = (p, o, pre, mask) => Object.assign({ update: { name: `${fsRoot()}/${p}`, fields: Object.fromEntries(Object.entries(o).map(([k, v]) => [k, fEnc(v)])) } }, pre ? { currentDocument: pre } : {}, mask ? { updateMask: { fieldPaths: mask } } : {});
 const fDel = p => ({ delete: `${fsRoot()}/${p}` });
-async function fsQuery(parent, q) { const j = await cReq(`${fsUrl()}${parent ? '/' + parent : ''}:runQuery`, { structuredQuery: q }, { tok: await tokOk() }); return j.filter(x => x.document).map(x => fDoc(x.document)); }
+async function fsQuery(parent, q) { const j = await cReq(`${fsUrl()}${parent ? '/' + parent : ''}:runQuery`, { structuredQuery: q }, { tok: await tokOk() }); return j.filter(x => x.document).map(x => Object.assign(fDoc(x.document), { now: Date.parse(x.readTime) })); }
 async function fsMany(ps) { if (!ps.length) return []; if (ps.length > 9) { const l = []; for (let i = 0; i < ps.length; i += 9) l.push(fsMany(ps.slice(i, i + 9))); return (await Promise.all(l)).flat(); } // the rules may look up only so many documents per request
   const j = await cReq(fsUrl() + ':batchGet', { documents: ps.map(p => `${fsRoot()}/${p}`) }, { tok: await tokOk() }); return j.filter(x => x.found).map(x => Object.assign(fDoc(x.found), { path: x.found.name.split('/documents/')[1], now: Date.parse(x.readTime) })); }
 const clash = e => ['FAILED_PRECONDITION', 'ALREADY_EXISTS', 'NOT_FOUND', 'ABORTED'].includes(e.code) || e.st === 409;
@@ -5818,17 +5988,17 @@ async function acSync() {
   if (AC.own === AC.id) {
     if (!cs) await acPush(c ? null : { exists: false });
     else if (+c.d.t === AC.t) { if (!same) await acPush(); }
-    else if (same) acTake(cs); else { takeSave(mergeSave(SV, cs)); await acPush(); }
+    else if (same) acTake(cs); else { takeSave(mergeSave(saveOut(), cs)); await acPush(); }
   } else if (freshSave(SV) && cs) acTake(cs);
   else if (!cs && !AC.own) await acPush(c ? null : { exists: false });
   else if (cs && AC.own && same) acTake(cs); // what is here belongs to another account, which has it all
   else AC.ask = { cs };
   AC.at = Date.now(); acStore(); if (!AC.ask) await scPush();
 }
-function acTake(s) { const t = s.t; takeSave(s); SV.t = t || SV.t; try { localStorage.setItem(SAVE_KEY, JSON.stringify(SV)); } catch (e) { /* storage blocked */ } AC.own = AC.id; AC.t = SV.t; acStore(); }
+function acTake(s) { const t = s.t; takeSave(s); SV.t = t || SV.t; try { localStorage.setItem(SAVE_KEY, JSON.stringify(saveOut())); } catch (e) { /* storage blocked */ } AC.own = AC.id; AC.t = SV.t; acStore(); }
 async function acPick(k) { // the answer to "two saves"
   const a = AC.ask; if (!a) return; AC.ask = null;
-  if (k === 'cloud') acTake(a.cs); else if (k === 'new') takeSave(fixSave(null)); else if (k === 'merge') takeSave(mergeSave(SV, a.cs));
+  if (k === 'cloud') acTake(a.cs); else if (k === 'new') takeSave(fixSave(null)); else if (k === 'merge') takeSave(mergeSave(saveOut(), a.cs));
   AC.own = AC.id; if (k !== 'cloud') { AC.t = 0; await acPush(a.cs ? null : AC.ut ? null : { exists: false }); } await scPush();
 }
 const acRun = async f => { // one thing at a time, with the result on the account screen
@@ -5844,7 +6014,7 @@ function acLogin(mk) {
     const j = await authCall(mk ? 'signUp' : 'signInWithPassword', { email: mailOf(n), password: p, returnSecureToken: true }), id = j.localId;
     setTok(j.idToken, j.refreshToken, j.expiresIn);
     const d = mk ? null : await fsGet('names/' + nameKey(n)); if (!d) await fsWrite([fSet('names/' + nameKey(n), { u: id, n }, { exists: false })]);
-    AC.id = id; AC.n = d ? d.d.n : n; AC.ut = ''; AC.sc = {}; AC.ask = null; AC.liveT = AC.frT = AC.next = 0; FR.l = null; NET.name = AC.n; acStore();
+    AC.id = id; AC.n = d ? d.d.n : n; AC.ut = ''; AC.sc = {}; AC.ask = null; AC.liveT = AC.frT = AC.next = IV.t = 0; FR.l = null; NET.name = AC.n; acStore();
     await acSync(); if (!AC.ask) AC.msg = mk ? L('账号建好了，记录已经存进去。', 'Account created, and your save is in it.') : L('登录成功，记录已经同步。', 'Signed in, and your save is in step.');
   });
 }
@@ -5852,6 +6022,7 @@ function acOut() { AC.id = AC.n = AC.rt = AC.tok = ''; AC.exp = 0; AC.ask = null
 async function acDrop(p) { // delete the account and everything stored for it. The save on this device stays
   const j = await authCall('signInWithPassword', { email: mailOf(AC.n), password: p, returnSecureToken: true }); setTok(j.idToken, j.refreshToken, j.expiresIn);
   const ls = await frLinks(); await fsWrite([fDel('saves/' + AC.id), fDel('live/' + AC.id), ...STAGES.map(s => fDel(`boards/${s.id}/runs/${AC.id}`)), ...BRDS.map(b => fDel(`ranks/${b}/runs/${AC.id}`)), ...ls.map(l => fDel('links/' + l.id)), fDel('names/' + nameKey(AC.n))]);
+  await Promise.all([fsQuery('invites/' + AC.id, { from: [{ collectionId: 'from' }] }).then(l => l.length && fsWrite(l.map(x => fDel(`invites/${AC.id}/from/${x.id}`)))), ls.length && fsWrite(ls.map(l => fDel(`invites/${l.d.u[l.d.u[0] === AC.id ? 1 : 0]}/from/${AC.id}`)))]).catch(() => {});
   await authCall('delete', { idToken: AC.tok }); AC.own = ''; AC.t = 0; AC.ut = ''; acOut(); AC.msg = L('账号和云端的记录都删除了。这台设备上的记录还在。', 'The account and everything stored online is gone. The save on this device stays.');
 }
 const acShow = () => { if (SU.on === 'acct') renderAcct(); else if (SU.on === 'setp' && SU.tab === 'save' && !SX.in && document.activeElement !== $('svT')) renderSave(); };
@@ -5890,7 +6061,7 @@ const frLinks = () => fsQuery('', { from: [{ collectionId: 'links' }], where: { 
 async function frLoad() {
   const me = AC.id, l = (await frLinks()).map(x => { const i = x.d.u[0] === me ? 1 : 0; return { id: x.id, uid: x.d.u[i], n: String(x.d.n[i]).slice(0, 10), ok: x.d.ok, mine: x.d.by === me, on: 0, ago: 1e9, room: '', s: '' }; });
   for (const v of await fsMany(l.filter(f => f.ok).map(f => 'live/' + f.uid))) { const f = l.find(x => x.uid === v.id); f.ago = (v.now - Date.parse(v.ut)) / 1000; f.on = f.ago < 150 ? 1 : 0; f.m = v.d.m; f.s = v.d.s; if (f.on) f.room = /^[0-9A-Z]{5}$/.test(v.d.room) ? v.d.room : ''; }
-  if (AC.id !== me) return; FR.l = l.sort((a, b) => a.ok - b.ok || !!b.room - !!a.room || a.ago - b.ago); AC.frT = Date.now() + 90000; frBtn(); if (SU.on === 'friends') renderFr();
+  if (AC.id !== me) return; FR.l = l.sort((a, b) => a.ok - b.ok || !!b.room - !!a.room || a.ago - b.ago); AC.frT = Date.now() + 90000; frBtn(); invShow(); if (SU.on === 'friends') renderFr();
 }
 const frBtn = () => { const b = $('bFr'); if (!b) return; const l = FR.l || [], q = l.filter(f => !f.ok && !f.mine).length, r = l.filter(f => f.room).length, on = l.filter(f => f.on).length; b.classList.toggle('can', !!(q || r)); $('frBtnT').textContent = q ? L(`${q} 个好友申请`, `${q} request${q > 1 ? 's' : ''}`) : r ? L(`${r} 位在等人`, `${r} in a room`) : on ? L(`${on} 位在线`, `${on} online`) : L('加好友，一起打', 'Add friends, team up'); };
 const frRun = async (f, ok) => { if (FR.busy) return; FR.busy = 1; FR.msg = ''; renderFr(); try { const t = await f(); FR.msg = t || ok || ''; FR.bad = 0; await frLoad(); } catch (e) { FR.msg = e.say || cErr(e); FR.bad = 1; } FR.busy = 0; if (SU.on === 'friends') renderFr(); };
@@ -5907,7 +6078,7 @@ const frYes = id => fsWrite([fSet('links/' + id, { ok: true }, { exists: true },
 function renderFr() {
   const l = FR.l || [], box = $('frN'), val = box ? box.value : '', foc = box && document.activeElement === box, bz = FR.busy ? ' disabled' : '';
   const ago = f => f.on ? f.room ? L('在房间里等人', 'Waiting in a room') : f.s === 'run' ? L('战斗中', 'In a fight') : f.s === 'room' ? L('在房间里', 'In a room') : L('在线', 'Online') : f.ago > 9e8 ? L('还没上线过', 'Not seen yet') : f.ago < 3600 ? L(`${Math.max(1, Math.round(f.ago / 60))} 分钟前在线`, `${Math.max(1, Math.round(f.ago / 60))} min ago`) : f.ago < 86400 ? L(`${Math.round(f.ago / 3600)} 小时前在线`, `${Math.round(f.ago / 3600)} h ago`) : L(`${Math.round(f.ago / 86400)} 天前在线`, `${Math.round(f.ago / 86400)} days ago`);
-  const row = f => `<div class="frR${f.on ? ' on' : ''}"><b>${esc(f.n)}</b><small>${f.ok ? ago(f) + (f.on && MECHS[f.m] ? ' · ' + MECHS[f.m].n : '') : f.mine ? L('等对方同意', 'Waiting for an answer') : L('想加你为好友', 'Wants to be your friend')}</small>${f.ok ? f.room ? `<button data-c="frJ" data-v="${f.room}" class="pri"${bz}>${L('加入房间', 'Join')}</button>` : '' : f.mine ? '' : `<button data-c="frY" data-v="${f.id}" class="pri"${bz}>${L('同意', 'Accept')}</button>`}<button data-c="frX" data-v="${f.id}" class="sec${FR.x === f.id ? ' sure' : ''}"${bz}>${FR.x === f.id ? L('确定删除？', 'Sure?') : f.ok ? L('删除', 'Remove') : f.mine ? L('撤回', 'Withdraw') : L('拒绝', 'Decline')}</button></div>`;
+  const row = f => `<div class="frR${f.on ? ' on' : ''}"><b>${esc(f.n)}</b><small>${f.ok ? ago(f) + (f.on && MECHS[f.m] ? ' · ' + MECHS[f.m].n : '') : f.mine ? L('等对方同意', 'Waiting for an answer') : L('想加你为好友', 'Wants to be your friend')}</small>${f.ok ? f.room ? `<button data-c="frJ" data-v="${f.room}" class="pri"${bz}>${L('加入房间', 'Join')}</button>` : f.on ? `<button data-c="frI" data-v="${f.uid}" class="pri"${bz}>${L('邀请联机', 'Invite')}</button>` : '' : f.mine ? '' : `<button data-c="frY" data-v="${f.id}" class="pri"${bz}>${L('同意', 'Accept')}</button>`}<button data-c="frX" data-v="${f.id}" class="sec${FR.x === f.id ? ' sure' : ''}"${bz}>${FR.x === f.id ? L('确定删除？', 'Sure?') : f.ok ? L('删除', 'Remove') : f.mine ? L('撤回', 'Withdraw') : L('拒绝', 'Decline')}</button></div>`;
   $('frB').innerHTML = !acIn() ? `<p class="lead">${NET_NO || !CLOUD.key ? acLine() : L('登录后可以加好友，看到谁在线，一键加入对方的房间。', 'Sign in to add friends, see who is online and join their room with one click.')}</p>`
     : `<div class="ntJ frA"><label class="ntF"><span>${L('好友的账号名字', 'Your friend\'s account name')}</span><input id="frN" maxlength="10" autocomplete="off" autocapitalize="none" spellcheck="false"></label><button data-c="frAdd" class="pri"${bz}>${L('加好友', 'Add')}</button></div><p class="ntS">${L('你的名字：', 'Your name: ')}<b>${esc(AC.n)}</b></p>${FR.msg ? `<p class="ntS ${FR.bad ? 'bad' : 'msg'}" role="status">${FR.msg}</p>` : ''}${FR.l ? l.length ? `<div class="frL">${l.map(row).join('')}</div>` : `<p class="ntS">${L('还没有好友。把你的名字告诉朋友，或输入朋友的名字发出申请。', 'No friends yet. Tell them your name, or type theirs.')}</p>` : FR.err ? `<p class="ntS bad">${FR.err}</p>` : `<p class="ntS">${L('正在读取……', 'Loading...')}</p>`}`;
   $('frRw').innerHTML = (!acIn() && acOk() ? `<button data-c="acct" class="pri">${L('登录或注册', 'Sign in or register')}</button>` : '') + (NET_NO ? `<a class="pri cut aB" target="_blank" rel="noopener" href="${webUrl()}">${L('带着记录去网页版', 'Take my save to the web version')}</a>` : '') + `<button data-c="close" class="sec">${L('返回', 'Back')}</button>`;
@@ -5922,7 +6093,7 @@ function cloudAct(c, v, b) {
   if (c === 'close') return closeOver(); if (c === 'acct') return openAcct();
   if (c === 'copy') return copyText(saveCode(), b, L('复制我的存档码', 'Copy my save code'));
   if (c === 'paste') { if (!bringIn(readCode($('svT').value))) svMsg(L('这不是完整的存档码，请整段复制再粘贴。', 'That is not a complete save code. Copy all of it and paste again.'), 1); return; }
-  if (c === 'inMerge' || c === 'inTake' || c === 'inNo') { const s = SX.in; SX.in = null; if (c !== 'inNo') takeSave(c === 'inTake' ? s : mergeSave(SV, s)); return svMsg(c === 'inNo' ? L('没有改动这台设备上的记录。', 'Nothing on this device was changed.') : c === 'inTake' ? L('已经换成带来的记录。', 'Now using the save you brought.') : L('两份记录已经合并。', 'The two saves are merged.')); }
+  if (c === 'inMerge' || c === 'inTake' || c === 'inNo') { const s = SX.in; SX.in = null; if (c !== 'inNo') takeSave(c === 'inTake' ? s : mergeSave(saveOut(), s)); return svMsg(c === 'inNo' ? L('没有改动这台设备上的记录。', 'Nothing on this device was changed.') : c === 'inTake' ? L('已经换成带来的记录。', 'Now using the save you brought.') : L('两份记录已经合并。', 'The two saves are merged.')); }
   if (c === 'tabIn' || c === 'tabNew') { AC.fn = $('acN').value; AC.tab = c === 'tabNew' ? 'new' : 'in'; AC.msg = ''; return renderAcct(); }
   if (c === 'login' || c === 'reg') return acLogin(c === 'reg');
   if (c === 'askMerge' || c === 'askCloud' || c === 'askKeep' || c === 'askNew') return acRun(async () => { await acPick({ askMerge: 'merge', askCloud: 'cloud', askKeep: 'keep', askNew: 'new' }[c]); AC.msg = L('好了，记录已经同步。', 'Done. Your save is in step.'); });
@@ -5937,6 +6108,7 @@ function cloudAct(c, v, b) {
   if (c === 'frAdd') return frAdd($('frN').value);
   if (c === 'frY') return frRun(async () => { await frYes(v); return L('已经是好友了。', 'You are friends now.'); });
   if (c === 'frX') { if (FR.x !== v) { FR.x = v; return renderFr(); } FR.x = ''; return frRun(async () => { await fsWrite([fDel('links/' + v)]); return L('已从列表移除。', 'Removed.'); }); }
+  if (c === 'frI') return invOpen(v);
   if (c === 'frJ') { closeOver(true); openNet(); netJoin(v); }
 }
 for (const id of ['suS', 'acct', 'rank', 'friends']) {
@@ -5955,7 +6127,9 @@ function acTick() {
   else if (!AC.ask && !AC.want && AC.own === AC.id && SV.t !== AC.t && now - SV.t > 2500 && now > AC.next) acBg(() => acPush(), 'next', 12000);
   const lv = roomNow() + '|' + (S.mode === 'play' || S.mode === 'pick' || S.mode === 'pause' ? 'run' : NET.ui === 'room' ? 'room' : 'menu'); if (lv !== AC.live && AC.liveT - now < 5e6) { AC.live = lv; AC.liveT = Math.min(AC.liveT, now + 2000); }
   if (now > AC.liveT) acBg(() => acLive(lv.split('|')[1]), 'liveT', 60000);
-  if (now > AC.frT && (S.mode === 'title' || SU.on === 'friends')) acBg(frLoad, 'frT', SU.on === 'friends' ? 20000 : 90000);
+  const fr = SU.on === 'friends' || (invRoom() && NET.ps.length + 1 < NET_MAX); if (fr && AC.frT - now > 20000 && AC.frT - now < 5e6) AC.frT = now + 20000; // somebody is looking at the list
+  if (now > AC.frT && (S.mode === 'title' || fr)) acBg(frLoad, 'frT', fr ? 20000 : 90000);
+  invTick(now);
 }
 function acHide() { // the page is being left: send what is new, and take the open room off the friends list
   if (!acIn() || AC.exp < Date.now()) return;
@@ -6179,9 +6353,9 @@ function rageFx(e, dt) { if (e.hid || Math.random() > dt * (e.tier === 3 ? 34 : 
 /* the bars at the top: one for each boss in the fight */
 function bossHud() {
   const l = NET.vs ? QS.length === 1 && S.boss ? [S.boss] : [] : bossUp(), box = $('bossbar'), key = l.map(e => e.id + (rageOf(e) ? 'r' : '')).join() + LANG;
-  if (hudCache.bb !== key) { hudCache.bb = key; box.innerHTML = l.map(e => `<div class="bb t${e.tier || 0}${rageOf(e) ? ' rg' : ''}"><i></i>${e.kind === 'mech' ? '' : `<b>${BOSSN[e.kind]}${rageOf(e) ? L(' · 狂暴', ' · Berserk') : ''}</b>`}</div>`).join(''); }
+  if (hudCache.bb !== key) { hudCache.bb = key; box.innerHTML = l.map(e => `<div class="bb t${e.tier || 0}${rageOf(e) ? ' rg' : ''}"><i></i>${e.kind === 'mech' ? '' : `<b>${BOSSN[e.kind]}${rageOf(e) ? L(' · 狂暴', ' · Berserk') : ''}</b>`}<em></em></div>`).join(''); }
   if (box.classList.contains('hide') !== !l.length) box.classList.toggle('hide', !l.length);
-  l.forEach((e, i) => { const b = box.children[i], f = Math.round(clamp(e.hp / e.max, 0, 1) * 500) / 5; if (b && b._f !== f) { b._f = f; b.firstChild.style.width = `calc(${f / 100} * (100% - 6px))`; } });
+  l.forEach((e, i) => { const b = box.children[i], f = Math.round(clamp(e.hp / e.max, 0, 1) * 500) / 5; if (b && b._f !== f) { b._f = f; b.firstChild.style.width = `calc(${f / 100} * (100% - 6px))`; b.lastChild.textContent = `${f > 0 ? Math.max(1, Math.round(f)) : 0}%`; } });
 }
 // a boss is down. A last boss ends the map; the others leave crates, and an elite's partner goes wild
 function bossDown(e) {
@@ -6253,8 +6427,8 @@ const waveT = n => S.tower ? L(`第 ${n} 层`, `Floor ${n}`) : L(`第 ${n} 波`,
 const fmtL = ms => ms >= 3600000 ? `${Math.floor(ms / 3600000)}:${String(Math.floor(ms / 60000) % 60).padStart(2, '0')}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}` : fmtMs(ms);
 // the wave a bug thinks it is in (health, speed and elites follow it), and what the mode adds on top, floor by floor or minute by minute
 function LW() { return S.tower ? (S.wave - 1) % 10 + 1 : S.surv ? 1 + Math.min(9, S.time / 60) : S.wave; }
-function EG() { const m = S.time / 60; return S.tower ? 0.68 * Math.pow(1.079, Math.max(0, S.wave - 1)) : S.surv ? Math.exp(0.1 * m + 0.009 * m * m) : 1; }
-function eDmg() { const m = S.time / 60, f = S.wave - 1; return S.tower ? 0.68 + 0.022 * f + 0.0013 * f * f : S.surv ? 0.85 + 0.07 * m + 0.02 * m * m : 1; } // damage climbs much slower than health
+function EG() { const m = S.time / 60; return S.tower ? 0.68 * Math.pow(1.095, Math.max(0, S.wave - 1)) : S.surv ? Math.exp(0.12 * m + 0.016 * m * m) : 1; }
+function eDmg() { const m = S.time / 60, f = S.wave - 1; return S.tower ? 0.7 + 0.045 * f + 0.0025 * f * f : S.surv ? 0.85 + 0.1 * m + 0.025 * m * m : 1; } // damage climbs much slower than health
 
 /* ----- the tower ----- */
 function towerWaves() { const W = [], T = []; for (const st of STAGES) { const [w, s] = buildWaves(st); W.push(...w); T.push(...s); } return [W, T]; }
@@ -6383,7 +6557,7 @@ function renderRank() {
   const b = rkB(), tw = RK.k === 'tower', mine = SV.bt[b], can = modeOpen(), tb = (c, v, on, n) => `<button data-c="${c}" data-v="${v}" aria-selected="${on}">${n}</button>`;
   const cell = (i, r) => `<div class="rkR${rkMine(r) ? ' me' : ''}${i < 4 ? ' t' + i : ''}"><b>${i}</b><span>${rkNames(r.d)}</span><small>${MECHS[r.d.m] ? MECHS[r.d.m].n : ''}</small><i>${tw ? `<em>${L(`${+r.d.f || 0} 层`, `Floor ${+r.d.f || 0}`)}</em>` : ''}${fmtL(+r.d.t || 0)}</i></div>`;
   let h = `<div class="tabs">${tb('rkS', 'tower', tw, kindN('tower'))}${tb('rkS', 'surv', !tw, kindN('surv'))}</div><div class="tabs">${tb('rkN', 1, RK.n < 2, L('个人', 'Solo'))}${tb('rkN', 2, RK.n > 1, L('多人', 'Team'))}</div>`
-    + `<p class="ntS">${tw ? L(`共 ${TW_N} 层，先比清空的层数，层数一样比谁用时短。选卡和暂停不计时。`, `${TW_N} floors. More floors cleared ranks higher; on a tie, the shorter time. Picking cards and pausing stop the clock.`) : L('比谁撑得久。选卡和暂停不计时。', 'Whoever lasts longest ranks highest. Picking cards and pausing stop the clock.')}${RK.n > 1 ? L(' 2～4 人联机的成绩在这里，一队占一个名次。', ' Online runs with 2 to 4 players; a team takes one place.') : ''}</p>`;
+    + `<p class="ntS">${tw ? L(`共 ${TW_N} 层，机甲和武器每 10 层随机换一套。先比清空的层数，层数一样比谁用时短。选卡和暂停不计时。`, `${TW_N} floors, with a random mech and weapons every ten. More floors cleared ranks higher; on a tie, the shorter time. Picking cards and pausing stop the clock.`) : L('比谁撑得久。选卡和暂停不计时。', 'Whoever lasts longest ranks highest. Picking cards and pausing stop the clock.')}${RK.n > 1 ? L(' 2～4 人联机的成绩在这里，一队占一个名次。', ' Online runs with 2 to 4 players; a team takes one place.') : ''}</p>`;
   if (acIn()) h += `<div class="tabs">${tb('rkW', 'all', RK.who === 'all', L('所有人', 'Everyone'))}${tb('rkW', 'fr', RK.who === 'fr', L('好友', 'Friends'))}</div>`;
   h += `<div class="rkM"><span>${L('我的最好', 'My best')}</span><b>${brdTxt(b, mine)}</b>${RK.me ? `<em>${L(`第 ${RK.me} 名`, `#${RK.me}`)}</em>` : ''}</div>`;
   if (!acIn()) h += `<p class="ntS">${NET_NO || !CLOUD.key ? acLine() : L('登录后才能看到排行榜，你已有的成绩也会一起上榜。', 'Sign in to see the leaderboard. The results you already have go up with you.')}</p>`;
@@ -6403,6 +6577,137 @@ async function brdSent(b, run, rec) {
     const r = await rankOf(b, brdS(b, run)); set(rec ? L(`这个成绩在排行榜上排第 <b>${r}</b> 名。`, `That puts you at <b>#${r}</b> on the leaderboard.`) : L(`这次的成绩能排第 <b>${r}</b> 名；榜上保留你的最好成绩。`, `This run would be <b>#${r}</b>; the board keeps your best.`));
   } catch (e) { set(L('成绩已经记在这台设备上，联网后会自动上榜。', 'Saved on this device. It goes up once you are back online.')); }
 }
+/* ---------- the tower deals the mech and both weapons, and deals again after the boss of every tenth floor. The cards stay: one made
+   for a single weapon turns into the matching card of the new weapon, and a card the new set cannot use gives plain damage until
+   it fits again. Skills, traits, parts and paint are the player's own; levels follow the best mech and weapons they have ---------- */
+// TW.own: the player's real mech and loadout while a dealt one is worn (every save uses this one); rl: what is worn now
+const OWNC = {
+  w: { gatling: 'spin', shotgun: 'pellet', flamer: 'napalm', blade: 'edge', laser: 'focus', arc: 'chain', saw: 'disc', sticky: 'glue', bow: 'draw' },
+  h: { cannon: 'shard', missile: 'swarm', mortar: 'cluster', rail: 'volt', frost: 'shatter', orbit: 'lens', hole: 'horizon', tesla: 'array', brood: 'hatch', toxin: 'venom', sonic: 'reson' },
+};
+const IDLE_C = ['cool', 'vent', 'cold', 'pierce', 'rico', 'stomp'].map(id => UPS.find(u => u.id === id));
+const isIdle = u => IDLE_C.includes(u) && U(u.id) > 0 && !u.ok({ w: SV.eq.main });
+const idleN = () => S.tower ? IDLE_C.reduce((n, u) => n + (isIdle(u) ? U(u.id) : 0), 0) : 0;
+const twMix = (e, r) => Object.assign({}, e, { main: r.w, heavy: r.h });
+const twOk = r => !!r && own_(MECHS, r.m) && own_(WPN, r.w) && own_(HVY, r.h);
+const twLine = () => `${P.def.n}${L('：', ': ')}${WPN[TW.rl.w].n} + ${HVY[TW.rl.h].n}`;
+// something this run has not seen yet, and not a mech a friend is in
+function twDraw(no = [], used = TW.used) {
+  const one = (all, k, ex) => { const l = all.filter(x => !used.some(r => r[k] === x) && !ex.includes(x)), m = l.length ? l : all.filter(x => !ex.includes(x)); return m[Math.random() * m.length | 0]; };
+  return { m: one(MECH_IDS, 'm', no), w: one(Object.keys(WPN), 'w', []), h: one(Object.keys(HVY), 'h', []) };
+}
+const twDeal = n => { const l = []; for (let i = 0; i < n; i++) l.push(twDraw([], l)); return l; }; // the first set for a whole team, all different
+function twWear(r) {
+  if (!TW.own) {
+    const sum = v => v.reduce((a, b) => a + b, 0), top = c => Math.max(0, ...Object.keys(SV.wl).filter(k => k.startsWith(c + ':')).map(k => SV.wl[k]));
+    TW.own = { mech: SV.mech, eq: SV.eq }; TW.lv = Object.values(SV.mechs).sort((a, b) => sum(b) - sum(a))[0] || [0, 0, 0, 0]; TW.wl = { w: top('w'), h: top('h') };
+  }
+  TW.rl = r; TW.used.push(r); SV.mech = r.m; SV.eq = twMix(TW.own.eq, r);
+}
+function twBack() { TW.sw = 0; if (!TW.own) return; SV.mech = TW.own.mech; SV.eq = TW.own.eq; TW.own = TW.rl = null; TW.used = []; }
+function twStart(res) {
+  const me = NET.cfg && NET.cfg.pl.find(o => o.id === NET.id), t = res && res.tw, one = r => ({ m: r.m, w: r.w, h: r.h }); TW.used = [];
+  if (t && twOk(t.rl)) { twWear(one(t.rl)); if (Array.isArray(t.used)) TW.used = t.used.filter(twOk).slice(0, 12).map(one); } else twWear(me ? { m: me.lo.m, w: me.lo.e.main, h: me.lo.e.heavy } : twDraw());
+}
+// the cards made for the old weapons become those of the new ones, at the same level
+function twCards(a, b) {
+  const l = []; for (const c of ['w', 'h']) { const x = OWNC[c][a[c]], y = OWNC[c][b[c]], n = U(x); if (!n || x === y) continue; delete S.ups[x]; S.ups[y] = n; l.push([x, y, n]); } return l;
+}
+function twSwap() { // between two maps, while the cards are open
+  const o = P, a = TW.rl, f = clamp(o.hp / o.maxHp, 0.05, 1); twWear(twDraw(QS.map(q => q.id))); TW.ch = twCards(a, TW.rl); TW.sw = 1;
+  P = makePlayer(); for (const k of ['x', 'y', 'h', 'aim', 'ult', 'cd', 'cdMax', 'phW', 'phT']) if (o[k] !== undefined) P[k] = o[k];
+  S.st = stats(); P.maxHp = S.st.maxHp + S.st.arm; P.hp = P.maxHp * f; layBody(P); clearAreas(); BL = []; PT = PT.filter(q => q.ow !== o);
+  if (G3) rebuildMech(); hudNames(); sfx.buy(); if (NET.on) { netEv(['rl', TW.rl.m, TW.rl.w, TW.rl.h]); netFlush(); }
+}
+// a friend has been dealt a new mech: build it, and hand over what hangs on the old one
+function qMorph(q, r) {
+  const i = QS.indexOf(q); if (i < 0 || !twOk(r)) return; const n = mkQ({ id: q.pid, name: q.name, lo: cleanLoad({ m: r.m, e: twMix(q.eq, r) }) });
+  for (const k of ['x', 'y', 'h', 'aim', 'buf', 'ofs', 'hp', 'maxHp', 'in', 'rd', 'ko', 'dead', 'down', 'rev']) n[k] = q[k];
+  layBody(n); QS[i] = n; PT = PT.filter(o => o.q !== q && o.ow !== q); NET.rb = NET.rb.filter(b => b.q !== q); for (const k in AR_N) S[k] = S[k].filter(o => o.q !== q); for (const e of EN) if (e.fq === q) e.fq = n;
+  if (G3) { dropQ3D(q); buildQ3D(n); }
+}
+/* ----- what the player sees of it ----- */
+function twHtml() { // above the cards, right after a new deal
+  if (!TW.sw) return ''; const c = (i, k, n) => `<span>${ico(i)}<em>${k}</em><b>${n}</b></span>`, nm = id => UPS.find(u => u.id === id).n, r = TW.rl;
+  return `<div class="twN"><i>${L('换装', 'New set')}</i>${c('mech', L('机甲', 'Mech'), MECHS[r.m].n)}${c(ICN.w[r.w], L('主武器', 'Main'), WPN[r.w].n)}${c(ICN.h[r.h], L('重武器', 'Heavy'), HVY[r.h].n)}</div>${TW.ch.length ? `<p class="twC">${TW.ch.map(([x, y, n]) => `${nm(x)} → <b>${nm(y)}${n > 1 ? ' ×' + n : ''}</b>`).join(L('，', ', '))}</p>` : ''}`;
+}
+const idleHtml = () => { const n = idleN(); return n ? `<p class="twI">${L(`灰色词条这套装备用不上，先折成主武器伤害 +${n * 10}%，换到合适的装备就恢复。`, `This set cannot use the grey cards. They give +${n * 10}% main weapon damage until it can.`)}</p>` : ''; };
+// on the title screen the tower shows one mech after another
+function twIdle(dt) {
+  const on = S.mode === 'title' && modeOn() === 'tower'; if (!on) { if (TW.sh) { TW.sh = 0; TW.t = 0; if (inMenu()) titlePose(); } return; }
+  if (SU.on || (TW.t -= dt) > 0) return; TW.t = 2.6; TW.sh = 1; const m = SV.mech, e = SV.eq, r = twDraw([P.id], []);
+  try { SV.mech = r.m; SV.eq = twMix(e, r); titlePose(); } finally { SV.mech = m; SV.eq = e; }
+}
+/* ---------- the waiting room: a chat for everybody in it, and inviting friends who are online. The chat runs over the players' own lines
+   and is stored nowhere; an invitation is a small record only the invited account can read: invites/{to}/from/{by} ---------- */
+let tstT = 0;
+function toast(name, t, col = '') { const b = $('tst'); b.innerHTML = `<b${col ? ` style="color:${col}"` : ''}>${esc(name)}</b> <span></span>`; b.lastChild.textContent = t; b.classList.remove('hide'); clearTimeout(tstT); tstT = setTimeout(() => b.classList.add('hide'), 4200); }
+
+/* ----- chat ----- */
+const CHT = { l: [], t: 0, rx: {} }, CH_MAX = 80;
+const chTxt = s => String(s || '').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, CH_MAX);
+const CH_Q = [['准备好了吗？', 'Ready?'], ['等我一下', 'One moment'], ['开始吧', 'Let\'s go'], ['打得好！', 'Well played!'], ['再来一局', 'One more run']];
+function chAdd(id, name, t) { // id -1: a note from the game itself
+  CHT.l.push([id, name, t]); if (CHT.l.length > 80) CHT.l.shift(); chShow(); if (id < 0 || id === NET.id) return; sfx.ui(); if (S.mode !== 'net' || SU.on || $('ntL').getBoundingClientRect().top > innerHeight - 60) toast(name, t, PHEX[id]);
+}
+function chShow() {
+  const b = $('ntL'); if (!b || NET.ui !== 'room') return;
+  b.innerHTML = CHT.l.length ? CHT.l.map(([id, n, t]) => id < 0 ? `<p class="sy">${esc(t)}</p>` : `<p${id === NET.id ? ' class="me"' : ''} style="--pc:${PHEX[id]}"><b>${esc(n)}</b>${esc(t)}</p>`).join('') : `<p class="sy">${L('还没有人说话。', 'Nobody has said anything yet.')}</p>`; b.scrollTop = b.scrollHeight;
+}
+function chSend(t) {
+  const i = $('ntI'), now = performance.now(), own = t === undefined; t = chTxt(own ? i.value : t); if (!t || NET.ui !== 'room' || now - CHT.t < 400) return; CHT.t = now; if (own) i.value = '';
+  netEv(['tk', t]); netFlush(); chAdd(NET.id, NET.name, t); if (!NET.ps.length) chAdd(-1, '', L('房间里还没有别人，好友进来后才能看到新消息。', 'Nobody else is here yet. Friends only see what is said after they join.'));
+}
+RX.tk = (a, from) => {
+  const p = from !== NET.id && peerBy(from), t = chTxt(a[1]), now = performance.now(); if (!p || !t) return;
+  const r = CHT.rx[from] = (CHT.rx[from] || []).filter(x => now - x < 6000); if (r.length > 7) return; r.push(now); // somebody leaning on the button
+  if (NET.host) for (const o of NET.ls) if (o.up && o.pid !== from) put(o, ['tk', t], from); chAdd(from, p.name, t);
+};
+LOBBY.add('tk');
+function chRoom(on) { // called whenever the room screen is drawn
+  $('net').querySelector('.card').classList.toggle('rm', on); $('ntK').classList.toggle('hide', !on); if (!on) return;
+  $('ntI').placeholder = L('说点什么……', 'Say something...'); $('ntQ').innerHTML = CH_Q.map((q, i) => `<button data-n="qk" data-v="${i}">${L(...q)}</button>`).join(''); chShow(); invShow();
+}
+
+/* ----- invitations ----- */
+const IV = { t: 0, cur: null, seen: new Set(), told: new Set(), out: {}, q: [], msg: '', bad: 0 }, IV_MS = 180000; // an invitation is good for three minutes
+const invRoom = () => S.mode === 'net' && NET.ui === 'room';
+function invHtml() { // on the room screen, under the code
+  if (NET.ps.length + 1 >= NET_MAX || !acOk()) return ''; const k = L('邀请好友', 'Invite friends');
+  if (!acIn()) return `<b>${k}</b><span>${L('登录账号后，在线的好友会显示在这里，点一下就能邀请。', 'Sign in, and friends who are online show up here, one click away.')}</span><button data-n="acct">${L('登录', 'Sign in')}</button>`;
+  const here_ = new Set(NET.ps.map(p => p.name)), l = (FR.l || []).filter(f => f.ok && f.on && !here_.has(f.n)), now = Date.now();
+  const one = f => { const w = IV.out[f.uid] && now - IV.out[f.uid] < 15000; return `<button data-n="inv" data-v="${f.uid}"${w || !roomNow() ? ' disabled' : ''}>${w ? L(`已邀请 ${esc(f.n)}`, `${esc(f.n)} invited`) : L(`邀请 ${esc(f.n)}`, `Invite ${esc(f.n)}`)}${!w && f.s === 'run' ? `<small>${L('战斗中', 'in a fight')}</small>` : ''}</button>`; };
+  return `<b>${k}</b>${!FR.l ? `<span>${L('正在查看谁在线……', 'Looking who is online...')}</span>` : l.length ? l.map(one).join('') : `<span>${FR.l.some(f => f.ok) ? L('现在没有好友在线。好友打开游戏后会自动出现在这里。', 'No friends online right now. They appear here once they open the game.') : L('还没有好友。在首页的「好友」里用名字添加。', 'No friends yet. Add them by name under Friends on the home screen.')}</span>`}${IV.msg ? `<em class="${IV.bad ? 'bad' : ''}" role="status">${IV.msg}</em>` : ''}`;
+}
+function invShow() { const b = $('ntIv'); if (!b) return; b.innerHTML = invHtml(); b.classList.toggle('hide', !b.innerHTML); }
+async function invSend(uid) {
+  const f = (FR.l || []).find(x => x.uid === uid), room = roomNow(); if (!f || !room || Date.now() - (IV.out[uid] || 0) < 5000) return; IV.out[uid] = Date.now(); IV.msg = ''; invShow();
+  try { await fsWrite([fSet(`invites/${uid}/from/${AC.id}`, { n: AC.n, room, at: Date.now() })]); IV.bad = 0; IV.msg = f.s === 'run' ? L(`已邀请${esc(f.n)}，对方打完这一局就能加入。`, `Invited. ${esc(f.n)} can join after this run.`) : L(`已邀请${esc(f.n)}，对方屏幕上会弹出邀请。`, `Invited. It pops up on ${esc(f.n)}'s screen.`); }
+  catch (e) { delete IV.out[uid]; IV.bad = 1; IV.msg = cErr(e); }
+  invShow(); setTimeout(invShow, 15100);
+}
+// from the friends list: open a room first if there is none; the invitation goes out as soon as it has a code
+function invOpen(uid) { IV.q = [uid]; IV.msg = ''; closeOver(true); if (S.mode !== 'net') openNet(); if (NET.ui !== 'room') netHost(); else renderNet(); }
+async function invPoll() {
+  const run = S.mode === 'play' || S.mode === 'pick' || S.mode === 'pause' || S.mode === 'dying' || S.mode === 'won', me = AC.id; let w = run ? 30000 : 10000; IV.t = Date.now() + 1e7;
+  try {
+    const l = (await fsQuery('invites/' + me, { from: [{ collectionId: 'from' }], limit: 12 })).map(x => ({ by: x.id, n: String(x.d.n || '').slice(0, 10), room: x.d.room, key: x.id + x.ut, age: x.now - Date.parse(x.ut) })), old = l.filter(x => !(x.age < IV_MS) || IV.seen.has(x.key)), v = l.filter(x => !old.includes(x) && /^[0-9A-Z]{5}$/.test(x.room)).sort((a, b) => a.age - b.age)[0];
+    if (old.length) fsWrite(old.map(x => fDel(`invites/${me}/from/${x.by}`))).catch(() => {});
+    if (AC.id !== me) return; if (v && run) { if (!IV.told.has(v.key)) { IV.told.add(v.key); sfx.gold(); toast(v.n, L('邀请你联机，打完这一局就能加入。', 'invites you to play online. You can join after this run.')); } }
+    else if (v && !NET.on && (!IV.cur || IV.cur.key !== v.key)) { IV.cur = Object.assign(v, { till: Date.now() + IV_MS - v.age }); invPop(); sfx.gold(); }
+  } catch (e) { w = e.st === 403 ? 600000 : 40000; } IV.t = Date.now() + w;
+}
+function invPop() { const v = IV.cur, b = $('inv'); b.classList.toggle('hide', !v); if (v) b.innerHTML = `<p><b>${esc(v.n)}</b> ${L('邀请你一起玩', 'invites you to play')}</p><button data-i="y" class="pri">${L('加入', 'Join')}</button><button data-i="n" class="sec">${L('拒绝', 'Decline')}</button>`; }
+function invAns(yes) {
+  const v = IV.cur; if (!v) return; IV.cur = null; IV.seen.add(v.key); invPop(); sfx.ui(); if (AC.id) fsWrite([fDel(`invites/${AC.id}/from/${v.by}`)]).catch(() => {});
+  if (!yes) return; closeOver(true); if (HG.pend) closeBuy(false); if (NET.ui === 'room') netQuit(); else if (S.mode !== 'title') toTitle(); openNet(); netJoin(v.room);
+}
+function invTick(now) { // every second, signed in and with the page in front
+  if (IV.cur && (now > IV.cur.till || !['title', 'hangar', 'stages', 'net', 'over'].includes(S.mode))) { IV.cur = null; invPop(); }
+  if (IV.q.length && roomNow() && FR.l) for (const u of IV.q.splice(0)) invSend(u);
+  if (now > IV.t && !NET.on && !(NET.ui === 'room' && NET.ps.length) && NET.ui !== 'conn') invPoll();
+}
+$('inv').addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) { auInit(); invAns(b.dataset.i === 'y'); } });
 /* ---------- flat renderer (fallback when the 3D engine can't load) ---------- */
 const BH = [[86, 0], [66, -30], [30, -50], [-30, -52], [-74, -34], [-92, 0], [-74, 34], [-30, 52], [30, 50], [66, 30]];
 function shEnemy(e) {
@@ -6676,7 +6981,7 @@ function warnCircle(c, x, y, r, f) {
   if (f > 0) { c.beginPath(); c.arc(x, y, r * f, 0, TAU); c.strokeStyle = 'rgba(224,38,27,.7)'; c.lineWidth = 2; c.stroke(); }
 }
 function drawMarks(c) {
-  drawAreas(c);
+  drawAreas(c); fireGlow(c);
   for (const f of S.fires) { // burning ground
     const a = Math.min(1, f.t) * (0.8 + 0.2 * Math.sin(S.t * 13 + f.x)), g = c.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r);
     g.addColorStop(0, `rgba(255,196,80,${0.66 * a})`); g.addColorStop(0.7, `rgba(246,100,30,${0.5 * a})`); g.addColorStop(1, `rgba(224,38,27,${0.12 * a})`);
@@ -6748,6 +7053,7 @@ function drawMarks(c) {
   }
   for (const b of EB) if (b.k === 'm') warnCircle(c, b.tx, b.ty, b.r, b.t / b.dur);
   for (const b of BL) if (b.k === 'mo') {
+    if (b.hk) { zone(c, b.tx, b.ty, b.br, HK_C[b.hk] || HK_C[0], { rim: 0.6, wash: 0.2, fill: 0.14 }); c.beginPath(); c.arc(b.tx, b.ty, b.br * Math.min(1, b.t / b.dur), 0, TAU); two(c, 2.4, `rgba(${HK_C[b.hk] || HK_C[0]},.95)`, 0.7, 2); continue; }
     if (b.fr) { zone(c, b.tx, b.ty, b.br, '60,165,235', { rim: 0.7, wash: 0.35, fill: 0.2 }); c.beginPath(); c.arc(b.tx, b.ty, b.br * Math.min(1, b.t / b.dur), 0, TAU); two(c, 2.4, 'rgba(60,165,235,.95)', 0.7, 2); continue; }
     if (b.mini) { c.setLineDash([8, 6]); c.beginPath(); c.arc(b.tx, b.ty, b.br, 0, TAU); two(c, 2, 'rgba(30,110,200,.9)', 0.6, 2); c.setLineDash([]); continue; }
     zone(c, b.tx, b.ty, b.br, '30,110,200', { rim: 0.6, wash: 0.2, fill: 0.14 });
@@ -6760,7 +7066,7 @@ function drawMarks(c) {
 }
 // areas of the newer skills, heavy weapons and ultimates. All of them go through zone(), so they read on soot too
 function drawAreas(c) {
-  if (NET.on) netGround(c); drawCardsLow(c);
+  if (NET.on) netGround(c); drawCardsLow(c); drawHvLow(c);
   for (const f of S.frosts) { // ice: a pale sheet with crystal branches
     const a = Math.min(1, f.t / 0.5); zone(c, f.x, f.y, f.r, '60,165,235', { a, fill: 0.26, wash: 0.6, solid: 1, rim: 0.8 }); c.beginPath();
     for (let i = 0; i < 9; i++) { const b = f.s + i / 9 * TAU, ca = Math.cos(b), sa = Math.sin(b); c.moveTo(f.x, f.y); c.lineTo(f.x + ca * f.r * 0.92, f.y + sa * f.r * 0.92); for (const [k, l] of [[0.4, 0.2], [0.62, 0.17], [0.8, 0.1]]) for (const s of [-0.7, 0.7]) { const x = f.x + ca * f.r * k, y = f.y + sa * f.r * k; c.moveTo(x, y); c.lineTo(x + Math.cos(b + s) * f.r * l, y + Math.sin(b + s) * f.r * l); } }
@@ -6839,6 +7145,20 @@ function drawLow(c, kz, crates) {
 }
 function poly3(c, pts, w, col) { c.strokeStyle = col; c.lineWidth = w; c.lineJoin = 'round'; c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); }
 function line(c, x0, y0, x1, y1) { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); }
+// fire as one body: every flame is drawn layer by layer, so they melt into a single shape with an ink rim, a red skin, an orange body and a white-hot heart
+const FIRE_L = [[7, 1, 1, 'rgba(255,120,24,.2)'], [2.4, 1, 1, 'rgba(70,14,4,.72)'], [0, 1, 1, 'rgba(236,62,20,.8)'], [0, 0.74, 0.86, 'rgba(255,140,30,.86)'], [0, 0.5, 0.66, 'rgba(255,212,70,.92)'], [0, 0.28, 0.45, 'rgba(255,252,226,.96)']];
+function drawFire(c, kz) {
+  const l = PT.filter(q => q.jet); if (!l.length) return;
+  for (const [add, k, lim, col] of FIRE_L) {
+    c.fillStyle = col; c.beginPath();
+    for (const q of l) { const a = q.life / q.max, t = 1 - a; if (t > lim) continue; const r = (q.s * Math.min(1, 0.5 + t * 4) * Math.min(1, a * 2.6) * (lim < 1 ? k * (1 - t / lim * 0.55) : k)) + add * Math.min(1, a * 3); if (r < 0.6) continue; const y = q.y - q.z * kz; c.moveTo(q.x + r, y); c.arc(q.x, y, r, 0, TAU); }
+    c.fill();
+  }
+}
+// the light a flamer throws on the ground in front of it
+function fireGlow(c) {
+  for (const o of MCHS()) { if (!o.flaming || o.dead) continue; const [R0, W0] = o === P ? [S.st.flR, S.st.flW] : o.flc || [0, 0]; if (!R0) continue; const r = R0 + 70, fl = 0.85 + Math.random() * 0.15, g = c.createRadialGradient(o.x, o.y, 20, o.x, o.y, r); g.addColorStop(0, `rgba(255,170,60,${0.5 * fl})`); g.addColorStop(0.6, `rgba(255,110,30,${0.28 * fl})`); g.addColorStop(1, 'rgba(255,90,20,0)'); c.fillStyle = g; c.beginPath(); c.moveTo(o.x, o.y); c.arc(o.x, o.y, r, o.aim - W0 * 1.15, o.aim + W0 * 1.15); c.closePath(); c.fill(); }
+}
 // bullets, enemy shots, beams, flames and airborne particles
 function drawFx(c, kz, flat) {
   c.lineCap = 'round';
@@ -6861,7 +7181,7 @@ function drawFx(c, kz, flat) {
       c.fillStyle = '#ffb347'; circ(c, b.x - ux * 10, y - uy * 10, 2.6 + Math.random());
       c.fillStyle = C.red; circ(c, b.x, y, 1.6);
     } else if (b.k === 'mo') {
-      const r = b.mini ? 3.5 : b.fr ? 8 : 6; c.fillStyle = C.ink; circ(c, b.x, y, r); c.fillStyle = b.fr ? '#8fd8ff' : '#ffb347'; if (b.fr) circ(c, b.x, y, r - 2); circ(c, b.x - r / 4, y - r / 4, r * 0.3);
+      const r = b.mini ? 3.5 : b.fr ? 8 : 6; c.fillStyle = C.ink; circ(c, b.x, y, b.hk ? r + 3 : r); c.fillStyle = b.hk ? `rgb(${HK_C[b.hk] || HK_C[0]})` : b.fr ? '#8fd8ff' : '#ffb347'; if (b.fr || b.hk) circ(c, b.x, y, r - 2); circ(c, b.x - r / 4, y - r / 4, r * 0.3);
     } else if (b.k === 'sw') { // the saw lies flat and spins, with a trail behind it
       const O = b.rm && b.q ? b.q : P, h = b.back ? Math.atan2(O.y - b.y, O.x - b.x) : b.a, l = Math.min(60, b.v * 0.05);
       c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = b.r * 1.5; line(c, b.x - Math.cos(h) * l, y - Math.sin(h) * l, b.x, y); c.strokeStyle = 'rgba(255,170,50,.55)'; c.lineWidth = b.r * 0.7; line(c, b.x - Math.cos(h) * l * 1.3, y - Math.sin(h) * l * 1.3, b.x, y);
@@ -6918,6 +7238,7 @@ function drawFx(c, kz, flat) {
     c.fillStyle = 'rgba(200,235,255,.8)'; for (let i = 1; i < pts.length; i++) circ(c, pts[i][0], pts[i][1], 4 + Math.random() * 3);
   }
   }
+  drawFire(c, kz);
   for (const q of PT) {
     const a = q.life / (q.max || 1), y = q.y - (q.z || 0) * kz;
     switch (q.k) {
@@ -6944,7 +7265,7 @@ function drawFx(c, kz, flat) {
       case 'drop': c.fillStyle = C.ink; c.beginPath(); c.ellipse(q.x, y, 6, 10, 0, 0, TAU); c.fill(); c.fillStyle = C.red; c.fillRect(q.x - 6, y - 3, 12, 3); break;
       case 'steam': c.fillStyle = `rgba(235,238,240,${a * 0.8})`; circ(c, q.x, y, q.s); c.strokeStyle = `rgba(120,126,134,${a * 0.5})`; c.lineWidth = 1; c.stroke(); break;
       case 'fire': { const g = c.createRadialGradient(q.x, y, 0, q.x, y, q.s); g.addColorStop(0, `rgba(255,248,220,${a})`); g.addColorStop(0.45, `rgba(255,150,46,${a * 0.9})`); g.addColorStop(1, 'rgba(224,38,27,0)'); c.fillStyle = g; circ(c, q.x, y, q.s); break; }
-      case 'flame': { const t = 1 - a; c.fillStyle = t < 0.25 ? `rgba(255,244,200,${0.9})` : t < 0.6 ? `rgba(255,${Math.round(170 - t * 120)},40,${0.85})` : `rgba(${Math.round(200 - t * 120)},50,30,${a * 1.6})`; circ(c, q.x, y, q.s); break; }
+      case 'flame': if (q.jet) break; { const t = 1 - a; c.fillStyle = t < 0.25 ? `rgba(255,244,200,${0.9})` : t < 0.6 ? `rgba(255,${Math.round(170 - t * 120)},40,${0.85})` : `rgba(${Math.round(200 - t * 120)},50,30,${a * 1.6})`; circ(c, q.x, y, q.s); break; }
       case 'beam': { // from the muzzle down to the crosshair, then along the ground
         const pt = [[q.x, y], [q.x1, q.y1 - q.z1 * kz], [q.x2, q.y2 - q.z1 * kz]], w = q.w || 1;
         if (q.bow) { for (const [w0, w1, k, x] of [[10, 40, '255,176,40', 0.3], [5, 18, '255,206,90', 0.8], [1.5, 7, '255,255,240', 1]]) poly3(c, pt, (w0 + w1 * a) * w, `rgba(${k},${a * x})`); break; }
@@ -6973,6 +7294,7 @@ function drawFx(c, kz, flat) {
         if (f < 1) { c.lineWidth = 4; line(c, Math.cos(hd) * q.R * 0.4, Math.sin(hd) * q.R * 0.4, Math.cos(hd) * q.R, Math.sin(hd) * q.R); }
         c.restore(); break;
       }
+      case 'sonic': drawSonic(c, q, y); break;
       case 'ring': if (flat) shockRing(c, q); break;
       case 'prism': c.strokeStyle = `rgba(255,70,50,${a * 0.5})`; c.lineWidth = 5; line(c, q.x, y, q.x2, q.y2 - q.z2 * kz); c.strokeStyle = `rgba(255,225,215,${a})`; c.lineWidth = 1.8; line(c, q.x, y, q.x2, q.y2 - q.z2 * kz); break; // the laser's split beams
       case 'flash': { c.save(); c.translate(q.x, y); c.rotate(q.a); c.fillStyle = `rgba(255,170,60,${a})`; c.beginPath(); c.ellipse(6 * q.s, 0, 10 * q.s, 4.5 * q.s, 0, 0, TAU); c.fill(); c.fillStyle = `rgba(255,250,225,${a})`; c.beginPath(); c.ellipse(4 * q.s, 0, 5 * q.s, 2.2 * q.s, 0, 0, TAU); c.fill(); c.restore(); break; }
@@ -6980,7 +7302,7 @@ function drawFx(c, kz, flat) {
       case 'txt': if (flat) { c.fillStyle = `rgba(22,23,26,${a})`; c.font = '700 16px "Chakra Petch",sans-serif'; c.textAlign = 'center'; c.fillText(q.s, q.x, y); c.textAlign = 'start'; } break;
     }
   }
-  bossBeams(c, kz); drawCardsTop(c, kz);
+  bossBeams(c, kz); drawCardsTop(c, kz); drawHvTop(c, kz);
   for (const e of EN) if (!e.dead && !e.hid && (e.st === 'stun' || (e.type === 'burrow' && e.stun > 0))) { // stunned: stars circle over it
     const bs = e.type === 'boss', r = bs ? 34 : 13, hy = e.y - (Math.max(0, e.z) + (bs ? 58 : 46)) * kz; c.fillStyle = '#f2b632'; c.strokeStyle = C.ink; c.lineWidth = 1.2;
     for (let i = 0; i < 4; i++) { const a = S.t * 5 + i / 4 * TAU, x = e.x + Math.cos(a) * r, y = hy + Math.sin(a) * r * 0.4, s = bs ? 8 : 5; c.beginPath(); for (let k = 0; k < 10; k++) { const b = k / 10 * TAU - PI / 2, q = k % 2 ? s * 0.45 : s; c.lineTo(x + Math.cos(b) * q, y + Math.sin(b) * q); } c.closePath(); c.fill(); c.stroke(); }
@@ -7503,6 +7825,26 @@ function buildHeavy(g, id) {
     const ds = grp(cb, 2, 15, 0); ds.rotation.z = -0.5; mk(bUV(new THREE.CylinderGeometry(16, 5, 8, 24)), Wm, 0, 0, 0, ds); mk(new THREE.CylinderGeometry(14.2, 14.2, 0.8, 24), D, 0, 4.2, 0, ds);
     mk(new THREE.CylinderGeometry(0.8, 0.8, 14, 6), B, 0, 10, 0, ds); mk(sphG(3), M_.glowR, 0, 18, 0, ds); for (let i = 0; i < 3; i++) { const a = i / 3 * TAU; mk(rbox(2, 0.8, 12, 0.3), M_.red, Math.cos(a) * 8, 4.8, Math.sin(a) * 8, ds).rotation.y = -a + PI / 2; }
     return cb;
+  }
+  if (id === 'hole') { // a black sphere held in two crossed rings
+    mk(rbox(22, 9, 22, 3), D, 0, -2, 0, g); const cb = grp(g); mk(new THREE.CylinderGeometry(5, 7, 8, 14), B, 0, 5, 0, cb); for (const s of [-1, 1]) mk(bUV(rbox(7, 22, 4, 1.2)), Wm, 0, 13, s * 15, cb).rotation.x = -s * 0.14;
+    mk(sphG(8.4), B, 0, 19, 0, cb); mk(new THREE.TorusGeometry(12.4, 1.5, 8, 28), M_.glowB, 0, 19, 0, cb); mk(new THREE.TorusGeometry(14.4, 1.3, 8, 28).rotateX(PI / 2), M_.red, 0, 19, 0, cb).rotation.z = 0.5; mk(sphG(3), M_.glowB, 8.4, 19, 0, cb); return cb;
+  }
+  if (id === 'tesla') { // a coil stack in a launcher, ready to be thrown
+    mk(rbox(22, 10, 22, 3), D, 0, -2, 0, g); const cb = grp(g), tb = grp(cb, 0, 6, 0); tb.rotation.z = 0.7; mk(cylX(5, 5, 36, 14).translate(12, 0, 0), B, 0, 0, 0, tb);
+    for (let i = 0; i < 4; i++) mk(new THREE.TorusGeometry(8.6 - i * 0.9, 2, 8, 22).rotateY(PI / 2), i % 2 ? Wm : M_.glowB, 4 + i * 7, 0, 0, tb); mk(sphG(6), M_.glowB, 33, 0, 0, tb); for (const s of [-1, 1]) mk(bUV(rbox(16, 12, 4, 1.4)), Wm, 0, 4, s * 12, cb); return cb;
+  }
+  if (id === 'brood') { // a hatch box full of mines
+    mk(rbox(20, 8, 20, 2), D, 0, -3, 0, g); const cb = grp(g); mk(rbox(32, 14, 27, 3), B, 0, 6, 0, cb); mk(bUV(rbox(34, 5, 28, 1.6)), Wm, 0, 0, 0, cb); for (const s of [-1, 1]) mk(rbox(33, 10, 2, 0.8), M_.red, 0, 8, s * 14.2, cb);
+    for (let i = 0; i < 6; i++) { const x = -9 + (i % 3) * 9, z = i < 3 ? -6 : 6; mk(sphG(4.4), B, x, 13, z, cb); mk(sphG(2.4), M_.glowO, x, 16.4, z, cb); } return cb;
+  }
+  if (id === 'toxin') { // a mortar fed by two fat canisters
+    mk(rbox(22, 10, 24, 3), D, 0, -2, 0, g); const cb = grp(g), tb = grp(cb, 2, 5, 0), Gn = M_.tox || (M_.tox = new THREE.MeshBasicMaterial({ color: 0xa6dc2a })); tb.rotation.z = 0.6; mk(cylX(8.4, 7, 30, 18).translate(9, 0, 0), B, 0, 0, 0, tb); for (const x of [1, 12, 23]) mk(cylX(9.6, 9.6, 2.8, 18), x === 12 ? M_.yel : Wm, x, 0, 0, tb); mk(cylX(6, 6, 1, 16), Gn, 24.6, 0, 0, tb);
+    for (const s of [-1, 1]) { mk(new THREE.CylinderGeometry(6.6, 6.6, 17, 16), Gn, -9, 10, s * 11, cb); for (const y of [2.4, 17.6]) mk(new THREE.CylinderGeometry(7.4, 7.4, 3.4, 16), B, -9, y, s * 11, cb); } return cb;
+  }
+  if (id === 'sonic') { // a wide horn with rings inside it
+    mk(rbox(22, 12, 20, 3), D, -4, 0, 0, g); const cb = grp(g); mk(bUV(rbox(20, 5, 21, 1.6)), Wm, -4, 8.5, 0, cb); mk(cylX(6, 6, 12, 16), B, 8, 2, 0, cb); const H = new THREE.CylinderGeometry(17, 6, 24, 26, 1, true).rotateZ(-PI / 2); H.translate(12, 0, 0); mk(H, M_.horn || (M_.horn = Object.assign(M_.white.clone(), { side: THREE.DoubleSide })), 13, 2, 0, cb);
+    for (const [x, r] of [[17, 7.4], [25, 11], [33, 14.6]]) mk(new THREE.TorusGeometry(r, 1.5, 8, 26).rotateY(PI / 2), M_.glowO, x, 2, 0, cb); mk(new THREE.TorusGeometry(17, 1.9, 8, 28).rotateY(PI / 2), B, 37, 2, 0, cb); mk(sphG(4), M_.red, 15, 2, 0, cb); return cb;
   }
   // rail: two long rails with a blue core
   mk(rbox(20, 10, 18, 3), D, -2, -2, 0, g);
@@ -8558,7 +8900,7 @@ const EN_TXT = {
   wpn: {
     gatling: { n: 'Gatling', use: 'Sustained fire · armor breaker', d: 'Spins up faster the longer you hold fire, with a long reach. Steady hits grind through the shell: within 1.4 s, all your damage to that bug climbs to +25%. Break the armor first, then use the heavy weapon. Overheats with continuous fire.', mx: 'every 8th shot explodes: radius 62, 4× damage.' },
     shotgun: { n: 'Shotgun', use: 'Point-blank burst · repairs', d: 'Fires 8 pellets per shot, each passing through 1 bug. +40% damage within 170; if half the pellets hit one bug, it is stunned for 0.4 s. A point-blank kill repairs 1.5 armor (up to 6 per second).', mx: 'every 3rd shot is dragon\'s breath: +60% damage, and it ignites what it hits.' },
-    flamer: { n: 'Flamer', use: 'Close-range clearing · burns shots', d: 'A short-range stream of fire that burns through everything in front of you, bug shots included. The longer it burns, the hotter it gets: 2.5× burn damage after 1.5 s, and bosses catch fire too.', mx: 'bugs that burn to death leave a fire on the ground for 2.2 s.' },
+    flamer: { n: 'Flamer', use: 'Close-range clearing · burns shots', d: 'A short-range stream of fire that burns through everything in front of you, bug shots included. The longer it burns, the hotter it gets: 2.5× burn damage after 1.5 s. A bug that is fully alight goes up in a fireball every second: radius 88, 70 damage, and it sets its neighbours on fire.', mx: 'bugs that burn to death leave a fire on the ground for 2.2 s.' },
     blade: { n: 'Plasma Blade', use: 'Melee · cuts shots · repairs', d: 'Cut left, cut right, then a full spin that throws a blade wave. Cuts bug shots out of the air, ignores beetle armor and never overheats. Each bug hit repairs 0.5 armor (up to 4 per second). While equipped, you take 25% less damage.', mx: 'the spin goes round twice: the second is 25% wider and pulls bugs in.' },
     laser: { n: 'Laser', use: 'Long range · single target', d: 'A long beam that hits instantly and goes through 4 enemies. Stay on one target for about 1 s and damage climbs to +40%: the fastest way to bring down big bugs and bosses from afar.', mx: 'the beam refracts on the first bug: 2 more beams hit others nearby for 45% damage.' },
     arc: { n: 'Arc Gun', use: 'Swarm clearing · paralysis', d: 'Locks onto the enemy nearest your aim, then the arc jumps to 5 more nearby. A bug shocked for 0.45 s is paralyzed for 0.4 s, so it can\'t reach you.', mx: 'overloads every 2 s: every bug on the chain is hit again for 0.8 s worth of fire.' },
@@ -8573,6 +8915,11 @@ const EN_TXT = {
     rail: { n: 'Railgun', use: 'One line · biggest single hit', d: 'An instant beam across the whole screen that cripples everything on the line. Each kill takes 0.5 s off the cooldown (up to 2.5 s). Cooldown 5 s.', mx: 'the beam leaves a strip of plasma that burns for 2 s.' },
     frost: { n: 'Cryo Shell', use: 'Lifesaver · crowd control', d: 'Lobs a shell to the crosshair that freezes bugs within 185 for 2.6 s; frozen bugs take 30% more damage. Bosses slow down. Wipes out bug shots there too. Cooldown 5 s.', mx: 'leaves 4 s of frost: bugs that walk in are slowed 70%, and bosses slow down too.' },
     orbit: { n: 'Orbital Laser', use: 'Burns big targets', d: 'Calls down a beam that follows the crosshair for 3 s and sets the ground on fire. Keep steering it. Cooldown 8 s.', mx: 'the beam detonates when it ends: radius 190, 600 damage.' },
+    sonic: { n: 'Sonic Cannon', use: 'Breathing room · stuns', d: 'Blasts a fan of sound 63 degrees wide and 390 long: 230 damage, knocks bugs back, stuns them for 0.8 s and sweeps away bug shots. Goes through rocks and shells. Cooldown 3.5 s.', mx: 'an echo follows after 0.35 s for 50% damage.' },
+    brood: { n: 'Mine Brood', use: 'Hunts by itself · can be saved up', d: 'Releases 6 spider mines that run for the nearest bugs, jump and burst: radius 72, 110 damage. With nothing to hunt they stay near the mech for up to 14 s, so you can save them up. Cooldown 5 s.', mx: 'a mine that kills a bug has a 50% chance to hatch another one.' },
+    toxin: { n: 'Toxin Shell', use: 'Lasting damage over a wide area', d: 'Lobs a canister at the crosshair. Its gas covers a radius of 165 for 6 s: bugs inside take 90 poison per second and are 70% slower. The poison builds up and keeps working after they leave. Cooldown 6 s.', mx: 'the gas ignites before it clears: 290 damage over the whole area.' },
+    tesla: { n: 'Storm Coil', use: 'Holds a spot · fires by itself', d: 'Plants a coil at the crosshair for 8 s. Every 0.34 s it shocks 4 bugs within 240 for 44 damage each, bosses and elites first. Up to 2 coils at once. Cooldown 8 s.', mx: 'a coil that runs out bursts: radius 200, 260 damage, 1 s stun.' },
+    hole: { n: 'Black Hole', use: 'Gathers bugs for one big blow', d: 'Opens a black hole at the crosshair. For 2.2 s it drags in everything within 215, then collapses for 420 damage. Bosses cannot be dragged, but they are hurt all the same. Cooldown 8 s.', mx: 'the collapse deals 60% more and cracks shells: +25% damage taken for 5 s.' },
   },
   skl: {
     anchor: { n: 'Anchor', use: 'Stand and shoot', lv: 'fire rate bonus +4%', d: 'Plant the legs: main weapon fire rate +50%, no overheating, damage taken −50%, and a curved plate toward your aim bounces bug shots back. You can\'t move; press again to unplant.', mx: 'repairs 1.5% armor per second while anchored.' },
@@ -8671,7 +9018,7 @@ const EN_TXT = {
     rate: { t: 'Main', n: 'Fast Action', d: ['Main weapon fire rate (or spray strength) +15%, but it heats up faster; blade +10%', 'One more step', 'One more step'] },
     spin: { t: 'Gatling', n: 'Overdrive Gears', d: ['Gatling spin-up −40%, top fire rate +20%', 'Spin-up −30% more, top fire rate +20% more'] },
     pellet: { t: 'Shotgun', n: 'Wide Shells', d: ['+3 pellets per shot', '+3 more pellets per shot, tighter spread'] },
-    napalm: { t: 'Flamer', n: 'Napalm', d: ['Flame range +30%, burn damage doubled', 'Nozzle 50% wider'] },
+    napalm: { t: 'Flamer', n: 'Napalm', d: ['Flame range +25%, burn damage doubled', 'Nozzle 40% wider, fireball damage +50%'] },
     edge: { t: 'Blade', n: 'Overcharged Edge', d: ['Blade reach +25%, damage +20%', 'Every cut throws a blade wave'] },
     focus: { t: 'Laser', n: 'Focus Crystal', d: ['Damage climbs to double while the beam stays on one target for 1.2 s', 'Enemies killed by the laser explode: radius 90, 60 damage'] },
     chain: { t: 'Arc', n: 'High-Voltage Coil', d: ['The arc jumps to 2 more enemies, jump range +40%', 'Arc damage +35%'] },
@@ -8679,6 +9026,11 @@ const EN_TXT = {
     glue: { t: 'Sticky', n: 'Twin Charges', d: ['2 charges per shot, each with 25% less damage', 'Blast radius +35%, damage +25%'] },
     draw: { t: 'Rifle', n: 'Fast Charge', d: ['Charge time −30%', 'A full bolt bursts on every enemy it hits: radius 80, 60 damage'] },
     shatter: { t: 'Cryo', n: 'Shatter', d: ['Frozen bugs shatter when killed: radius 90, 70 damage', 'Freeze radius +35%, 1 s longer'] },
+    horizon: { t: 'Black Hole', n: 'Event Horizon', d: ['Black hole 30% wider with a stronger pull', 'Lasts 1 s longer, collapse damage +50%'] },
+    array: { t: 'Storm Coil', n: 'Tesla Array', d: ['Each zap hits 3 more bugs, reach +20%', 'One more coil at once, each lasts 3 s longer'] },
+    hatch: { t: 'Mine Brood', n: 'Swarm Out', d: ['3 more mines per shot, 25% faster', 'Blast radius +30%, and the ground burns'] },
+    venom: { t: 'Toxin Shell', n: 'Nerve Agent', d: ['Cloud 25% wider, poison +40%', 'Cloud lasts 3 s longer, bugs inside take 25% more damage'] },
+    reson: { t: 'Sonic Cannon', n: 'Resonator', d: ['Sound 30% wider and 20% longer', 'Stun +0.6 s, bugs that are hit take 25% more damage'] },
     lens: { t: 'Orbital', n: 'Focus Array', d: ['Beam 40% wider and follows faster', 'Beam lasts 1.5 s longer, damage +25%'] },
     blk: { t: 'Blink', n: 'Phase Shock', d: ['Blink cooldown −30%, burst damage doubled'] },
     dec: { t: 'Hologram', n: 'Bait Charge', d: ['The decoy lasts 3 s longer; blast radius +30%, damage +60%'] },
@@ -8745,8 +9097,8 @@ const EN_TXT = {
     supply: { t: 'Body', n: 'Field Supplies', d: ['After every wave (every minute in Survival), 2 repair kits and 1 parts crate drop in'] },
     luck: { t: 'Body', n: 'Plan B', d: ['Draw your cards again 3 more times this run'] },
     glass: { t: 'Gold', n: 'Glass Cannon', d: ['All damage +60%, but max armor −35%'] },
-    halt: { t: 'Gold', n: 'Time Stop', d: ['Using the ultimate freezes every bug and bug shot for 3 s'] },
-    phoenix: { t: 'Gold', n: 'Phoenix', d: ['Once per run, come back from destruction with 60% armor and a blast that clears bugs within 320'] },
+    release: { t: 'Gold', n: 'Core Release', d: ['Using the ultimate readies the heavy weapon and both skills, and all damage is +40% for 6 s'] },
+    phoenix: { t: 'Gold', n: 'Phoenix', d: ['Come back from destruction with 80% armor, 3 s of invulnerability and a blast that clears bugs within 320. Ready again after 5 waves (floors) or 4 minutes'] },
     sxp: { t: 'Survival', n: 'Combat Analysis', d: ['Experience +20%', 'Experience +20% more', 'Experience +20% more'] },
     sdrop: { t: 'Survival', n: 'Supply Drops', d: ['Every 40 s, 1 repair kit and 1 parts crate drop in', 'Every 24 s'] },
     sbomb: { t: 'Survival', n: 'Air Support', d: ['Every 10 s, 3 shells hit the thickest part of the swarm', 'Every 8 s, 4 shells', 'Every 6 s, 5 shells'] },
@@ -8822,7 +9174,7 @@ function stepFrame(real) {
     if (S.stop > 0) S.stop -= real; // hit-stop: freeze a few frames on heavy impacts
     else { let left = real * S.slow; while (left > 1e-4) { const d = Math.min(0.033, left); update(d); left -= d; } } // fixed-size substeps: slow devices don't slow the game
   }
-  if (NET.link) netTick(real);
+  twIdle(real); if (NET.link) netTick(real);
   const own = BL; if (NET.on) BL = BL.concat(NET.rb); // the friend's shots are drawn with mine
   if (W > 0 && H > 0) { if (G3) render3D(real); else render(real); } // a page hidden by its host can have no size: keep playing, draw nothing
   BL = own;
@@ -8881,9 +9233,9 @@ function start(data) {
 }
 const hot = window.claude && window.claude.hot;
 // a buy card open in the hangar is only a look: keep the save as it was before it opened
-const saveOut = () => NET.swap ? Object.assign({}, SV, NET.swap) : saveSnap(); // the save as it should be stored elsewhere
-const saveSnap = () => { if (!HG.snap) return SV; const s = JSON.parse(HG.snap); return Object.assign({}, SV, { mech: s.m, eq: s.eq }); };
-if (hot && hot.snapshot) hot.snapshot(() => ({ muted: AU.muted, save: saveSnap(), run: (S.mode === 'play' || S.mode === 'pick' || S.mode === 'pause') && P && !P.dead ? { wave: S.wave, score: S.score, kills: S.kills, time: Math.round(S.time * 100) / 100, hp: Math.round(P.hp), maxHp: P.maxHp, ups: S.ups, stage: S.stage.id, kind: runKind(), x: Object.fromEntries(['fN', 'fT', 'xp', 'lvl', 'lvP', 'pkN', 'evN', 'rr', 'bty', 'gear', 'elites', 'ults', 'champs', 'bossN'].map(k => [k, S[k] || 0])) } : S.resume }));
+const saveOut = () => TW.own || NET.swap ? Object.assign({}, SV, TW.own || NET.swap) : saveSnap(); // the save as it should be stored elsewhere
+const saveSnap = () => { if (!HG.snap) return TW.own ? Object.assign({}, SV, TW.own) : SV; const s = JSON.parse(HG.snap); return Object.assign({}, SV, { mech: s.m, eq: s.eq }); };
+if (hot && hot.snapshot) hot.snapshot(() => ({ muted: AU.muted, save: saveSnap(), run: (S.mode === 'play' || S.mode === 'pick' || S.mode === 'pause') && P && !P.dead ? { wave: S.wave, score: S.score, kills: S.kills, time: Math.round(S.time * 100) / 100, hp: Math.round(P.hp), maxHp: P.maxHp, ups: S.ups, stage: S.stage.id, kind: runKind(), tw: TW.rl ? { rl: TW.rl, used: TW.used } : 0, x: Object.fromEntries(['fN', 'fT', 'xp', 'lvl', 'lvP', 'pkN', 'evN', 'rr', 'bty', 'gear', 'elites', 'ults', 'champs', 'bossN'].map(k => [k, S[k] || 0])) } : S.resume }));
 if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
 })();
 </script>
