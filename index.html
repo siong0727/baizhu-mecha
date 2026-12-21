@@ -1127,8 +1127,22 @@ body.loaded .pfBoot{visibility:hidden;opacity:0}
 body.touch #bl{left:var(--edge);top:105px;bottom:auto;width:min(28vw,291px);padding:8px 14px 11px 10px}
 body.touch #mates{top:210px}
 body.touch #br{display:block}
-body.touch #br .sk:not(.at):not(.ult),body.touch #br .sk.ult{gap:1px;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;clip-path:none;border:1.55px solid #9bbcdb9e;box-shadow:inset 0 0 0 2px #07182b6b,0 1px 3px #04101d6e}
-body.touch #br .sk.ult{width:70px;height:70px;margin:-35px 0 0 -35px;border-color:#ffc56c}
+/* Faceted rings keep the same centres and thumb reach without a live
+   rounded mask, shadow or brightness filter when the HUD first appears. */
+body.touch #hud{--ring:polygon(35% 0,65% 0,87% 13%,100% 35%,100% 65%,87% 87%,65% 100%,35% 100%,13% 87%,0 65%,0 35%,13% 13%)}
+body.touch #br .sk:not(.at):not(.ult),body.touch #br .sk.ult{
+ gap:1px;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:0;clip-path:var(--ring);border:0;box-shadow:none;
+ --rim:linear-gradient(156deg,#bce5fa,#456982 60%,#80aac5);--seat:linear-gradient(139deg,#203b52,#0a192b 70%);background:var(--rim)
+}
+body.touch #br .sk.ult{width:70px;height:70px;margin:-35px 0 0 -35px;--rim:linear-gradient(135deg,#ffe1a3,#df8f4e);--seat:linear-gradient(139deg,#66361e,#351d1e)}
+body.touch #br .sk:not(.at)::before{
+ position:absolute;content:"";inset:1.5px;z-index:-1;clip-path:var(--ring);background:var(--seat);animation:none;transform:none
+}
+body.touch #br .sk.on{--rim:#99ecff;--seat:linear-gradient(139deg,#087e97,#103d5a)}
+body.touch #br .sk.ult:is(.rdy,.on){--rim:#fff0ba;--seat:linear-gradient(145deg,#ffda85,#ff922f)}
+body.touch #br .sk.ult.rdy::after{content:"";position:absolute;top:4px;left:37%;width:26%;height:2px;background:#fff9cf}
+body.touch #br .sk:is(:hover,:active){filter:none}
+body.touch #br .sk:active{--rim:white;transform:scale(.96)}
 body.touch #br .sk>span{min-height:23px}
 body.touch #br .sk .ic{width:23px;height:23px}
 body.touch #br .sk:not(.ult) b,body.touch #br .sk.ult b{font-size:10.7px;letter-spacing:0;max-width:55px}
@@ -1136,13 +1150,22 @@ body.touch #br .sk.ult .ic{width:25px;height:25px}
 body.touch #br .sk em{top:11px;font-size:22px}
 body.touch #pfEnergy{line-height:1;font-size:10px;right:50%;top:3px;transform:translateX(50%);padding:0 3px}
 body.touch #skU:has(#pfEnergy:not(:empty)){padding-top:7px}
-body.touch #br .sk.on,body.touch #br #skU.rdy{border-color:#c1edff}
 body.touch #br .sk.two:after{right:5px;top:5px;font-size:10px}
-body.touch .tk{color:white;background:#0b192bac;box-shadow:inset 0 0 0 7px #263d4a69,0 1px 5px #02132077;border:1.8px solid #c2eaff90}
+body.touch .tk,body.touch #atk{
+ color:white;isolation:isolate;border-radius:0;box-shadow:none;border:0;background:none;
+ --plate:linear-gradient(150deg,#193249e6,#081422df);--edgeColor:linear-gradient(135deg,#b7e8ffeb,#467591bd)
+}
+body.touch #atk{--plate:linear-gradient(150deg,#f4a349eb,#ad441ade);--edgeColor:linear-gradient(135deg,#ffebc5,#ff9d4da8)}
+body.touch .tk::before,body.touch .tk::after{position:absolute;content:"";clip-path:var(--ring);inset:0;z-index:-2;background:var(--edgeColor)}
+body.touch .tk::after{inset:2px;z-index:-1;background:var(--plate)}
 body.touch .tk .ic{color:#c7edff}
-body.touch #atk{background:radial-gradient(circle at 50% 30%,#ffae4fd4,#c7491fd9);box-shadow:inset 0 0 0 6px #41170933,0 1px 15px #ff75112b;border-color:#ffcb8b}
 body.touch #atk .ic{color:#fff}
-body.touch #atk.on{background:var(--amber)}
+body.touch #atk.on{--plate:#ed8525;--edgeColor:#fff}
+body.touch #mov.go,body.touch #atk.go{animation:none}
+@media(prefers-reduced-motion:no-preference){
+ body.touch .tk.go u{animation:pfHintTap 1.35s ease-in-out infinite}
+ @keyframes pfHintTap{50%{transform:translateY(-3px)}}
+}
 body.touch .tk u{font-size:12px;line-height:1.42;background:#071421e8;border-left:2px solid #7dcffa;padding:5px 9px}
 body.touch #mov u{left:-8px;transform:none}
 body.touch #atk u{border-left-color:#ff913f}
@@ -1636,7 +1659,7 @@ button:is([data-c=doDel],[data-c=del]){color:#ffa289}
 
 /* Polar Front / 71-upgrades.css */
 /* In-run upgrades use the same equipment emblems as the HUD. */
-#pick{background:radial-gradient(ellipse at 52% 10%,#1f455c96,#06121ee8 66%,#040d19f7);backdrop-filter:blur(8px)}
+#pick{background:radial-gradient(ellipse at 52% 10%,#1d3f55f8,#06121ef3 66%,#040d19fa);backdrop-filter:none;-webkit-backdrop-filter:none}
 #pick h2,#over h2{display:flex;align-items:center;gap:17px}
 #pick h2{justify-content:center}
 #pick h2::before,#pick h2::after,#over h2::before{
@@ -1653,7 +1676,7 @@ button:is([data-c=doDel],[data-c=del]){color:#ffa289}
 #pick .up.g{--acc:#ffc776;--tone:#d79034;--hot:var(--amber);--edge:#eba756ab;--glow:#ff8f2159;background:radial-gradient(ellipse at 15% 0,#fd922e35,transparent 73%),linear-gradient(112deg,#2a2625,#151c26)}
 #pick .up .top{position:relative;isolation:isolate;padding:24px 18px 18px;border-bottom:1px solid var(--edge);color:var(--ink);background:linear-gradient(99deg,transparent 8%,var(--glow));animation:none;gap:14px}
 #pick .up .top::after{content:"";position:absolute;inset:3px 0 0 35%;z-index:-1;opacity:.25;mask-image:linear-gradient(90deg,transparent,black);background:repeating-linear-gradient(125deg,var(--tone) 0 1px,transparent 1px 10px)}
-#pick .up .top>.ic{box-sizing:border-box;flex:none;width:58px;height:58px;padding:10px;background:linear-gradient(145deg,var(--glow),#0c1625);border:1px solid var(--edge);color:var(--acc);clip-path:var(--cut2);filter:drop-shadow(0 1px 5px #030e1a66)}
+#pick .up .top>.ic{box-sizing:border-box;flex:none;width:58px;height:58px;padding:10px;background:linear-gradient(145deg,var(--glow),#0c1625);border:1px solid var(--edge);color:var(--acc);clip-path:var(--cut2)}
 #pick .up .top i{font-size:13px;color:var(--acc);font-weight:700;letter-spacing:.1em}
 #pick .up .top b{margin-top:5px;font-size:clamp(19px,1.7vw,24px);text-shadow:0 3px 9px #0006;overflow-wrap:anywhere}
 #pick .up .k{width:27px;text-align:center;background:#07131d8a;flex:none;font-size:15px;border-color:var(--edge);color:var(--acc)}
@@ -1666,7 +1689,7 @@ button:is([data-c=doDel],[data-c=del]){color:#ffa289}
 .up .fam b,.up .fam.hit,.sets>div b,.sets>div .ic{color:var(--tint)}
 .fp u{border-color:color-mix(in srgb,var(--fc) 50%,#fff)}
 .fp u.nx{background:var(--tint)}
-#pick .up:hover,#pick .up:focus-visible{border-color:var(--acc);box-shadow:inset 0 4px 0 var(--acc),inset 0 0 30px var(--glow);filter:brightness(1.1)}
+#pick .up:hover,#pick .up:focus-visible{border-color:var(--acc);box-shadow:inset 0 4px 0 var(--acc),inset 0 0 30px var(--glow);filter:none}
 #pick .up:hover .top,#pick .up:focus-visible .top{background:linear-gradient(100deg,#ffffff07,var(--glow))}
 #pick .up:hover .k,#pick .up:focus-visible .k{color:#101d2a;background:var(--acc)}
 #pick .up:active{transform:translateY(1px)}
@@ -3067,8 +3090,8 @@ function musBus(c) {
   AU.mg = G(0); AU.mlp = c.createBiquadFilter(); AU.mlp.type = 'lowpass'; AU.mlp.frequency.value = 18000; AU.mlp.Q.value = 0.7; AU.mg.connect(AU.mlp); AU.mlp.connect(AU.mdk);
   AU.mx = G(1); const cp = c.createDynamicsCompressor(); cp.threshold.value = -16; cp.knee.value = 8; cp.ratio.value = 4; cp.attack.value = 0.008; cp.release.value = 0.14; AU.mx.connect(cp); cp.connect(AU.mg);
   AU.mdr = G(0.85); AU.mdr.connect(AU.mx); AU.mduck = G(1); AU.mduck.connect(AU.mx);
-  const rv = c.createConvolver(), n = (c.sampleRate * 1.7) | 0, ir = c.createBuffer(2, n, c.sampleRate);
-  for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3.4); }
+  const rv=c.createConvolver(),ir=pfRoomBuffer(c);
+
   rv.buffer = ir; AU.mrv = G(0.7); AU.mrv.connect(rv); rv.connect(AU.mx);
   AU.mdl = G(1); AU.mdt = c.createDelay(1); AU.mdt.delayTime.value = 0.34; const fb = G(0.34), fl = c.createBiquadFilter(); fl.type = 'lowpass'; fl.frequency.value = 2800; AU.mdl.connect(AU.mdt); AU.mdt.connect(fl); fl.connect(fb); fb.connect(AU.mdt); fl.connect(AU.mduck);
   AU.mdist = c.createWaveShaper(); const cv = new Float32Array(512); for (let i = 0; i < 512; i++) cv[i] = Math.tanh((i / 256 - 1) * 2.6); AU.mdist.curve = cv; AU.mdist.connect(AU.mduck);
@@ -13779,7 +13802,9 @@ function pfSchedule(now){
 }
 function pfMeter(dt){
  const v=VIDEO;
- if(v.rate<18&&SU.on)return;
+ // A paused or covered screen intentionally idles. Its FPS should never
+ // be the first value shown when control returns to the player.
+ if(v.rate<18&&(SU.on||S.mode==='pause'||S.mode==='over'||S.mode==='pick'))return;
  v.timer+=dt;v.frames++;
  if(v.timer>=.52){
    v.fps=Math.round(v.frames/v.timer);v.timer=v.frames=0;
@@ -14072,7 +14097,23 @@ function pfUseChassis(){
 // Synthesize the existing instrument bank without blocking the first tap.
 // Only PCM arrays cross the worker boundary. The AudioContext always starts
 // on the main thread, in response to the original user gesture.
-const PF_AUDIO={working:false};
+const PF_AUDIO={working:false,tails:null};
+// Prepare the original stereo impulse for common device rates. Unusual
+// sample rates and early gestures use the exact same calculation locally.
+function pfRoomTail(rate){
+ const n=(rate*1.7)|0,a=new Float32Array(n),b=new Float32Array(n);
+ for(let i=0;i<n;i++){
+  const envelope=Math.pow(1-i/n,3.4);
+  a[i]=(Math.random()*2-1)*envelope;b[i]=(Math.random()*2-1)*envelope
+ }
+ return [a,b]
+}
+function pfRoomBuffer(c){
+ const pcm=PF_AUDIO.tails?.[c.sampleRate]||pfRoomTail(c.sampleRate);
+ PF_AUDIO.tails=null;
+ const ir=c.createBuffer(2,pcm[0].length,c.sampleRate);
+ ir.getChannelData(0).set(pcm[0]);ir.getChannelData(1).set(pcm[1]);return ir
+}
 function pfPrimeSound(){
  if(MUS.kit||PF_AUDIO.working||typeof Worker!=='function')return;
  let url,worker,timer;
@@ -14086,11 +14127,13 @@ function pfPrimeSound(){
    'use strict';const PI=Math.PI,TAU=PI*2,R=${R.toString()},MUS={};
    ${musKit.toString()}
    ${fxKit.toString()}
+   ${pfRoomTail.toString()}
    const values={},transfer=[],sr=44100;
    const c={sampleRate:sr,createBuffer(ch,n){const samples=Array.from({length:ch},()=>new Float32Array(n));return {samples,getChannelData(i){return samples[i]}}}};
    const bank=musKit(c);
    for(const key in bank){values[key]=bank[key].samples;for(const v of values[key])transfer.push(v.buffer)}
-   self.postMessage({values,sr},transfer);`;
+   const tails={};for(const rate of [44100,48000]){tails[rate]=pfRoomTail(rate);for(const v of tails[rate])transfer.push(v.buffer)}
+   self.postMessage({values,sr,tails},transfer);`;
   url=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));
   worker=new Worker(url);PF_AUDIO.working=true;
   worker.onmessage=event=>{
@@ -14101,6 +14144,7 @@ function pfPrimeSound(){
       const b=new AudioBuffer({length:parts[0].length,numberOfChannels:parts.length,sampleRate:data.sr});
       parts.forEach((part,i)=>b.copyToChannel(part,i));kit[k]=b
      }
+     if(!AU.c)PF_AUDIO.tails=data.tails;
      MUS.kit=kit
     }
     end()
@@ -14340,10 +14384,10 @@ function pfLiteEffects(){return FXQ.slim||pfQuality()<=0}
 // process input and timers while display callbacks drop to one per second.
 // Keep one pending native callback, and use the SAME frame deadline and
 // simulation clock from a foreground-only timer during those gaps.
-const PF_CLOCK={signal:0,alternate:false,stable:0,timer:0,active:false,guard:false,action:0};
+const PF_CLOCK={signal:0,alternate:false,stable:0,timer:0,active:false,guard:false,action:0,unseen:0};
 function pfNative(now){
  const c=PF_CLOCK,t=performance.now(),gap=t-c.signal;
- c.signal=t;
+ c.signal=t;c.unseen=0;
  if(c.alternate){
   c.stable=gap<52?c.stable+1:0;
   if(c.stable<4)return false;
@@ -14360,11 +14404,15 @@ function pfClockTick(){
   if(c.alternate&&t>=last){
    // A minimized or occluded window may report "visible" but stop
    // presenting frames. Protect a solo run once until refresh recovers.
-   if(!c.guard&&S.mode==='play'&&!NET.link&&!NET.on&&!LAB.home&&t-c.signal>570&&t-c.action>570){
+   // A single blocked browser task consumes wall time without advancing
+   // the fight. Only pause after the fallback has actually run unseen.
+   if(!c.guard&&c.unseen>=200&&S.mode==='play'&&!NET.link&&!NET.on&&!LAB.home&&t-c.signal>570&&t-c.action>570){
     c.guard=true;resetTouch();letGo();pause(true);
     $('psH').textContent=L('画面刷新中断，已自动暂停。请切回游戏窗口后继续。','Display updates stopped. Return to this window to resume.')
    }
-   frame(t,true)
+   const before=last;
+   frame(t,true);
+   c.unseen=S.mode==='play'?c.unseen+Math.min(100,Math.max(0,last-before)):0;
   }
  }finally{
   const wait=c.alternate?Math.max(4,Math.min(36,Math.round(VIDEO.next-performance.now()))):32;
@@ -14374,7 +14422,7 @@ function pfClockTick(){
 function pfClockReset(){
  const c=PF_CLOCK;
  clearTimeout(c.timer);
- c.stable=0;c.alternate=false;c.guard=false;
+ c.stable=0;c.alternate=false;c.guard=false;c.unseen=0;
  last=c.signal=performance.now();VIDEO.next=0;VIDEO.ignore=4;VIDEO.timer=VIDEO.frames=0;
  if(c.active&&!document.hidden)c.timer=setTimeout(pfClockTick,48)
 }
@@ -14383,7 +14431,7 @@ function pfStartClock(){
  if(c.active)return;
  c.active=true;
  document.addEventListener('visibilitychange',pfClockReset);
- const activity=()=>{if(c.alternate)c.action=performance.now()};
+ const activity=e=>{if(c.alternate||e.type==='pointerdown'||e.type==='keydown')c.action=performance.now()};
  for(const ev of ['pointermove','pointerdown','keydown','touchmove'])addEventListener(ev,activity,{capture:true,passive:true});
  pfClockReset();frame(last)
 }
