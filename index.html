@@ -997,6 +997,21 @@ body.loaded .pfBoot{visibility:hidden;opacity:0}
 }
 @media(max-width:360px),(max-width:740px) and (max-height:440px){.labStatus{display:none}}
 @media(min-width:760px) and (max-width:900px) and (min-height:540px){.foeTile b{font-size:12px}}
+@media (max-height:550px) and (min-width:600px){
+ #range .pfLab{grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(8px,1.5vw,18px)}
+ #range .labTop{gap:5px}
+ #range .labTop :is(#labBook,#labBack){font-size:12px;white-space:nowrap;min-height:33px;gap:5px;padding:0 9px;flex:none}
+ #range .labTop .ic{width:15px}
+ #range .labName{min-width:0;gap:5px}
+ #range #labUnit{white-space:nowrap;min-width:0;font-size:clamp(16px,2.45vw,22px)}
+ #range .labName>div{flex:none}
+ html:lang(en) #range #labUnit{font-size:clamp(14px,2.1vw,20px);white-space:normal}
+}
+@media (max-height:550px) and (min-width:600px) and (max-width:735px){
+ #range .pfLab{width:53%}
+ #range .labTop :is(#labBook,#labBack){padding:0 6px}
+ html:lang(en) #range .labTop .ic{display:none}
+}
 
 
 
@@ -1004,11 +1019,11 @@ body.loaded .pfBoot{visibility:hidden;opacity:0}
 /* Tactical instruments. Keep aim and enemy signals clear of the black plates. */
 #hud{--edge:max(18px,1.55vw);--top:max(16px,env(safe-area-inset-top));--bot:max(18px,env(safe-area-inset-bottom));--glass:linear-gradient(118deg,rgba(23,43,61,.96),rgba(7,19,33,.92));color:#fff;font-family:var(--copy);text-shadow:0 1px 3px #081422}
 #tl{left:var(--edge);top:var(--top);display:flex;gap:10px;max-width:min(380px,32vw);align-items:flex-start}
-#pfRadar{position:static;inset:auto;z-index:auto;pointer-events:none;flex:none;width:80px;height:80px;filter:drop-shadow(0 3px 8px #03111c55)}
+#pfRadar{position:static;inset:auto;z-index:auto;pointer-events:none;flex:none;width:80px;height:80px;filter:none}
 #tl>div{min-width:0}
 #tlN{margin:5px 0 4px;color:#bbdbed;font-size:11px;letter-spacing:.14em;line-height:1.32}
 #tlN::before{content:"";display:inline-block;width:14px;height:10px;margin-right:6px;background:linear-gradient(0deg,#7adfff,#a8eaff);clip-path:polygon(0 60%,19% 60%,19% 100%,32% 100%,32% 40%,51% 40%,51% 100%,65% 100%,65% 15%,84% 15%,84% 100%,0 100%)}
-#tl.hit #pfRadar{animation:jolt .21s linear;filter:drop-shadow(0 0 5px #ff502e)}
+#tl.hit #pfRadar{animation:jolt .21s linear}
 #tl #line{background:linear-gradient(105deg,#0c2033ef,#091825e3);border:1px solid #b2dbff2e;border-left:2px solid #61ddff;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%);margin:0;padding:7px 19px 7px 10px;font-size:14px;line-height:1.43;color:#effaff}
 #tl:not(:has(.on)) #tlN{opacity:0}
 #mates{left:var(--edge);top:calc(var(--top) + 90px);width:min(18vw,185px)}
@@ -1098,6 +1113,12 @@ body.loaded .pfBoot{visibility:hidden;opacity:0}
 #bnT:before,#bnT:after{content:"";display:inline-block;width:18px;min-width:18px;height:.56em;transform:skewX(-22deg);background:repeating-linear-gradient(90deg,var(--amber) 0 4px,transparent 4px 7px)}
 #bnS{margin:5px 0 0;padding:0 10px;line-height:1.28;letter-spacing:.05em;font-size:14px;font-weight:700;background:none;clip-path:none;color:#c4e5f5}
 @media(prefers-reduced-motion:reduce){#br .sk.ult.rdy::before{animation:none}}
+/* Slide the HUD as a unit without rasterizing a transparent layer for
+   the first banner, combo and comms message during live gameplay. */
+@media (prefers-reduced-motion:no-preference){
+ #banner,#hud #combo,#hud #line{transition:transform .2s ease-out}
+ #hud #combo{transform:translateX(7px)}#hud #combo.on{transform:none}
+}
 
 
 
@@ -1732,6 +1753,9 @@ body:not(.loaded) :is(#cv,#fx,#gl){opacity:0}
  #setp .card h2{position:static;height:0;overflow:hidden;margin:0}
  #setp #suTabs{margin-left:0}
 }
+/* Under a modal, the background deliberately idles at 10–12 FPS. */
+body:is([data-view=pause],[data-view=over],[data-view=pick]) #pfMeter,
+body:has(#setp:not(.hide)) #pfMeter{visibility:hidden}
 
 
 
@@ -2237,9 +2261,9 @@ function splat(x, y, s, a = 1) {
 function scorch(x, y, r) {
   const m = soot(x, y, Math.min(0.45, r * 0.004));
   if (r > 100) for (let k = 0; k < 6; k++) soot(x + Math.cos(k) * r * 0.6, y + Math.sin(k) * r * 0.6, 0.12);
-  const gr = gg.createRadialGradient(x, y, 0, x, y, r);
-  gr.addColorStop(0, `rgba(${GC.dark},${0.34 * m})`); gr.addColorStop(0.55, `rgba(${GC.dark},${0.12 * m})`); gr.addColorStop(1, `rgba(${GC.dark},0)`);
-  gg.fillStyle = gr; gg.beginPath(); gg.arc(x, y, r, 0, TAU); gg.fill();
+  pfDisk(gg,'scorch'+GC.dark,x,y,r,r,m,[[0,pfRGB(GC.dark,.34)],[.55,pfRGB(GC.dark,.12)],[1,pfRGB(GC.dark,0)]]);
+
+
   splat(x, y, r * 0.22, 0.8);
 }
 function footprint(x, y, a, s) {
@@ -13595,8 +13619,11 @@ function pfHud(p){
  pfSweepAt=S.t;const el=$('pfRadar');if(W<=440&&H<500)return;
  const c=el.getContext('2d',{willReadFrequently:true}),r=36,rad=580;
  c.setTransform(2,0,0,2,86,86);c.clearRect(-43,-43,86,86);c.save();
- c.fillStyle='rgba(6,18,33,.91)';circ(c,0,0,41);
- pfEdge(c,0,0,40,0,TAU,1.18,'126,186,216',.55);
+ // Paint the contact rim with the radar to avoid a separate GPU blur.
+ const hit=$('tl').classList.contains('hit');
+ c.fillStyle=hit?'#ff583a':'rgba(3,10,19,.54)';circ(c,0,.55,42);
+ c.fillStyle='rgba(6,18,33,.91)';circ(c,0,0,40.8);
+ pfEdge(c,0,0,40,0,TAU,hit?2.3:1.18,hit?'255,90,47':'126,186,216',hit?.9:.55);
  pfRadialTicks(c,0,0,39,24,0,-3,.86,'139,190,213',.85,3);
  pfEdge(c,0,0,18.5,0,TAU,.72,'80,141,171',.55);
  pfEdge(c,0,0,35.5,0,TAU,.84,'95,164,197',.63);
@@ -13752,11 +13779,12 @@ function pfSchedule(now){
 }
 function pfMeter(dt){
  const v=VIDEO;
+ if(v.rate<18&&SU.on)return;
  v.timer+=dt;v.frames++;
  if(v.timer>=.52){
    v.fps=Math.round(v.frames/v.timer);v.timer=v.frames=0;
    if(v.meter){
-     const s=PF_CLOCK.alternate?L('画面刷新受限','Display limited'):v.fps+' FPS  ·  '+(G3?'3D':L('轻量','LITE'));
+     const s=PF_CLOCK.alternate&&performance.now()-PF_CLOCK.signal>120?L('画面刷新受限','Display limited'):v.fps+' FPS  ·  '+(G3?'3D':L('轻量','LITE'));
      if($('pfMeter').textContent!==s)$('pfMeter').textContent=s;
    }
  }
@@ -14317,7 +14345,7 @@ function pfNative(now){
  const c=PF_CLOCK,t=performance.now(),gap=t-c.signal;
  c.signal=t;
  if(c.alternate){
-  c.stable=gap<38?c.stable+1:0;
+  c.stable=gap<52?c.stable+1:0;
   if(c.stable<4)return false;
   c.alternate=false;c.stable=0;c.guard=false;
  }
@@ -14328,7 +14356,7 @@ function pfClockTick(){
  c.timer=0;
  if(document.hidden||!c.active)return;
  try{
-  if(t-c.signal>44){c.alternate=true;c.stable=0}
+  if(t-c.signal>62){c.alternate=true;c.stable=0}
   if(c.alternate&&t>=last){
    // A minimized or occluded window may report "visible" but stop
    // presenting frames. Protect a solo run once until refresh recovers.
