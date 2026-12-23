@@ -6,6 +6,8 @@
 
 ## 这一版的新内容
 
+- **首领连战**：一开始就能玩。12 个 Boss 一个接一个，用自己的装备打，每打倒一个选一张卡；也能单独挑一个练习，记录最快时间。
+- **联机伤害统一**：房间里每个人看到的伤害数字都一样。
 - **路线和支线目标**：每打完一波，从两条路里选一条，联机时大家投票。
 - **Boss 三个阶段**：炮口和腿可以打断。
 - **四种新虫子和编队**：黏网、修补、炮台、指挥。
@@ -54,6 +56,8 @@
 
 Pilot 11 animal-shaped mechs, each with three ultimates to choose from, through six sectors of bugs and twelve bosses. New in this version:
 
+- Boss Rush: twelve bosses one after another with your own gear, or practice against any single one.
+- Everybody in a room sees the same damage numbers.
 - After every wave you choose between two roads: a fight with a side task, a dangerous road, supplies or an unknown signal. Online the team votes.
 - Last bosses have three phases, and their cannon and legs can be broken.
 - Four new kinds of bugs, and formations that attack together.
